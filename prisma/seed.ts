@@ -402,6 +402,89 @@ async function main() {
     }
   }
 
+  const existingNotifications = await db.notification.count();
+  if (existingNotifications === 0) {
+    const platformIncident = await db.incident.findFirst({
+      where: { teamId: platform.id, status: "TRIGGERED" },
+      orderBy: { createdAt: "desc" },
+    });
+    const paymentsIncident = await db.incident.findFirst({
+      where: { teamId: payments.id },
+      orderBy: { createdAt: "desc" },
+    });
+
+    if (platformIncident) {
+      await db.notification.createMany({
+        data: [
+          {
+            userId: users["ada@cascade.dev"],
+            teamId: platform.id,
+            incidentId: platformIncident.id,
+            channel: "EMAIL",
+            subject: `Declared #${platformIncident.number}: ${platformIncident.title}`,
+            body: "You are assigned a triggered incident. Open Cascade to acknowledge.",
+            status: "SENT",
+            attempts: 1,
+            sentAt: new Date(Date.now() - 20 * 60 * 1000),
+            createdAt: new Date(Date.now() - 21 * 60 * 1000),
+          },
+          {
+            userId: users["ada@cascade.dev"],
+            teamId: platform.id,
+            incidentId: platformIncident.id,
+            channel: "IN_APP",
+            subject: "Incident acknowledged by Miguel Santos",
+            body: `${platformIncident.title} is being worked on.`,
+            status: "SENT",
+            attempts: 1,
+            sentAt: new Date(Date.now() - 12 * 60 * 1000),
+            createdAt: new Date(Date.now() - 12 * 60 * 1000),
+          },
+          {
+            userId: users["ada@cascade.dev"],
+            teamId: platform.id,
+            channel: "SMS",
+            subject: "Paging: Platform on-call",
+            body: "High urgency incident needs an acknowledgement.",
+            status: "FAILED",
+            attempts: 3,
+            maxAttempts: 3,
+            lastError: "No phone number configured for SMS.",
+            createdAt: new Date(Date.now() - 30 * 60 * 1000),
+          },
+        ],
+      });
+    }
+
+    if (paymentsIncident) {
+      await db.notification.create({
+        data: {
+          userId: users["jonas@cascade.dev"],
+          teamId: payments.id,
+          incidentId: paymentsIncident.id,
+          channel: "EMAIL",
+          subject: `Payments: ${paymentsIncident.title}`,
+          body: "A high-urgency incident is assigned to your rotation.",
+          status: "SENT",
+          attempts: 1,
+          sentAt: new Date(Date.now() - 8 * 60 * 1000),
+          createdAt: new Date(Date.now() - 9 * 60 * 1000),
+        },
+      });
+    }
+
+    await db.notificationPreference.upsert({
+      where: { userId_channel: { userId: users["ada@cascade.dev"], channel: "SMS" } },
+      update: { enabled: true, target: "+1 555 0100" },
+      create: {
+        userId: users["ada@cascade.dev"],
+        channel: "SMS",
+        enabled: true,
+        target: "+1 555 0100",
+      },
+    });
+  }
+
   console.log("Seeded Cascade demo data.");
   console.log(`  Users: ${people.length}, teams: 2 (platform, payments), incidents seeded`);
   console.log(`  Password for every demo user: ${DEMO_PASSWORD}`);

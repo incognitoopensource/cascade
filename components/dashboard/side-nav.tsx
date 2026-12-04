@@ -8,11 +8,20 @@ const links = [
   { href: "/dashboard/incidents", label: "Incidents" },
   { href: "/dashboard/on-call", label: "On-call" },
   { href: "/dashboard/escalations", label: "Escalation policies" },
+  { href: "/dashboard/notifications", label: "Notifications" },
 ];
 
 const future = [{ label: "Integrations", phase: "Phase 8" }];
 
 function NavIcon({ name }: { name: string }) {
+  if (name === "Notifications") {
+    return (
+      <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+        <path d="M18 9a6 6 0 10-12 0c0 4-2 5-2 5h16s-2-1-2-5z" strokeLinejoin="round" />
+        <path d="M10 19a2 2 0 004 0" strokeLinecap="round" />
+      </svg>
+    );
+  }
   if (name === "Escalation policies") {
     return (
       <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">

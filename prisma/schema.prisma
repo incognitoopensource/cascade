@@ -33,6 +33,19 @@ enum IncidentUrgency {
   LOW
 }
 
+enum NotificationChannel {
+  EMAIL
+  SMS
+  SLACK
+  IN_APP
+}
+
+enum NotificationStatus {
+  PENDING
+  SENT
+  FAILED
+}
+
 model User {
   id           String   @id @default(cuid())
   email        String   @unique
@@ -47,6 +60,8 @@ model User {
   createdIncidents Incident[]   @relation("CreatedIncidents")
   assignedIncidents Incident[]  @relation("AssignedIncidents")
   incidentEvents   IncidentEvent[]
+  notifications    Notification[]
+  notificationPreferences NotificationPreference[]
   scheduleMembers  ScheduleMember[]
   overridesTaken   Override[]     @relation("OverrideUser")
   overridesCreated Override[]     @relation("OverrideCreatedBy")
@@ -75,6 +90,7 @@ model Team {
   incidents   Incident[]
   schedules   Schedule[]
   escalationPolicies EscalationPolicy[]
+  notifications Notification[]
 }
 
 model Membership {
@@ -141,6 +157,7 @@ model Incident {
   createdBy User @relation("CreatedIncidents", fields: [createdById], references: [id], onDelete: Cascade)
   assignee  User? @relation("AssignedIncidents", fields: [assigneeId], references: [id], onDelete: SetNull)
   events    IncidentEvent[]
+  notifications Notification[]
 
   @@unique([teamId, number])
   @@index([teamId, status])
@@ -236,4 +253,41 @@ model IncidentEvent {
   actor    User?    @relation(fields: [actorId], references: [id], onDelete: SetNull)
 
   @@index([incidentId, createdAt])
+}
+
+model NotificationPreference {
+  id      String              @id @default(cuid())
+  userId  String
+  channel NotificationChannel
+  enabled Boolean             @default(true)
+  target  String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, channel])
+}
+
+model Notification {
+  id            String              @id @default(cuid())
+  userId        String
+  teamId        String?
+  incidentId    String?
+  channel       NotificationChannel
+  subject       String
+  body          String
+  status        NotificationStatus  @default(PENDING)
+  attempts      Int                 @default(0)
+  maxAttempts   Int                 @default(3)
+  nextAttemptAt DateTime?
+  lastError     String?
+  readAt        DateTime?
+  createdAt     DateTime            @default(now())
+  sentAt        DateTime?
+
+  user     User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  team     Team?     @relation(fields: [teamId], references: [id], onDelete: SetNull)
+  incident Incident? @relation(fields: [incidentId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+  @@index([status, nextAttemptAt])
 }

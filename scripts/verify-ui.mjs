@@ -201,6 +201,33 @@ try {
   check("policy exposes add-level builder", (await page.locator('button:has-text("Add level")').count()) > 0);
   await page.screenshot({ path: path.join(outDir, "verify-escalation-detail.png") });
 
+  // 4e. Notifications
+  await page.click('a:has-text("Notifications")');
+  await page.waitForURL("**/dashboard/notifications", { timeout: 15000 });
+  await page.waitForSelector("h1");
+  check("notifications inbox renders", (await page.locator("text=Your inbox").count()) > 0);
+  await page.screenshot({ path: path.join(outDir, "verify-notifications.png") });
+
+  await page.click('button:has-text("Send test")');
+  await page.waitForSelector("dialog[open]");
+  const testSubject = `Verify test ${Date.now()}`;
+  await page.fill("#test-subject", testSubject);
+  await page.fill("#test-body", "Testing the local pipeline.");
+  await page.click('dialog button:has-text("Send test")');
+  await page.waitForSelector("text=Test notification created and delivered", { timeout: 15000 });
+  check(
+    "test notification appears in inbox",
+    (await page.locator(`text=${testSubject}`).count()) > 0,
+  );
+
+  await page.click('a:has-text("Preferences")');
+  await page.waitForURL("**/dashboard/notifications/preferences");
+  await page.waitForSelector("h1");
+  check(
+    "preference center lists four channels",
+    (await page.locator("li").filter({ hasText: "Enabled" }).count()) === 4,
+  );
+
   // 5. Sign out
   await page.click('button:has-text("Sign out")');
   await page.waitForURL("**/login", { timeout: 10000 });

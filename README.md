@@ -3,8 +3,8 @@
 **Calm command for messy incidents.** A PagerDuty-style incident management demo that runs
 entirely on your machine — no cloud accounts, no API keys, no external services.
 
-> Phase 1–5: local auth/users/teams, the incident feed, on-call schedules, escalation policies
-> **and** the incident lifecycle. Notifications, status page and integrations arrive later (see `BUILD_PROGRESS.md`).
+> Phase 1–6: auth/users/teams, incident feed, on-call schedules, escalation policies, incident
+> lifecycle **and** local notification delivery. Status page and integrations arrive later (see `BUILD_PROGRESS.md`).
 
 ## Why it is safe to run
 
@@ -37,7 +37,7 @@ Open http://localhost:3000 and sign in:
 
 Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam first).
 
-## What works (Phase 1–5)
+## What works (Phase 1–6)
 
 - Sign up (3-step wizard: account → workspace → review), sign in (email-first, two steps), sign out
 - Local password reset: generates a one-hour link that is shown in the UI
@@ -88,6 +88,15 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - Notes on open and resolved incidents; per-incident note count
 - Resolution time shown ("Resolved in 1h 12m"); Viewer role read-only
 
+### Notifications — local mock (Phase 6)
+
+- Channels: Email, SMS, Slack, and an in-app inbox — **nothing is sent externally**
+- Mock provider writes to SQLite and logs `[cascade:mock] …` to the server console
+- Per-user, per-channel preferences with targets (phone for SMS, handle for Slack)
+- Retry queue: 3 attempts with 1/5/15-minute backoff, last error and attempt counters
+- Inbox with read state, mark-all-read, retry buttons and a team delivery log
+- Test-send dialog; disabled channels skip creation
+
 ## Roles
 
 | Capability | Admin | Member | Responder | Viewer |
@@ -122,6 +131,7 @@ npm run db:reset   # wipe + reseed
 - `tests/oncall.test.ts` — schedule creation + zone conversion, rotation math/wrap, time-zone handling, override precedence, invalid input
 - `tests/escalation.test.ts` — policy/level ordering, next target after delay, max attempts, acknowledgement stop, invalid config
 - `tests/lifecycle.test.ts` — acknowledge, resolve + resolution time, reopen, assign, invalid transitions
+- `tests/notifications.test.ts` — creation/delivery, retry backoff + failure, status/inbox/read, preferences, mock send
 - `tests/http.test.ts` — Supertest: signup over HTTP sets an HttpOnly cookie
 
 Click-through verification: `npm run verify:ui` (drives the real UI with the Chromium bundled by REA).
@@ -136,6 +146,10 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 | --- | --- |
 | ![On-call](evidence/phase1/verify-oncall.png) | ![Schedule](evidence/phase1/verify-schedule.png) |
 
+| Notifications | Preferences |
+| --- | --- |
+| ![Notifications](evidence/phase1/verify-notifications.png) | ![Preferences](evidence/phase1/verify-preferences.png) |
+
 | Incident detail | Escalation policies |
 | --- | --- |
 | ![Incident detail](evidence/phase1/verify-incident-detail.png) | ![Escalations](evidence/phase1/verify-escalations.png) |
@@ -147,6 +161,7 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 ## Evidence
 
 - `evidence/phase1/` — REA captures of the public PagerDuty auth pages, `STUDY.md`.
+- `evidence/phase6/` — REA captures of notification docs (content/behavior, rules, troubleshooting), `STUDY.md`.
 - `evidence/phase5/` — REA captures of reopen/edit/required-fields docs, `STUDY.md`.
 - `evidence/phase4/` — REA captures of the official escalation-policy docs, `STUDY.md`.
 - `evidence/phase3/` — REA captures of the official schedule docs (basics, examples,

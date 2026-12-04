@@ -1,0 +1,474 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Collapse Notification Content and Behavior" [expanded]
+        - list:
+          - listitem:
+            - link "Email Notifications":
+              - /url: /incident-management/notifications/notification-content-and-behavior/email-notifications
+          - listitem:
+            - link "Push Notifications":
+              - /url: /incident-management/notifications/notification-content-and-behavior/push-notifications
+          - listitem:
+            - link "Phone Notifications":
+              - /url: /incident-management/notifications/notification-content-and-behavior/phone-notifications
+            - button "Expand Phone Notifications"
+          - listitem:
+            - link "SMS Notifications":
+              - /url: /incident-management/notifications/notification-content-and-behavior/sms-notifications
+            - button "Expand SMS Notifications"
+          - listitem:
+            - link "WhatsApp Notifications":
+              - /url: /incident-management/notifications/notification-content-and-behavior/whatsapp-notifications
+            - button "Expand WhatsApp Notifications"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - link "Notifications":
+          - /url: /incident-management/notifications
+        - text: Notification Content and Behavior
+      - heading "Notification Content and Behavior" [level=1]
+      - paragraph: PagerDuty notifications sent via push, email, phone call, and SMS
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/notifications/notification-content-and-behavior.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: PagerDuty sends notifications to on-call users when an incident is assigned to them. These notifications are most commonly sent when an incident triggers or escalates. Depending on the features in your account's pricing plan, users may also receive notifications when they are added as a
+        - link "responder":
+          - /url: /incident-management/incidents/add-responders
+        - text: or
+        - link "subscriber":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+        - text: ", or when a"
+        - link "conference bridge":
+          - /url: /incident-management/incidents/conference-bridge
+        - text: is added to an incident. The specific
+        - link "content":
+          - /url: "#notification-content"
+        - text: and
+        - link "behavior":
+          - /url: "#notification-behavior"
+        - text: of these notifications are detailed below.
+      - heading "Notification Content#" [level=2]:
+        - link "Notification Content#":
+          - /url: "#notification-content"
+      - paragraph: "Select from the articles below for more information about a specific notification channel:"
+      - list:
+        - listitem:
+          - link "Push Notifications":
+            - /url: /incident-management/notifications/notification-content-and-behavior/push-notifications
+        - listitem:
+          - link "Email Notifications":
+            - /url: /incident-management/notifications/notification-content-and-behavior/email-notifications
+        - listitem:
+          - link "Phone Notifications":
+            - /url: /incident-management/notifications/notification-content-and-behavior/phone-notifications
+        - listitem:
+          - link "SMS Notifications":
+            - /url: /incident-management/notifications/notification-content-and-behavior/sms-notifications
+        - listitem:
+          - link "WhatsApp":
+            - /url: /incident-management/notifications/notification-content-and-behavior/whatsapp-notifications
+      - heading "Notification Behavior#" [level=2]:
+        - link "Notification Behavior#":
+          - /url: "#notification-behavior"
+      - paragraph: PagerDuty bundles multiple notifications together to reduce noise for users. In certain circumstances, PagerDuty may send a generic message for incident notifications. You can also test and respond to notifications.
+      - heading "Notification Bundling#" [level=3]:
+        - link "Notification Bundling#":
+          - /url: "#notification-bundling"
+      - paragraph:
+        - text: When a user is assigned to multiple incidents, PagerDuty bundles notifications into a single summary message in an effort to reduce alert fatigue and distractions. All notification methods (
+        - link "push":
+          - /url: /incident-management/notifications/notification-content-and-behavior/push-notifications
+        - text: ","
+        - link "email":
+          - /url: /incident-management/notifications/notification-content-and-behavior/email-notifications
+        - text: ","
+        - link "phone":
+          - /url: /incident-management/notifications/notification-content-and-behavior/phone-notifications
+        - text: ", and"
+        - link "SMS":
+          - /url: /incident-management/notifications/notification-content-and-behavior/sms-notifications
+        - text: ) support notification bundling. Bundled notifications include information about all triggered incidents (i.e., incidents that are not acknowledged or resolved).
+      - paragraph: "The following examples assume a service named \"Nagios-Shopping-Cart\" has triggered five incidents within the previous minute. Here is what bundled notifications would look like for each notification method:"
+      - heading "Email#" [level=4]:
+        - link "Email#":
+          - /url: "#email"
+      - code: "You are assigned 5 triggered incidents in PagerDuty: Please visit the following URL to manage these incidents. https://your-subdomain.pagerduty.com/incidents 1) Incident #100 Opened on: Jan 1 at 12:00pm PST Service: Nagios-Shopping-Cart Description: Emergency in the server room Link: https://service-name.pagerduty.com/i/100"
+      - heading "Phone#" [level=4]:
+        - link "Phone#":
+          - /url: "#phone"
+      - paragraph:
+        - code: You have 5 triggered incidents on Nagios-Shopping-Cart. Press 4 to acknowledge all incidents. Press 6 to resolve all incidents. Press 0 for help or press * to repeat this message.
+      - paragraph: Minimize Notifications
+      - text: You can reduce the overall number of notifications that you receive by adding a delay to your
+      - link "notification rules":
+        - /url: /account-admin/user-profile/notification-rules
+      - text: . For example, adding a few-minutes delay allows more time for incidents to aggregate, and you can expect to receive fewer notifications during periods of high incident volume.
+      - heading "SMS#" [level=4]:
+        - link "SMS#":
+          - /url: "#sms"
+      - paragraph:
+        - code: "ALRT: #100,#101,#102,#103,#104 on Nagios-Shopping-Cart. Reply 14:Ack all, 16:Resolv all"
+      - heading "Generic Message Delivery#" [level=3]:
+        - link "Generic Message Delivery#":
+          - /url: "#generic-message-delivery"
+      - paragraph: When PagerDuty encounters issues generating the full contents of an incident notification, it sends a generic message instead. This ensures any on-call users are still alerted and can respond to incidents even if the expected details are not available in the notification. This generic message only applies to incident notifications and does not apply to other notification types.
+      - paragraph:
+        - text: "The generic message states:"
+        - code: You have a new incident update in PagerDuty. Open the mobile app or log in to view the full details.
+      - heading "Send Test Notifications#" [level=3]:
+        - link "Send Test Notifications#":
+          - /url: "#send-test-notifications"
+      - paragraph:
+        - text: See our
+        - link "Test a Contact Method":
+          - /url: /account-admin/user-profile/contact-information#test-a-contact-method
+        - text: section for more information.
+      - heading "Respond to Incident Notifications#" [level=3]:
+        - link "Respond to Incident Notifications#":
+          - /url: "#respond-to-incident-notifications"
+      - heading "Respond from the Mobile App#" [level=4]:
+        - link "Respond from the Mobile App#":
+          - /url: "#respond-from-the-mobile-app"
+      - paragraph:
+        - text: For more information about taking action on incidents in the mobile app, see
+        - link "Respond to Incidents in the Mobile App":
+          - /url: /get-started/mobile-app#respond-to-incidents-in-the-mobile-app
+        - text: .
+      - heading "Respond to an Email Notification#" [level=4]:
+        - link "Respond to an Email Notification#":
+          - /url: "#respond-to-an-email-notification"
+      - paragraph: "Responding to an email notification to acknowledge or resolve an incident is not supported. We recommend using one of the following methods to take action on an incident:"
+      - list:
+        - listitem:
+          - text: Web app (
+          - link "acknowledge":
+            - /url: /incident-management/incidents/overview#acknowledge-an-incident
+          - text: ","
+          - link "resolve":
+            - /url: /incident-management/incidents/overview#resolve-an-incident
+          - text: )
+        - listitem:
+          - link "Mobile app":
+            - /url: /get-started/mobile-app#respond-to-incidents-in-the-mobile-app
+        - listitem:
+          - link "Phone notification":
+            - /url: "#respond-to-a-phone-notification"
+        - listitem:
+          - link "SMS notification":
+            - /url: "#respond-to-an-sms-notification"
+      - heading "Respond to a Phone Notification#" [level=4]:
+        - link "Respond to a Phone Notification#":
+          - /url: "#respond-to-a-phone-notification"
+      - paragraph:
+        - text: Similar to
+        - link "SMS notifications":
+          - /url: "#respond-to-an-sms-notification"
+        - text: ", you can respond to phone notifications to acknowledge, resolve, or escalate an incident."
+      - paragraph:
+        - text: "An example phone notification states:"
+        - code: "PagerDuty Alert: You have one triggered incident on Signal Sciences. The failure is \"Check outside normal range - Warning\". Press 4 to acknowledge. Press 6 to resolve. Press 8 to escalate to the level 2 on call, User 2"
+        - text: .
+      - paragraph: "Enter the appropriate number on your phone's keypad to take one of the following actions:"
+      - list:
+        - listitem:
+          - strong: Acknowledge
+        - listitem:
+          - strong: Resolve
+        - listitem:
+          - strong: Escalate
+          - text: . This option is available if there is another level in the service's
+          - link "escalation policy":
+            - /url: /incident-management/schedules/escalation-policies
+          - text: .
+      - heading "Respond to an SMS Notification#" [level=4]:
+        - link "Respond to an SMS Notification#":
+          - /url: "#respond-to-an-sms-notification"
+      - paragraph:
+        - text: When you receive an SMS incident notification, you are prompted to
+        - strong: Ack
+        - text: ","
+        - strong: Resolv
+        - text: ", or"
+        - strong: Escal8
+        - text: it. The specific code you receive for each action may vary, but
+        - strong: Ack
+        - text: will always end in
+        - code: "4"
+        - text: ","
+        - strong: Resolv
+        - text: will always end in
+        - code: "6"
+        - text: ", and"
+        - strong: Escal8
+        - text: will always end in
+        - code: "8"
+        - text: .
+      - paragraph: "The following example assumes there is an incident on a service named \"Signal Sciences\":"
+      - paragraph:
+        - img "A screenshot of an SMS thread on iOS demonstrating how to acknowledge an incident via SMS notification"
+        - emphasis: Acknowledge an incident via SMS notification
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Notification Content":
+              - /url: "#notification-content"
+          - listitem:
+            - link "Notification Behavior":
+              - /url: "#notification-behavior"
+          - listitem:
+            - link "Notification Bundling":
+              - /url: "#notification-bundling"
+          - listitem:
+            - link "Generic Message Delivery":
+              - /url: "#generic-message-delivery"
+          - listitem:
+            - link "Send Test Notifications":
+              - /url: "#send-test-notifications"
+          - listitem:
+            - link "Respond to Incident Notifications":
+              - /url: "#respond-to-incident-notifications"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

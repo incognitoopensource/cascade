@@ -1,0 +1,518 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Account
+    - list:
+      - listitem:
+        - link "Overview":
+          - /url: /account-admin
+      - listitem:
+        - link "Account Settings":
+          - /url: /account-admin/account-settings
+      - listitem:
+        - link "Settings":
+          - /url: /account-admin/settings
+      - listitem:
+        - link "Security, Privacy, and Compliance":
+          - /url: /account-admin/security-privacy-and-compliance
+      - listitem:
+        - link "Billing":
+          - /url: /account-admin/billing
+      - listitem:
+        - link "Safelist IPs":
+          - /url: /account-admin/safelist-ips
+        - button "Expand Safelist IPs"
+      - listitem:
+        - link "API Access Keys":
+          - /url: /account-admin/api-access-keys
+      - listitem:
+        - link "Support Portal FAQ":
+          - /url: /account-admin/support-portal-faq
+      - listitem:
+        - link "Account Subdomains":
+          - /url: /account-admin/account-subdomains
+      - listitem:
+        - link "Time Zone Settings":
+          - /url: /account-admin/time-zone-settings
+    - paragraph: Users & Teams
+    - list:
+      - listitem:
+        - link "Manage Users":
+          - /url: /account-admin/manage-users
+        - button "Expand Manage Users"
+      - listitem:
+        - link "Teams":
+          - /url: /account-admin/teams
+      - listitem:
+        - link "Tagging":
+          - /url: /account-admin/tagging
+    - paragraph: User Profile
+    - list:
+      - listitem:
+        - link "User Profile":
+          - /url: /account-admin/user-profile
+        - button "Collapse User Profile" [expanded]
+        - list:
+          - listitem:
+            - link "Contact Information":
+              - /url: /account-admin/user-profile/contact-information
+          - listitem:
+            - link "Notification Rules":
+              - /url: /account-admin/user-profile/notification-rules
+          - listitem:
+            - link "User Settings":
+              - /url: /account-admin/user-profile/user-settings
+          - listitem:
+            - link "My Profile":
+              - /url: /account-admin/user-profile/my-profile
+    - paragraph: Identity & Access
+    - list:
+      - listitem:
+        - link "Single Sign-On (SSO)":
+          - /url: /account-admin/sso
+        - button "Expand Single Sign-On (SSO)"
+      - listitem:
+        - link "User Roles":
+          - /url: /account-admin/user-roles
+      - listitem:
+        - link "Advanced Permissions":
+          - /url: /account-admin/advanced-permissions
+    - paragraph: Billing
+    - list:
+      - listitem:
+        - link "Cancel Your Account":
+          - /url: /account-admin/billing/cancel-your-account
+      - listitem:
+        - link "Vendor Form":
+          - /url: /account-admin/billing/vendor-form
+      - listitem:
+        - link "Form W-9":
+          - /url: /account-admin/billing/w-9
+    - paragraph: Security
+    - list:
+      - listitem:
+        - link "Security Hygiene for the Current Cyber Threat Landscape":
+          - /url: /account-admin/security-hygiene-for-the-current-cyber-threat-landscape
+      - listitem:
+        - link "PagerDuty and CISA 0-Day Vulnerability Remediation Timelines":
+          - /url: /account-admin/pagerduty-and-cisa-0-day-vulnerability-remediation-timelines
+      - listitem:
+        - link "PagerDuty Log4j Zero-Day Vulnerability Updates":
+          - /url: /account-admin/pagerduty-log4j-zero-day-vulnerability
+      - listitem:
+        - link "PagerDuty Runbook Automation Self-Hosted / Rundeck Key Pair Misconfiguration":
+          - /url: /account-admin/pagerduty-rundeck-automation-self-hosted-key-pair-misconfiguration
+      - listitem:
+        - link "Sisense Compromise":
+          - /url: /account-admin/sisense-compromise
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Account & Admin
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Account & Admin":
+          - /url: /account-admin
+        - link "User Profile":
+          - /url: /account-admin/user-profile
+        - text: Notification Rules
+      - heading "Notification Rules" [level=1]
+      - paragraph: Configure how and when you're alerted for high- and low-urgency incidents, responder invites, and on-call shift changes.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /account-admin/user-profile/notification-rules.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: Notification rules determine how you are notified when an incident is assigned to you. This applies to both the frequency of notifications and the methods used — push notifications, phone calls, SMS, email, and Slack. You can configure different sets of rules for high and low-urgency incidents, as well as when incidents change.
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: User Icon
+        - strong: My Profile
+        - text: instead of
+        - strong: Settings
+        - text: throughout this article.
+      - paragraph: User Permissions
+      - list:
+        - listitem: All users can create, edit, and delete their own notification rules.
+        - listitem: Admins and Global Admins can create, edit, and delete notification rules for all users except the Account Owner.
+        - listitem: The Account Owner can create, edit, and delete notification rules for all users.
+      - paragraph: Requirement
+      - text: You must first
+      - link "add contact methods":
+        - /url: "#add-a-contact-method"
+      - text: to your user profile to configure notification rules.
+      - paragraph: "The following notification rule types are available:"
+      - table:
+        - rowgroup:
+          - row "Notification Rule Type Description":
+            - columnheader "Notification Rule Type"
+            - columnheader "Description"
+        - rowgroup:
+          - row "When someone invites me to respond to an incident Notification rules for being added as a responder to an incident.":
+            - cell "When someone invites me to respond to an incident":
+              - strong: When someone invites me to respond to an incident
+            - cell "Notification rules for being added as a responder to an incident."
+          - row "When a high-urgency incident is assigned to me Notification rules for high-urgency incident assignments.":
+            - cell "When a high-urgency incident is assigned to me":
+              - strong: When a high-urgency incident is assigned to me
+            - cell "Notification rules for high-urgency incident assignments."
+          - row "When a high-urgency incident assigned to me changes Notification rules for assigned high-urgency incidents that are acknowledged, escalated, or resolved.":
+            - cell "When a high-urgency incident assigned to me changes":
+              - strong: When a high-urgency incident assigned to me changes
+            - cell "Notification rules for assigned high-urgency incidents that are acknowledged, escalated, or resolved."
+          - row "When a low-urgency incident is assigned to me Notification rules for low-urgency incident assignments.":
+            - cell "When a low-urgency incident is assigned to me":
+              - strong: When a low-urgency incident is assigned to me
+            - cell "Notification rules for low-urgency incident assignments."
+          - row "When an incident I am subscribed to has a status update Notification rules for status updates on incidents you are subscribed to.":
+            - cell "When an incident I am subscribed to has a status update":
+              - strong: When an incident I am subscribed to has a status update
+            - cell "Notification rules for status updates on incidents you are subscribed to."
+          - row "Before I go on-call or off-call Notification rules that alert you before you go on or off call.":
+            - cell "Before I go on-call or off-call":
+              - strong: Before I go on-call or off-call
+            - cell "Notification rules that alert you before you go on or off call."
+          - row "Shift Agent notifications Notification rules for upcoming shift conflicts and shift coverage requests.":
+            - cell "Shift Agent notifications":
+              - strong: Shift Agent notifications
+            - cell "Notification rules for upcoming shift conflicts and shift coverage requests."
+      - paragraph: Best Practice
+      - text: PagerDuty strongly recommends adding multiple channels to your notification rules. Push notifications have the highest reliability of all delivery methods, so if a third-party SMS or voice carrier experiences an outage, a push notification rule ensures you can still be notified.
+      - heading "When Someone Invites Me to Respond to an Incident#" [level=2]:
+        - link "When Someone Invites Me to Respond to an Incident#":
+          - /url: "#when-someone-invites-me-to-respond-to-an-incident"
+      - paragraph:
+        - text: When a user requests your help as a responder on an incident, PagerDuty sends
+        - link "responder notifications":
+          - /url: /incident-management/incidents/add-responders#responder-notifications
+        - text: using your
+        - link "high-urgency notification rules":
+          - /url: "#when-a-high-urgency-incident-is-assigned-to-me"
+        - text: .
+      - paragraph:
+        - text: When you receive a responder notification, you are prompted to
+        - strong: Accept
+        - text: or
+        - strong: Decline
+        - text: the request.
+      - heading "When a High-Urgency Incident Is Assigned to Me#" [level=2]:
+        - link "When a High-Urgency Incident Is Assigned to Me#":
+          - /url: "#when-a-high-urgency-incident-is-assigned-to-me"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Notification Rules
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: High urgency incident notifications
+          - text: ", click"
+          - strong: +
+          - text: .
+        - listitem:
+          - text: Enter the number of minutes PagerDuty must wait before sending the notification. The default is
+          - strong: 0 minutes
+          - text: ", which sends the notification immediately."
+        - listitem: Select the contact method you want to be notified on. You can use the same contact method in multiple notification rules.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - paragraph: Stagger Notification Rules
+      - paragraph: "Set a short delay between notification rules so you are not notified simultaneously across all contact methods. For example:"
+      - list:
+        - listitem: A push notification immediately (0 minutes) after assignment
+        - listitem: A phone call after 1 minute
+        - listitem: A Slack notification after 2 minutes
+        - listitem: An email after 3 minutes
+        - listitem: An SMS after 4 minutes
+      - paragraph: Escalation Timeout Interaction
+      - text: If a notification rule delay is greater than an escalation policy's
+      - link "escalation timeout":
+        - /url: /incident-management/schedules/escalation-policies#escalation-timeout
+      - text: ", and an incident escalates to the same user at the next escalation level, that user may receive notifications from the previous escalation level once the configured delay elapses."
+      - heading "When a High-Urgency Incident Assigned to Me Changes#" [level=2]:
+        - link "When a High-Urgency Incident Assigned to Me Changes#":
+          - /url: "#when-a-high-urgency-incident-assigned-to-me-changes"
+      - paragraph: Create notification rules to receive a notification whenever one of your high-urgency incidents changes status — acknowledged, resolved, or escalated.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Notification Rules
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: High urgency incident state changes
+          - text: ", click"
+          - strong: +
+          - text: .
+        - listitem:
+          - text: "In the first dropdown, select the incident state you want to be notified about:"
+          - strong: Acknowledged
+          - text: ","
+          - strong: Resolved
+          - text: ", or"
+          - strong: Escalated
+          - text: .
+        - listitem: In the second dropdown, select the contact method to notify.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - paragraph: For PagerDuty to deliver a status-change notification, you must have already received a standard high-urgency notification on that channel. If your incident is acknowledged, resolved, or escalated before your initial notification delay elapses — for example, by another user or via the API — you will not receive a status-change notification.
+      - paragraph: Additionally, if you acknowledge or resolve your own incident, you will not receive a status-change notification even if you have a rule configured.
+      - paragraph: Acknowledgement Reassigns Before Notifications
+      - paragraph: If a user not assigned to an incident acknowledges it, the incident is reassigned to them. Only the current assignee receives notifications, so the originally assigned user is not notified.
+      - paragraph:
+        - text: For example, if User B (not currently assigned) clicks
+        - strong: Acknowledge
+        - text: "on an incident assigned to User A:"
+      - list:
+        - listitem: The incident is reassigned to User B.
+        - listitem: Status-change notifications are sent only to User B.
+        - listitem: User A does not receive a notification because they are no longer assigned.
+      - heading "When a Low-Urgency Incident Is Assigned to Me#" [level=2]:
+        - link "When a Low-Urgency Incident Is Assigned to Me#":
+          - /url: "#when-a-low-urgency-incident-is-assigned-to-me"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Notification Rules
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: Low urgency incident notifications
+          - text: ", click"
+          - strong: +
+          - text: .
+        - listitem:
+          - text: Enter the number of minutes PagerDuty must wait before sending the notification. The default is
+          - strong: 0 minutes
+          - text: ", which sends the notification immediately."
+        - listitem: Select the contact method you want to be notified on. You can use the same contact method in multiple notification rules.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "When an Incident I Am Subscribed to Has a Status Update#" [level=2]:
+        - link "When an Incident I Am Subscribed to Has a Status Update#":
+          - /url: "#when-an-incident-i-am-subscribed-to-has-a-status-update"
+      - paragraph:
+        - text: Configure notification preferences for status updates on incidents you are
+        - link "subscribed":
+          - /url: /incident-management/communicate/communicate-with-stakeholders#add-subscribers-to-an-incident
+        - text: to.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Notification Rules
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: Incident status updates
+          - text: ", click"
+          - strong: +
+          - text: .
+        - listitem: In the dropdown, select a contact method.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - paragraph: To add additional contact methods, repeat the steps above. To edit a rule, click to the right of it. To remove a rule, click to the right of it.
+      - heading "On-Call Handoff Notifications#" [level=2]:
+        - link "On-Call Handoff Notifications#":
+          - /url: "#on-call-handoff-notifications"
+      - paragraph: On-call handoff notifications (OCHONs) alert you up to 48 hours before you go on or off call. These notifications can only be sent as a push notification or email.
+      - paragraph: Requirements
+      - paragraph: "All three of the following conditions must be met for OCHONs to send:"
+      - list:
+        - listitem: You must have on-call handoff notifications configured in your user profile (instructions below).
+        - listitem:
+          - text: You must be a
+          - link "target":
+            - /url: /incident-management/schedules/escalation-policies#escalation-targets
+          - text: on an escalation policy.
+        - listitem:
+          - text: The escalation policy must have OCHONs enabled. If the escalation policy is attached to a service, OCHONs are always enabled. If it is not attached to a service, follow the instructions in
+          - link "Escalation Policy Basics":
+            - /url: /incident-management/schedules/escalation-policies#on-call-handoff-notification-settings
+          - text: to enable it.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Notification Rules
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: On-call and off-call notifications
+          - text: ", click"
+          - strong: +
+          - text: .
+        - listitem: "Enter the following information:"
+      - table:
+        - rowgroup:
+          - row "Field Value":
+            - columnheader "Field"
+            - columnheader "Value"
+        - rowgroup:
+          - row "Hours before shift Enter the number of hours before your shift that you want to be notified.":
+            - cell "Hours before shift":
+              - strong: Hours before shift
+            - cell "Enter the number of hours before your shift that you want to be notified."
+          - row "Notification timing Select whether to be notified before going on call, off call, or both.":
+            - cell "Notification timing":
+              - strong: Notification timing
+            - cell "Select whether to be notified before going on call, off call, or both."
+          - 'row "Contact method Select a contact method: mobile app push notification or email."':
+            - cell "Contact method":
+              - strong: Contact method
+            - 'cell "Select a contact method: mobile app push notification or email."'
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "Shift Agent Notifications#" [level=2]:
+        - link "Shift Agent Notifications#":
+          - /url: "#shift-agent-notifications"
+      - paragraph:
+        - text: Configure
+        - link "Shift Agent":
+          - /url: /ai-automation/advance/shift-agent
+        - text: notifications to receive updates on upcoming shift conflicts and shift coverage requests.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Notification Rules
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: Shift agent notifications
+          - text: ", click to add a new rule."
+        - listitem: Select the Slack account where you want to receive notifications.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "Edit a Notification Rule#" [level=2]:
+        - link "Edit a Notification Rule#":
+          - /url: "#edit-a-notification-rule"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Notification Rules
+          - text: .
+        - listitem: Click to the right of the notification rule you want to edit.
+        - listitem: Make the required changes.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "Delete a Notification Rule#" [level=2]:
+        - link "Delete a Notification Rule#":
+          - /url: "#delete-a-notification-rule"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Notification Rules
+          - text: .
+        - listitem: Click to the right of the notification rule you want to delete.
+        - listitem: Accept the confirmation.
+      - heading "Temporarily Disable Notifications#" [level=2]:
+        - link "Temporarily Disable Notifications#":
+          - /url: "#temporarily-disable-notifications"
+      - paragraph:
+        - text: If you are going on vacation or will be unavailable for a period of time, PagerDuty recommends
+        - link "creating an override":
+          - /url: /incident-management/schedules/edit-schedules#create-overrides
+        - text: for any schedule on which you are on call. This ensures coverage if an incident is assigned to you while you are unavailable.
+      - paragraph:
+        - text: You can create overrides in the web app, mobile app, or
+        - link "via the API":
+          - /url: /developer/api/reference/rest/schedules/create-schedule-override
+        - text: .
+      - paragraph:
+        - text: To ensure you do not receive notifications while unavailable, you can also
+        - link "delete your notification rules":
+          - /url: "#delete-a-notification-rule"
+        - text: .
+      - paragraph: What Deleting Notification Rules Does Not Do
+      - paragraph:
+        - text: Deleting notification rules does not prevent incidents from being assigned to you. Incidents can still be assigned and
+        - link "reassigned":
+          - /url: /incident-management/incidents/reassign-incidents#reassign-an-incident
+        - text: to you as long as you remain on call on a schedule or part of an escalation policy — you will simply not be notified of them.
+      - paragraph: Deleting notification rules also does not remove your contact methods. When you are ready to receive notifications again, return to your profile and re-add notification rules.
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "When Someone Invites Me to Respond to an Incident":
+              - /url: "#when-someone-invites-me-to-respond-to-an-incident"
+          - listitem:
+            - link "When a High-Urgency Incident Is Assigned to Me":
+              - /url: "#when-a-high-urgency-incident-is-assigned-to-me"
+          - listitem:
+            - link "When a High-Urgency Incident Assigned to Me Changes":
+              - /url: "#when-a-high-urgency-incident-assigned-to-me-changes"
+          - listitem:
+            - link "When a Low-Urgency Incident Is Assigned to Me":
+              - /url: "#when-a-low-urgency-incident-is-assigned-to-me"
+          - listitem:
+            - link "When an Incident I Am Subscribed to Has a Status Update":
+              - /url: "#when-an-incident-i-am-subscribed-to-has-a-status-update"
+          - listitem:
+            - link "On-Call Handoff Notifications":
+              - /url: "#on-call-handoff-notifications"
+          - listitem:
+            - link "Shift Agent Notifications":
+              - /url: "#shift-agent-notifications"
+          - listitem:
+            - link "Edit a Notification Rule":
+              - /url: "#edit-a-notification-rule"
+          - listitem:
+            - link "Delete a Notification Rule":
+              - /url: "#delete-a-notification-rule"
+          - listitem:
+            - link "Temporarily Disable Notifications":
+              - /url: "#temporarily-disable-notifications"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert
