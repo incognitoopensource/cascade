@@ -84,7 +84,7 @@ try {
   await page.screenshot({ path: path.join(outDir, "verify-team-admin.png") });
 
   // 4. Invite flow
-  await page.fill("#invite-email", "newhire@cascade.dev");
+  await page.fill("#invite-email", `newhire-${Date.now()}@cascade.dev`);
   await page.click('button:has-text("Invite")');
   await page.waitForSelector("text=Invite created", { timeout: 10000 });
   const inviteLink = await page.locator('input[readonly]').first().inputValue();

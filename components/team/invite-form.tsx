@@ -15,7 +15,7 @@ export function InviteForm({ teamId, slug }: { teamId: string; slug: string }) {
 
   return (
     <div className="space-y-4">
-      <form action={action} className="grid gap-3 sm:grid-cols-[1fr_150px_auto] sm:items-end">
+      <form action={action} className="space-y-3">
         <input type="hidden" name="teamId" value={teamId} />
         <input type="hidden" name="slug" value={slug} />
         <div>
@@ -38,7 +38,7 @@ export function InviteForm({ teamId, slug }: { teamId: string; slug: string }) {
             ))}
           </select>
         </div>
-        <SubmitButton pendingLabel="Inviting…" className="btn btn-primary">
+        <SubmitButton pendingLabel="Inviting…" className="btn btn-primary w-full">
           Invite
         </SubmitButton>
       </form>
