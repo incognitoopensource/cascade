@@ -1,0 +1,130 @@
+/**
+ * Click-through verification for Cascade Phase 1.
+ * Uses Playwright core (bundled with the locally installed REA CLI) against
+ * the running dev server on http://127.0.0.1:3000.
+ *
+ * Run: NODE_PATH=/opt/homebrew/lib/node_modules/rea-agents/node_modules node scripts/verify-ui.mjs
+ */
+import { createRequire } from "node:module";
+const require = createRequire(import.meta.url);
+const { chromium } = require("/opt/homebrew/lib/node_modules/rea-agents/node_modules/playwright-core");
+import fs from "node:fs";
+import path from "node:path";
+
+const EXEC =
+  "/Users/wamik/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing";
+const BASE = "http://127.0.0.1:3000";
+const outDir = path.join(import.meta.dirname, "..", "evidence", "phase1");
+fs.mkdirSync(outDir, { recursive: true });
+
+let failures = 0;
+function check(label, condition, detail = "") {
+  console.log(`${condition ? "PASS" : "FAIL"} ${label}${detail ? ` — ${detail}` : ""}`);
+  if (!condition) failures += 1;
+}
+
+async function signIn(page, email) {
+  await page.goto(`${BASE}/login`, { waitUntil: "load" });
+  await page.waitForTimeout(3500);
+  await page.fill("#email", email);
+  await page.waitForTimeout(1500);
+  await page.click('button:has-text("Continue")');
+  await page.waitForSelector("#password", { timeout: 10000 });
+  await page.fill("#password", "demo1234");
+  await Promise.all([
+    page.waitForURL("**/dashboard", { timeout: 15000 }),
+    page.click('button:has-text("Sign in")'),
+  ]);
+  await page.waitForSelector("h1", { timeout: 15000 });
+}
+
+const browser = await chromium.launch({ executablePath: EXEC, headless: true });
+
+try {
+  // ---------- Admin ----------
+  const admin = await browser.newContext({ viewport: { width: 1280, height: 860 } });
+  const page = await admin.newPage();
+
+  // 1. Wrong password is rejected
+  await page.goto(`${BASE}/login`, { waitUntil: "load" });
+  await page.waitForTimeout(3500);
+  await page.fill("#email", "ada@cascade.dev");
+  await page.waitForTimeout(1200);
+  await page.click('button:has-text("Continue")');
+  await page.waitForSelector("#password");
+  await page.fill("#password", "wrongpass");
+  await page.click('button:has-text("Sign in")');
+  await page.waitForTimeout(1500);
+  check(
+    "wrong password shows an error and stays on /login",
+    page.url().includes("/login") && (await page.locator('[role="alert"]').count()) > 0,
+  );
+
+  // 2. Real sign-in
+  await signIn(page, "ada@cascade.dev");
+  check("admin lands on dashboard", page.url().endsWith("/dashboard"));
+  check(
+    "dashboard greets the user",
+    (await page.locator("h1").innerText()).includes("Welcome back, Ada"),
+  );
+  await page.screenshot({ path: path.join(outDir, "verify-dashboard.png"), fullPage: false });
+
+  // 3. Team page + membership list
+  await page.click('a:has-text("Platform")');
+  await page.waitForURL("**/dashboard/teams/platform");
+  await page.waitForSelector("h1");
+  check(
+    "team page lists members",
+    (await page.locator("text=Miguel Santos").count()) > 0,
+  );
+  check(
+    "admin sees invite controls",
+    (await page.locator('text=Invite a teammate').count()) > 0,
+  );
+  await page.screenshot({ path: path.join(outDir, "verify-team-admin.png") });
+
+  // 4. Invite flow
+  await page.fill("#invite-email", "newhire@cascade.dev");
+  await page.click('button:has-text("Invite")');
+  await page.waitForSelector("text=Invite created", { timeout: 10000 });
+  const inviteLink = await page.locator('input[readonly]').first().inputValue();
+  check("invite link generated", inviteLink.includes("/invites/"));
+
+  // 5. Sign out
+  await page.click('button:has-text("Sign out")');
+  await page.waitForURL("**/login", { timeout: 10000 });
+  check("sign out returns to /login", page.url().includes("/login"));
+
+  // ---------- Viewer ----------
+  const viewerCtx = await browser.newContext({ viewport: { width: 1280, height: 860 } });
+  const viewer = await viewerCtx.newPage();
+  await signIn(viewer, "priya@cascade.dev");
+  check("viewer can sign in", viewer.url().endsWith("/dashboard"));
+  await viewer.goto(`${BASE}/dashboard/teams/platform`, { waitUntil: "load" });
+  await viewer.waitForSelector("h1");
+  check(
+    "viewer sees read-only notice",
+    (await viewer.locator("text=Viewer").count()) > 0 &&
+      (await viewer.locator("text=Member management controls are visible to admins only").count()) > 0,
+  );
+  check(
+    "viewer has no invite form",
+    (await viewer.locator("#invite-email").count()) === 0,
+  );
+  check(
+    "viewer has no role selects",
+    (await viewer.locator('select[name="role"]').count()) === 0,
+  );
+  await viewer.screenshot({ path: path.join(outDir, "verify-team-viewer.png") });
+
+  // ---------- Guards ----------
+  const anon = await browser.newContext();
+  const anonPage = await anon.newPage();
+  await anonPage.goto(`${BASE}/dashboard`, { waitUntil: "load" });
+  check("anonymous /dashboard redirects to /login", anonPage.url().includes("/login"));
+} finally {
+  await browser.close();
+}
+
+console.log(failures === 0 ? "\nALL CLICK-THROUGH CHECKS PASSED" : `\n${failures} CHECK(S) FAILED`);
+process.exit(failures === 0 ? 0 : 1);

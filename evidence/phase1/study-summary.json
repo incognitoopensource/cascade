@@ -1,0 +1,841 @@
+{
+  "homepage": {
+    "evidence_id": "ev_42a2226b430664b0571e2dce2b29dcc42fa1a16de52497cecc61d1b16df554ac",
+    "provider": "rea-playwright-browser-scenario",
+    "finalUrl": "https://www.pagerduty.com/",
+    "title": "PagerDuty: The AI-First Operations Platform",
+    "h1": "<span class=\"booth-rise inline-block\" style=\"animation-delay:150ms\">See</span> <span class=\"booth-rise inline-block\" style=\"animation-delay:240ms\">PagerDuty</span> <span class=\"booth-rise inline-block\" style=\"animation-delay:330ms\">at</span> <span class=\"booth-rise inline-block\" style=\"animation-del",
+    "a11y_text": "- document:\n  - link \"Meet us at AWS re:Invent. Book 1:1 time with a PagerDuty Expert.Learn more\":\n    - /url: https://info.pagerduty.com/PagerDutyAWSreInvent2026.html\n  - link \"Migrating from Opsgenie? Check our offer.Learn more\":\n    - /url: https://www.pagerduty.com/migrate-from-opsgenie/\n  - link \"Meet us at AWS re:Invent. Book 1:1 time with a PagerDuty Expert.Learn more\":\n    - /url: https://info.pagerduty.com/PagerDutyAWSreInvent2026.html\n  - button \"Dismiss top banner\"\n  - navigation \"Main navigation\":\n    - list \"Main menu\":\n      - listitem:\n        - link \"PagerDuty logo\":\n          - /url: /\n          - img \"PagerDuty logo\"\n      - listitem:\n        - list \"Main PagerDuty services and content\":\n          - listitem:\n            - text: Products\n            - radio \"Products\"\n          - listitem:\n            - text: Solutions\n            - radio \"Solutions\"\n          - listitem:\n            - link \"Pricing\":\n              - /url: /pricing/\n          - listitem:\n            - text: Company\n            - radio \"Company\"\n          - listitem:\n            - text: Resources\n            - radio \"Resources\"\n      - listitem:\n        - list \"Search and Language\":\n          - listitem:\n            - link \"Search\":\n              - /url: /search/\n              - img \"Search\"\n          - listitem:\n            - checkbox \"Choose Language\"\n            - img \"Choose Language\"\n          - listitem:\n            - link \"Contact Us\":\n              - /url: /contact-us/\n      - listitem:\n        - link \"Log In\":\n          - /url: https://app.pagerduty.com/\n      - listitem:\n        - link \"Start for Free\":\n          - /url: /sign-up/\n    - group \"Dropdowns\"\n  - main:\n    - region \"PagerDuty at AWS re:Invent\":\n      - paragraph: \"AWS re:Invent · Booth #1280\"\n      - heading \"See PagerDuty at AWS re:Invent\" [level=1]\n      - paragraph: November 30 – December 4 in Las Vegas\n      - link \"Book a meeting\":\n        - /url: https://pagerduty.jifflenow.com/external-request/awsreinvent2026/meeting-request?token=c27db6b6dab87c1242ea&utm_campaign=grow-revenue_aws-reinvent&utm_medium=pdweb&utm_source=aws&utm_content=_\n      - link \"Learn more\":\n        - /url: https://info.pagerduty.com/PagerDutyAWSreInvent2026.html?utm_campaign=grow-revenue_aws-reinvent&utm_medium=pdweb&utm_source=aws&utm_content=_\n      - navigation \"Booth destinations\":\n        - list:\n          - listitem:\n            - link \"Meet Paige\":\n              - /url: /platform/ai-agents/sre/\n          - listitem:\n            - link \"PD Reliability Platform\":\n              - /url: /platform/\n          - listitem:\n            - link \"PD Labs\":\n              - /url: /pd-labs/\n    - paragraph: Fall launch 2026\n    - heading \"Operations in the AI Era\" [level=2]\n    - paragraph: Introducing Paige, PD Reliability Platform, and PD Labs.\n    - link \"See what's new\":\n      - /url: /whats-new/\n    - link \"Meet Paige\":\n      - /url: /platform/ai-agents/sre/\n    - link \"Paige, SRE Agent\":\n      - /url: /platform/ai-agents/sre/\n      - img \"Paige, SRE Agent\"\n    - link \"PD Reliability Platform\":\n      - /url: /platform/\n      - img \"PD Reliability Platform\"\n    - link \"PD Labs\":\n      - /url: /pd-labs/\n      - img \"PD Labs\"\n    - paragraph: Trusted by 70% of Fortune 100\n    - img \"FOX\"\n    - img \"Zoom\"\n    - img \"Spotify\"\n    - img \"Twilio\"\n    - img \"TUI\"\n    - img \"Cox Automotive\"\n    - img \"FOX\"\n    - img \"Zoom\"\n    - img \"Spotify\"\n    - img \"Twilio\"\n    - img \"TUI\"\n    - img \"Cox Automotive\"\n    - img \"FOX\"\n    - img \"Zoom\"\n    - img \"Spotify\"\n    - img \"Twilio\"\n    - img \"TUI\"\n    - img \"Cox Automotive\"\n    - button \"Practitioners / Developers\"\n    - button \"Technical Leaders\"\n    - heading \"Made for teams who want to build, not firefight\" [level=2]\n    - text: Reduced Disruptions\n    - paragraph: 59%\n    - paragraph: SRE Agent handles incidents and fixes. You step in when it matters.\n    - link \"Total Economic Impact study\":\n      - /url: /newsroom/forrester-tei/\n    - text: More Productive T",
+    "inputs": [
+      {
+        "type": "radio",
+        "name": "dropdown-visibility",
+        "id": "target-dd-products",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "dropdown-visibility"
+      },
+      {
+        "type": "radio",
+        "name": "dropdown-visibility",
+        "id": "target-dd-solutions",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "dropdown-visibility"
+      },
+      {
+        "type": "radio",
+        "name": "dropdown-visibility",
+        "id": "target-dd-company",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "dropdown-visibility"
+      },
+      {
+        "type": "radio",
+        "name": "dropdown-visibility",
+        "id": "target-dd-resources",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "dropdown-visibility"
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "radio",
+        "name": "dropdown-visibility",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "dropdown-visibility"
+      },
+      {
+        "type": "radio",
+        "name": "dropdown-subtab-visibility",
+        "id": "target-products-products",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "dropdown-subtab-visibility"
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": "checkbox",
+        "name": "ot-group-id-C0002",
+        "id": "ot-group-id-C0002",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "ot-group-id-C0002"
+      },
+      {
+        "type": "checkbox",
+        "name": "ot-group-id-C0003",
+        "id": "ot-group-id-C0003",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "ot-group-id-C0003"
+      },
+      {
+        "type": "checkbox",
+        "name": "ot-group-id-C0004",
+        "id": "ot-group-id-C0004",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "ot-group-id-C0004"
+      },
+      {
+        "type": "text",
+        "name": "vendor-search-handler",
+        "id": "vendor-search-handler",
+        "placeholder": "Search…",
+        "ariaLabel": "Cookie list search",
+        "label": "Cookie list search"
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": "select-all-hosts-groups-handler",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "select-all-hosts-groups-handler"
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": "select-all-vendor-groups-handler",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "select-all-vendor-groups-handler"
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": "select-all-vendor-leg-handler",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "select-all-vendor-leg-handler"
+      },
+      {
+        "type": "checkbox",
+        "name": null,
+        "id": "chkbox-id",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "chkbox-id"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Annual_Sales__c",
+        "id": "DemandBase_Annual_Sales__c",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Annual_Sales__c"
+      },
+      {
+        "type": "hidden",
+        "name": "db_b2b",
+        "id": "db_b2b",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "db_b2b"
+      },
+      {
+        "type": "hidden",
+        "name": "db_b2c",
+        "id": "db_b2c",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "db_b2c"
+      }
+    ],
+    "selects": [
+      {
+        "type": null,
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": null,
+        "name": "lang-switcher",
+        "id": "lang-selector",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "lang-switcher"
+      }
+    ],
+    "buttons": [
+      "Practitioners / Developers",
+      "Technical Leaders",
+      "Watch now 2:14",
+      "Paige, SRE Agent Shift from reactive to proactive with Paige, SRE Agent as your first line of defense, every step of the incident.",
+      "PD Reliability Platform Incident detection, investigation and remediation by blended teams of agents + humans. Learn from every incident to continuously improve developer and responder performance. Prevent future disruptions before they happen.",
+      "PD Labs Stay ahead of what’s next with an AI innovation center dedicated to helping you tackle new challenges.",
+      "Paige, SRE Agent",
+      "PD Reliability Platform",
+      "PD Labs",
+      "Cookies Settings",
+      "Back Button",
+      "Filter Button",
+      "Clear",
+      "Apply",
+      "Cancel",
+      "Confirm My Choices",
+      "Allow All"
+    ],
+    "links": [
+      {
+        "href": "'+(e.split(",
+        "text": "x"
+      },
+      {
+        "href": "'+e.split(",
+        "text": "x"
+      },
+      {
+        "href": "'+B(e)+'",
+        "text": "x"
+      },
+      {
+        "href": "#",
+        "text": "___"
+      },
+      {
+        "href": "https://info.pagerduty.com/PagerDutyAWSreInvent2026.html",
+        "text": "Meet us at AWS re:Invent. Book 1:1 time with a PagerDuty Expert. Learn more"
+      },
+      {
+        "href": "https://www.pagerduty.com/migrate-from-opsgenie/",
+        "text": "Migrating from Opsgenie? Check our offer. Learn more"
+      },
+      {
+        "href": "https://info.pagerduty.com/PagerDutyAWSreInvent2026.html",
+        "text": "Meet us at AWS re:Invent. Book 1:1 time with a PagerDuty Expert. Learn more"
+      },
+      {
+        "href": "/pricing/",
+        "text": "Pricing"
+      },
+      {
+        "href": "/search/",
+        "text": "Search"
+      },
+      {
+        "href": "/",
+        "text": "English"
+      },
+      {
+        "href": "/de/",
+        "text": "Deutsch"
+      },
+      {
+        "href": "/fr/",
+        "text": "Français"
+      },
+      {
+        "href": "https://www.pagerduty.co.jp/",
+        "text": "日本語"
+      },
+      {
+        "href": "/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "https://app.pagerduty.com/",
+        "text": "Log In"
+      },
+      {
+        "href": "/sign-up/",
+        "text": "Start for Free"
+      },
+      {
+        "href": "/platform/",
+        "text": "PD Reliability Platform AI-first platform for resilience and prevention"
+      },
+      {
+        "href": "/platform/ai-agents/sre/",
+        "text": "Paige, PagerDuty’s SRE Agent AI-assisted triage, detection, and resolution"
+      },
+      {
+        "href": "/platform/incident-management/",
+        "text": "Incident Management End-to-end orchestration for rapid issue resolution"
+      },
+      {
+        "href": "/platform/signal-intelligence/",
+        "text": "Signal Intelligence Apply AIOps for fewer alerts, faster resolution"
+      },
+      {
+        "href": "/platform/automation/",
+        "text": "Automation Accelerate critical work at scale"
+      },
+      {
+        "href": "/pd-labs/",
+        "text": "PD Labs AI innovation center for what's next in reliability"
+      },
+      {
+        "href": "/drops/",
+        "text": "Monthly Drops Learn more about new Generally Available and Early Access features"
+      },
+      {
+        "href": "/integrations/",
+        "text": "750+ Integrations"
+      },
+      {
+        "href": "/request-a-demo/",
+        "text": "Request a Demo"
+      },
+      {
+        "href": "/whats-new/",
+        "text": "What's New"
+      },
+      {
+        "href": "/solutions/incident-management-transformation/",
+        "text": "Incident Management Transformation"
+      },
+      {
+        "href": "/solutions/operations-center-modernization/",
+        "text": "Operations Center Modernization"
+      },
+      {
+        "href": "/solutions/automation-coe/",
+        "text": "Automation Standardization"
+      },
+      {
+        "href": "/solutions/cx-operations/",
+        "text": "Customer Experience Operations"
+      },
+      {
+        "href": "/solutions/digital-resilience/",
+        "text": "Digital Operations Resiliency"
+      },
+      {
+        "href": "/solutions/scaled-service-ownership/",
+        "text": "Scaled Service Ownership"
+      },
+      {
+        "href": "/solutions/remote-location-operations-automation/",
+        "text": "Remote-Location Operations"
+      },
+      {
+        "href": "/use-cases/security-incident-management/",
+        "text": "Security Incident Management"
+      },
+      {
+        "href": "/use-cases/llmops/",
+        "text": "LLMOps"
+      },
+      {
+        "href": "/use-cases/dataops/",
+        "text": "DataOps"
+      },
+      {
+        "href": "/use-cases/finops/",
+        "text": "FinOps"
+      },
+      {
+        "href": "/use-cases/complianceops/",
+        "text": "ComplianceOps"
+      },
+      {
+        "href": "/use-cases/crisisops/",
+        "text": "CrisisOps"
+      },
+      {
+        "href": "/use-cases/",
+        "text": "See all use cases"
+      }
+    ]
+  },
+  "signup": {
+    "evidence_id": "ev_154db384eaa8ddfb86412206ac2b7cc1fab7e1908492b2f71f8a6526599b990d",
+    "provider": "rea-playwright-browser-scenario",
+    "finalUrl": "https://www.pagerduty.com/sign-up/",
+    "title": "PD Reliability Platform",
+    "h1": "PD Reliability Platform",
+    "a11y_text": "- document:\n  - navigation \"Main navigation\":\n    - list \"Main menu\":\n      - listitem:\n        - link \"PagerDuty logo\":\n          - /url: /\n          - img \"PagerDuty logo\"\n  - main:\n    - heading \"PD Reliability Platform\" [level=1]\n    - paragraph: Start Your 14-Day Free Trial\n    - heading \"Get started in minutes\" [level=2]\n    - heading \"No credit card required.\" [level=3]\n    - progressbar \"Sign up progress\": 1 2 3 4\n    - group:\n      - text: Work Email\n      - textbox \"Work Email\":\n        - /placeholder: Enter your work email\n      - checkbox \"By checking this box and clicking the Continue button below, you acknowledge that you have read and reviewed the Terms of Service and Privacy Policy and agree to be subject to those terms and policies.*\"\n      - text: By checking this box and clicking the Continue button below, you acknowledge that you have read and reviewed the\n      - link \"Terms of Service\":\n        - /url: /service-terms-use/\n      - text: and\n      - link \"Privacy Policy\":\n        - /url: /privacy-policy/\n      - text: and agree to be subject to those terms and policies.*\n      - checkbox \"I want to receive marketing communications from PagerDuty Marketing. I understand that I can opt out of marketing communications from PagerDuty Marketing at any time by managing my marketing email preferences.\"\n      - text: I want to receive marketing communications from PagerDuty Marketing. I understand that I can opt out of marketing communications from PagerDuty Marketing at any time by managing my\n      - link \"marketing email preferences\":\n        - /url: https://info.pagerduty.com/2024-Preference-Center.html\n      - text: .\n      - button \"Continue\"\n    - paragraph:\n      - text: Already have an account?\n      - link \"Log in\":\n        - /url: https://app.pagerduty.com/\n  - contentinfo:\n    - article:\n      - paragraph: © 2026 PagerDuty, Inc. All rights reserved.\n    - navigation:\n      - link \"Privacy policy\":\n        - /url: /privacy-policy/\n      - link \"Website Terms of Use\":\n        - /url: /website-terms-of-use/\n      - link \"California Privacy Notice\":\n        - /url: /privacy-policy/#ccpa\n      - link \"Modern Slavery Act\":\n        - /url: https://cdn.pagerduty.com/assets/uk-modern-slavery-act-statement.pdf\n      - link \"CCPA\":\n        - /url: /ccpa/\n      - button \"Cookies Settings\"\n  - alert",
+    "inputs": [
+      {
+        "type": "email",
+        "name": "email",
+        "id": null,
+        "placeholder": "Enter your work email",
+        "ariaLabel": null,
+        "label": "Enter your work email"
+      },
+      {
+        "type": null,
+        "name": "first_name",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "first_name"
+      },
+      {
+        "type": null,
+        "name": "last_name",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "last_name"
+      },
+      {
+        "type": null,
+        "name": "company",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "company"
+      },
+      {
+        "type": "password",
+        "name": "password",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "password"
+      },
+      {
+        "type": "text",
+        "name": "subdomain",
+        "id": "subdomain-_R_2l9bsnqbslb_",
+        "placeholder": "e.g. company-name",
+        "ariaLabel": null,
+        "label": "e.g. company-name"
+      },
+      {
+        "type": "radio",
+        "name": "service-region",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "service-region"
+      },
+      {
+        "type": "radio",
+        "name": "service-region",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "service-region"
+      },
+      {
+        "type": "checkbox",
+        "name": "agree_tos",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "agree_tos"
+      },
+      {
+        "type": "checkbox",
+        "name": "agree_marketing",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "agree_marketing"
+      },
+      {
+        "type": "hidden",
+        "name": "cf-turnstile-response",
+        "id": "cf-chl-widget-58w9o_response",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "cf-turnstile-response"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Company_Name__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Company_Name__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Primary_Industry__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Primary_Industry__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Sub_Industry__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Sub_Industry__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Employee_Range__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Employee_Range__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Revenue_Range__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Revenue_Range__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Employee_Count__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Employee_Count__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Phone_Number__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Phone_Number__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_City__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_City__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_State__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_State__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Country_Code__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Country_Code__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Country_Name__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Country_Name__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Audience__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Audience__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Audience_Segment__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Audience_Segment__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_ISP__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_ISP__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Fortune_1000__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Fortune_1000__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Annual_Sales__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Annual_Sales__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Website__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Website__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_ID__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_ID__c"
+      },
+      {
+        "type": "hidden",
+        "name": "DemandBase_Traffic__c",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "DemandBase_Traffic__c"
+      }
+    ],
+    "selects": [
+      {
+        "type": null,
+        "name": null,
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": null
+      },
+      {
+        "type": null,
+        "name": "country",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "country"
+      },
+      {
+        "type": null,
+        "name": "country",
+        "id": null,
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "country"
+      }
+    ],
+    "buttons": [
+      "Continue",
+      "Continue",
+      "Cookies Settings",
+      "Back Button",
+      "Filter Button",
+      "Clear",
+      "Apply",
+      "Cancel",
+      "Confirm My Choices",
+      "Allow All"
+    ],
+    "links": [
+      {
+        "href": "'+(e.split(",
+        "text": "x"
+      },
+      {
+        "href": "'+e.split(",
+        "text": "x"
+      },
+      {
+        "href": "'+B(e)+'",
+        "text": "x"
+      },
+      {
+        "href": "/service-terms-use/",
+        "text": "Terms of Service"
+      },
+      {
+        "href": "/privacy-policy/",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "https://info.pagerduty.com/2024-Preference-Center.html",
+        "text": "marketing email preferences"
+      },
+      {
+        "href": "/contact-us/#contact-support",
+        "text": "contact support"
+      },
+      {
+        "href": "https://app.pagerduty.com/",
+        "text": "Log in"
+      },
+      {
+        "href": "/service-terms-use/",
+        "text": "Terms of Service"
+      },
+      {
+        "href": "/privacy-policy/",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "https://info.pagerduty.com/2024-Preference-Center.html",
+        "text": "marketing email preferences"
+      },
+      {
+        "href": "/contact-us/#contact-support",
+        "text": "contact support"
+      },
+      {
+        "href": "https://app.pagerduty.com/",
+        "text": "Log in"
+      },
+      {
+        "href": "/privacy-policy/",
+        "text": "Privacy policy"
+      },
+      {
+        "href": "/website-terms-of-use/",
+        "text": "Website Terms of Use"
+      },
+      {
+        "href": "/privacy-policy/#ccpa",
+        "text": "California Privacy Notice"
+      },
+      {
+        "href": "https://cdn.pagerduty.com/assets/uk-modern-slavery-act-statement.pdf",
+        "text": "Modern Slavery Act"
+      },
+      {
+        "href": "/ccpa/",
+        "text": "CCPA"
+      }
+    ]
+  },
+  "login": {
+    "evidence_id": "ev_00dd00db117c459c0ab82eb25a717352f1dca84d14013864d49af3a58d4773c5",
+    "provider": "rea-playwright-browser-scenario",
+    "finalUrl": "https://identity.pagerduty.com/global/authn/authentication/PagerDutyGlobalLogin/enter_email",
+    "title": "PagerDuty Sign In",
+    "h1": null,
+    "a11y_text": "- document:\n  - main:\n    - heading \"Sign in to your account\" [level=2]\n    - text: Email\n    - textbox \"Email\"\n    - button \"Next\"\n    - paragraph:\n      - text: Don't have a PagerDuty account?\n      - link \"Sign up\":\n        - /url: https://www.pagerduty.com/sign-up",
+    "inputs": [
+      {
+        "type": "email",
+        "name": "email",
+        "id": "email",
+        "placeholder": null,
+        "ariaLabel": null,
+        "label": "email"
+      }
+    ],
+    "selects": [],
+    "buttons": [
+      "Next"
+    ],
+    "links": [
+      {
+        "href": "https://www.pagerduty.com/sign-up",
+        "text": "Sign up"
+      }
+    ]
+  }
+}

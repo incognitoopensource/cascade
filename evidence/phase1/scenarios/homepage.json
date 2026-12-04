@@ -1,0 +1,12 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "/Users/wamik/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+  },
+  "start_url": { "url": "https://www.pagerduty.com/" },
+  "command_timeout_ms": 45000,
+  "actions": [
+    { "step_id": "settle", "action": "wait_for_timeout", "duration_ms": 1500 }
+  ],
+  "capture": { "at_end": ["dom", "accessibility", "url", "screenshot"] }
+}

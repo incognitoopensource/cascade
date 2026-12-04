@@ -1,0 +1,70 @@
+import { z } from "zod";
+import { ROLES } from "./roles";
+import { ValidationError } from "./errors";
+
+export const emailSchema = z
+  .string()
+  .trim()
+  .min(1, "Email is required.")
+  .max(254, "Email is too long.")
+  .transform((value) => value.toLowerCase())
+  .pipe(z.email("Enter a valid email address."));
+
+export const passwordSchema = z
+  .string()
+  .min(8, "Password must be at least 8 characters.")
+  .max(72, "Password must be 72 characters or fewer.");
+
+export const nameSchema = z
+  .string()
+  .trim()
+  .min(2, "Name must be at least 2 characters.")
+  .max(80, "Name must be 80 characters or fewer.");
+
+export const teamNameSchema = z
+  .string()
+  .trim()
+  .min(2, "Workspace name must be at least 2 characters.")
+  .max(60, "Workspace name must be 60 characters or fewer.");
+
+export const teamDescriptionSchema = z
+  .string()
+  .trim()
+  .max(240, "Description must be 240 characters or fewer.")
+  .optional();
+
+export const roleSchema = z.enum(ROLES);
+
+export const signUpSchema = z.object({
+  name: nameSchema,
+  email: emailSchema,
+  password: passwordSchema,
+});
+
+export const signInSchema = z.object({
+  email: emailSchema,
+  password: z.string().min(1, "Password is required."),
+});
+
+export const createTeamSchema = z.object({
+  name: teamNameSchema,
+  description: teamDescriptionSchema,
+});
+
+export const inviteSchema = z.object({
+  email: emailSchema,
+  role: roleSchema,
+});
+
+export const resetPasswordSchema = z.object({
+  password: passwordSchema,
+});
+
+export function parseOrThrow<T extends z.ZodTypeAny>(schema: T, data: unknown): z.output<T> {
+  const result = schema.safeParse(data);
+  if (!result.success) {
+    const first = result.error.issues[0];
+    throw new ValidationError(first?.message ?? "Invalid input.", first?.path?.join("."));
+  }
+  return result.data;
+}

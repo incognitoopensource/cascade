@@ -1,0 +1,96 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "/Users/wamik/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+  },
+  "start_url": {
+    "url": "http://127.0.0.1:3000/login"
+  },
+  "command_timeout_ms": 30000,
+  "actions": [
+    {
+      "step_id": "hydrate",
+      "action": "wait_for_timeout",
+      "duration_ms": 5000
+    },
+    {
+      "step_id": "fill-email",
+      "action": "fill",
+      "locator": {
+        "kind": "css",
+        "selector": "#email"
+      },
+      "value": {
+        "source": "literal",
+        "value": "ada@cascade.dev"
+      }
+    },
+    {
+      "step_id": "settle-fill",
+      "action": "wait_for_timeout",
+      "duration_ms": 3000
+    },
+    {
+      "step_id": "continue",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Continue"
+      }
+    },
+    {
+      "step_id": "wait-password",
+      "action": "wait_for",
+      "locator": {
+        "kind": "css",
+        "selector": "#password"
+      },
+      "state": "visible",
+      "timeout_ms": 10000
+    },
+    {
+      "step_id": "fill-password",
+      "action": "fill",
+      "locator": {
+        "kind": "css",
+        "selector": "#password"
+      },
+      "value": {
+        "source": "literal",
+        "value": "demo1234"
+      }
+    },
+    {
+      "step_id": "sign-in",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Sign in"
+      }
+    },
+    {
+      "step_id": "dashboard-ready",
+      "action": "wait_for",
+      "locator": {
+        "kind": "css",
+        "selector": "h1"
+      },
+      "state": "visible",
+      "timeout_ms": 15000
+    }
+  ],
+  "capture": {
+    "at_end": [
+      "url",
+      "dom",
+      "accessibility",
+      "screenshot"
+    ],
+    "events": [
+      "console",
+      "page-errors"
+    ]
+  }
+}

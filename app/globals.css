@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --color-ink-950: #060a16;
+  --color-ink-900: #0a1020;
+  --color-ink-800: #111a30;
+  --color-ink-700: #1a2540;
+  --color-ink-600: #263352;
+
+  --color-brand-300: #a5b4fc;
+  --color-brand-400: #818cf8;
+  --color-brand-500: #6366f1;
+  --color-brand-600: #4f46e5;
+  --color-brand-700: #4338ca;
+
+  --color-ember-400: #fbbf24;
+  --color-ember-500: #f59e0b;
+
+  --color-mist-50: #f7f8fc;
+  --color-mist-100: #eef0f7;
+  --color-mist-200: #e2e6f0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-mist-50);
+  color: var(--color-ink-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-brand-500);
+  color: white;
+}
+
+@layer utilities {
+  .card {
+    @apply rounded-2xl border border-mist-200 bg-white shadow-[0_1px_2px_rgba(10,16,32,0.04),0_8px_24px_-12px_rgba(10,16,32,0.12)];
+  }
+
+  .field {
+    @apply h-11 w-full rounded-xl border border-mist-200 bg-white px-3.5 text-sm text-ink-900 outline-none transition placeholder:text-ink-600/40 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/10 disabled:cursor-not-allowed disabled:bg-mist-100;
+  }
+
+  .btn,
+  .btn-primary,
+  .btn-ghost,
+  .btn-quiet {
+    @apply inline-flex h-11 items-center justify-center gap-2 rounded-xl px-5 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/25 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply bg-brand-600 text-white shadow-[0_10px_24px_-10px_rgba(79,70,229,0.7)] hover:bg-brand-500 active:bg-brand-700;
+  }
+
+  .btn-ghost {
+    @apply border border-mist-200 bg-white text-ink-800 hover:border-brand-300 hover:text-brand-600;
+  }
+
+  .btn-quiet {
+    @apply text-ink-600 hover:bg-mist-100 hover:text-ink-900;
+  }
+
+  .label {
+    @apply mb-1.5 block text-[13px] font-medium text-ink-700;
+  }
+
+  .hint {
+    @apply mt-1.5 text-xs leading-relaxed text-ink-600/70;
+  }
+
+  .error-note {
+    @apply flex items-start gap-2 rounded-xl border border-red-200 bg-red-50 px-3.5 py-2.5 text-[13px] text-red-700;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-semibold tracking-wide;
+  }
+}
