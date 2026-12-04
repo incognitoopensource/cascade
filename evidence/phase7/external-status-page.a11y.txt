@@ -1,0 +1,2140 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Collapse External Status Page" [expanded]
+        - list:
+          - listitem:
+            - link "Private Status Page":
+              - /url: /incident-management/communicate/external-status-page/private-status-page
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - link "Communicate":
+          - /url: /incident-management/communicate
+        - text: External Status Page
+      - heading "External Status Page" [level=1]
+      - paragraph: Inform the public about your infrastructure's health
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/communicate/external-status-page.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: External Status Pages offer public audiences a unified source of truth about your infrastructure’s health. You can customize this feature to fit your brand’s look and feel, and define different views and sets of
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - text: to display. Visitors can stay informed about ongoing incidents and read status updates, or subscribe to your status page to receive notifications via email, Slack, or webhook.
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: Status
+        - strong: External Status Page
+        - text: instead of
+        - strong: Incidents
+        - strong: External Status Page
+        - text: in the steps in this article.
+      - paragraph: Availability
+      - paragraph: External Status Pages are available on all plans and can be extended to include Private/Audience-specific pages or more subscribers with the add-on. Professional plans include one public page, and Business plans include one public and one private status page.
+      - paragraph:
+        - text: Please contact our
+        - link "Sales Team":
+          - /url: https://www.pagerduty.com/contact-sales/
+        - text: for pricing details, or if you would like to upgrade to the status page add-on.
+      - paragraph:
+        - text: PagerDuty offers two Status Page packaging add-on options, one which includes Public Status Pages, and a premium package that also features
+        - link "Private Status Pages":
+          - /url: /incident-management/communicate/external-status-page/private-status-page
+        - text: and
+        - link "Audience-Specific Status Pages":
+          - /url: /incident-management/communicate/external-status-page/private-status-page#audience-specific-status-page
+        - text: . Depending on the package you choose, features such as Page Subscribers, Premium Account Subscribers, and Total Account Subscribers may vary.
+      - table:
+        - rowgroup:
+          - row "Pricing Plan Subscribers":
+            - columnheader "Pricing Plan"
+            - columnheader "Subscribers"
+        - rowgroup:
+          - row "Professional 250":
+            - cell "Professional"
+            - cell "250"
+          - row "Business 500":
+            - cell "Business"
+            - cell "500"
+          - row "Enterprise 1000":
+            - cell "Enterprise"
+            - cell "1000"
+      - paragraph:
+        - text: Please contact our
+        - link "Sales Team":
+          - /url: https://www.pagerduty.com/contact-sales/
+        - text: for more information.
+      - paragraph: Product Limits
+      - paragraph: The number of status pages (public external page plus private external page) in an account cannot exceed the limit of 100. The number of business services associated to an external status page cannot exceed the limit of 500.
+      - paragraph: Looking for our Company Status Page?
+      - paragraph:
+        - text: This article describes our External Status Page product, which you can use to build your own status pages. If you are looking for more information about the PagerDuty company status page at
+        - link "status.pagerduty.com":
+          - /url: https://status.pagerduty.com/
+        - text: ", please read"
+        - link "PagerDuty Outage Notifications":
+          - /url: /get-started/pagerduty-outage-notifications
+        - text: .
+      - heading "Create an External Status Page#" [level=2]:
+        - link "Create an External Status Page#":
+          - /url: "#create-an-external-status-page"
+      - paragraph: Required User Permissions
+      - paragraph: "Users with the following base roles can configure an external status page:"
+      - list:
+        - listitem: Manager
+        - listitem: Global Admin
+        - listitem: Account Owner
+      - paragraph:
+        - text: Users who create an External Status Page become the
+        - strong: Page Owner
+        - text: . Page Owners can
+        - link "edit":
+          - /url: "#edit-an-external-status-page"
+        - text: their own status pages or
+        - link "delete":
+          - /url: "#delete-a-draft-status-page"
+        - text: their own drafts. Account Owners can edit any status page and delete any draft.
+      - paragraph: Prerequisites and Product Limits
+      - list:
+        - listitem:
+          - text: External Status Pages rely on
+          - link "Business Services":
+            - /url: /incident-management/services/business-services
+          - text: to automatically notify users when there is a service degradation. After you have configured
+          - link "service dependencies":
+            - /url: /incident-management/services/business-services#supporting-services
+          - text: ", information about impacted business services will appear on the External Status Page."
+        - listitem:
+          - text: By default, an incident with a
+          - link "priority":
+            - /url: /incident-management/incidents/incident-priority
+          - text: of
+          - strong: P1
+          - text: or
+          - strong: P2
+          - text: will be considered an "impacting" incident. You can
+          - link "adjust this setting":
+            - /url: /incident-management/services/business-services#edit-business-services-settings
+          - text: to restrict or include a wider set of incident priorities, depending on your organization's needs.
+        - listitem:
+          - text: Incident priority is an account-wide setting, and will apply to both
+          - link "Internal Status Pages":
+            - /url: /incident-management/communicate/internal-status-page
+          - text: and External Status Pages. Incident priority can also be configured via the
+          - link "REST API":
+            - /url: /developer/api/reference/rest/business-services/put-business-service-priority-thresholds
+          - text: .
+        - listitem:
+          - text: You can create up to
+          - strong: "100"
+          - text: status pages.
+      - list:
+        - listitem:
+          - text: In the PagerDuty web app, navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: New Status Page
+          - text: .
+        - listitem:
+          - text: In the section
+          - strong: Status Page Type
+          - text: ", make a selection:"
+          - strong: Public
+          - text: or
+          - strong: Private
+          - text: .
+          - list:
+            - listitem:
+              - strong: Note
+              - text: ": Depending on the features in your account, this option may not be available."
+        - listitem:
+          - text: Enter a descriptive
+          - strong: Name
+          - text: for your status page. In the
+          - strong: Simple URL
+          - text: field, create a unique public subdomain that your users can access.
+          - list:
+            - listitem:
+              - strong: Note
+              - text: ": After you've published an external status page, you will have the option to set a"
+              - strong: Custom URL
+              - text: ", which will determine the web address where your status page can be accessed, and will also be used for the sender address when email notifications are sent to status page subscribers. Please see the section"
+              - link "Configure DNS Records":
+                - /url: "#configure-dns-records"
+              - text: for more information.
+      - figure "Create a new status page":
+        - img "A screenshot of the PagerDuty web app prompting a user to enter a name and simple URL for an External Status Page"
+        - text: Create a new status page
+      - paragraph: Simple URL
+      - paragraph:
+        - text: The
+        - strong: Simple URL
+        - text: cannot be changed after you have saved or published an external status page. Please take a moment to confirm that you've entered your
+        - strong: Simple URL
+        - text: correctly.
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Next
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Business Services
+          - text: section, select the
+          - link "Business Services":
+            - /url: /incident-management/services/business-services
+          - text: that you’d like to display on your status page by clicking next to each. Selected business services will be shown in the right column. To deselect them, click . You can add up to 500 business services per status page. Once you’re ready, click
+          - strong: Next
+          - text: .
+          - list:
+            - listitem:
+              - emphasis: Optional
+              - text: ": You can organize business services into groups:"
+              - list:
+                - listitem:
+                  - text: Click
+                  - strong: Create Group
+                  - text: .
+                - listitem:
+                  - text: Enter a
+                  - strong: Group Name
+                  - text: .
+                - listitem: Click the up/down arrow icon on the business service you want to move.
+                - listitem: Place your cursor over the drop zone in your group. When the drop zone highlights in purple, click the purple area.
+                - listitem: Click the expand arrow (e.g., /) to show/hide the business services in a group.
+            - listitem:
+              - emphasis: Optional
+              - text: ": Click"
+              - strong: Edit Display Names
+              - text: to adjust your business services' public-facing names. This can be useful if you do not wish to disclose internal naming conventions, or to display a name that the public would better understand.
+        - listitem:
+          - text: The
+          - strong: Permissions
+          - text: section allows you to define which
+          - link "Teams":
+            - /url: /account-admin/teams
+          - text: "and user roles can post incident status messages on the status page, which Teams can edit the status page, whether posts require approval, and whether you'd like to automate posts when an incident affects a business service. Make your selection in each of the following sections:"
+      - table:
+        - rowgroup:
+          - row "Section Instructions":
+            - columnheader "Section"
+            - columnheader "Instructions"
+        - rowgroup:
+          - row "Teams that can manage the Status Page From the dropdown, select which Team(s), besides the original creator, can edit or delete the Status Page.":
+            - cell "Teams that can manage the Status Page"
+            - cell "From the dropdown, select which Team(s), besides the original creator, can edit or delete the Status Page.":
+              - text: From the dropdown, select which
+              - strong: Team(s)
+              - text: ", besides the original creator, can edit or delete the Status Page."
+          - 'row "Create Post Select which PagerDuty base roles can create posts for the External Status Page: Global Admin, Manager, Responder, Observer, Restricted Access and/or All of these roles."':
+            - cell "Create Post"
+            - 'cell "Select which PagerDuty base roles can create posts for the External Status Page: Global Admin, Manager, Responder, Observer, Restricted Access and/or All of these roles."':
+              - text: Select which PagerDuty
+              - link "base roles":
+                - /url: /account-admin/advanced-permissions#base-roles
+              - text: "can create posts for the External Status Page:"
+              - strong: Global Admin
+              - text: ","
+              - strong: Manager
+              - text: ","
+              - strong: Responder
+              - text: ","
+              - strong: Observer
+              - text: ","
+              - strong: Restricted Access
+              - text: and/or
+              - strong: All of these roles
+              - text: .
+          - row "Teams that can post to the Status Page Select which Teams can post new incidents or updates to the status page.":
+            - cell "Teams that can post to the Status Page"
+            - cell "Select which Teams can post new incidents or updates to the status page.":
+              - text: Select which
+              - link "Teams":
+                - /url: /account-admin/teams
+              - text: can post new incidents or updates to the status page.
+          - 'row "Automated Incident Posts This enables whether an automated status page post is published when the status of an incident changes (triggered, acknowledged, resolved) on an included business service. If approval is required to post messages, the incident will need to be approved before it is posted. Note: If enabled, this option will override the Post to External Status Page incident workflow action for that status page. In this case, the incident workflow action will not run."':
+            - cell "Automated Incident Posts"
+            - 'cell "This enables whether an automated status page post is published when the status of an incident changes (triggered, acknowledged, resolved) on an included business service. If approval is required to post messages, the incident will need to be approved before it is posted. Note: If enabled, this option will override the Post to External Status Page incident workflow action for that status page. In this case, the incident workflow action will not run."':
+              - text: This enables whether an automated status page post is published when the status of an incident changes (triggered, acknowledged, resolved) on an included business service. If approval is required to post messages, the incident will need to be approved before it is posted.
+              - strong: Note
+              - text: ": If enabled, this option will override the"
+              - link "Post to External Status Page":
+                - /url: /workflow-actions/pagerduty-incident-management/post-to-external-status-page
+              - text: incident workflow action for that status page. In this case, the incident workflow action will not run.
+          - row "Posts Approval Select Approval is required to post messages or No approval is needed to post messages. If you select Approval is required to post messages, please select up to 15 users from the dropdown; these users will be able to review a draft of the message before it is posted on the status page.":
+            - cell "Posts Approval"
+            - cell "Select Approval is required to post messages or No approval is needed to post messages. If you select Approval is required to post messages, please select up to 15 users from the dropdown; these users will be able to review a draft of the message before it is posted on the status page.":
+              - text: Select
+              - strong: Approval is required to post messages
+              - text: or
+              - strong: No approval is needed to post messages
+              - text: . If you select
+              - strong: Approval is required to post messages
+              - text: ", please select up to 15 users from the dropdown; these users will be able to"
+              - link "review a draft of the message":
+                - /url: "#approve-a-status-update"
+              - text: before it is posted on the status page.
+      - figure "Example status page permissions":
+        - img "Example status page permissions, including the Restricted Access role option under Create Post"
+        - text: Example status page permissions
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Next
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Theme
+          - text: tab of the
+          - strong: Customize
+          - text: section, you can set the color palette, and upload your organization's logo and a favicon that will be displayed on the browser tab.
+        - listitem:
+          - text: In the
+          - strong: Status Page
+          - text: tab, you can
+          - emphasis: optionally
+          - text: add an image to the header and footer, set up a navigation bar, and you can include relevant links to your status page.
+          - list:
+            - listitem:
+              - text: If you'd like to hide the
+              - strong: Subscribe
+              - text: button on the public-facing status page, in the section
+              - strong: Navigation Bar
+              - strong: Subscribe Button
+              - text: ", move the toggle to"
+              - strong: "No"
+              - text: .
+      - figure "Customize status page":
+        - img "Customize status page"
+        - text: Customize status page
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Publish
+          - text: .
+      - list:
+        - listitem:
+          - emphasis: Optionally
+          - text: ", if you’re not ready to publish your status page, click"
+          - strong: Save as Draft
+          - text: in the bottom-left corner.
+      - heading "Configure DNS Records#" [level=3]:
+        - link "Configure DNS Records#":
+          - /url: "#configure-dns-records"
+      - paragraph:
+        - text: After you publish an external status page, you can configure a
+        - strong: Custom URL
+        - text: ", which will be used for the sender address when email notifications are sent to status page subscribers. PagerDuty will generate a set of DNS records, each of which must be verified with your DNS provider."
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click next to the desired
+          - strong: published
+          - text: status page and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: In the field
+          - strong: Custom URL
+          - text: ", enter your desired domain."
+      - paragraph: Custom URL
+      - paragraph:
+        - text: The
+        - strong: Custom URL
+        - text: cannot be changed after you have saved or published an external status page. Please take a moment to confirm that you've entered your
+        - strong: Custom URL
+        - text: correctly.
+      - paragraph:
+        - text: If you plan on migrating a custom URL that's currently in use with another status page solution, and you want to decrease downtime, please reach out to us at
+        - link "support@pagerduty.com":
+          - /url: mailto:support@pagerduty.com
+        - text: .
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Submit Custom URL
+          - text: .
+        - listitem:
+          - text: Using the information in the section
+          - strong: DNS Records
+          - text: ", add each record in your provider's administration console."
+      - figure "Example DNS records":
+        - img "Example DNS records"
+        - text: Example DNS records
+      - heading "Why We Require These Records#" [level=3]:
+        - link "Why We Require These Records#":
+          - /url: "#why-we-require-these-records"
+      - list:
+        - listitem:
+          - code: mail_cname, dkim
+          - text: ": Allows PagerDuty to authenticate emails on behalf of your domain."
+        - listitem:
+          - code: tls-certificate
+          - text: ": Allows PagerDuty to issue a TLS certificate for your domain to secure your Status Page with SSL/TLS."
+        - listitem:
+          - code: http-traffic
+          - text: ": Redirects users to the Status Page."
+      - list:
+        - listitem:
+          - text: Check the box
+          - strong: I’ve added the records to my provider
+          - text: and click
+          - strong: Verify Records
+          - text: .
+      - figure "Verify records":
+        - img "Verify records"
+        - text: Verify records
+      - paragraph:
+        - text: After successful verification, the tag in the
+        - strong: State
+        - text: column will change from
+        - strong: Unverified
+        - text: to
+        - strong: Verified
+        - text: . Depending on your DNS provider, record validation may take anywhere from a few minutes up to one or more days.
+      - paragraph: Please refer to your DNS provider's documentation for more information about adding DNS records and troubleshooting.
+      - heading "View an External Status Page#" [level=3]:
+        - link "View an External Status Page#":
+          - /url: "#view-an-external-status-page"
+      - paragraph:
+        - text: PagerDuty users can view an external status page by navigating to its unique public URL (e.g.,
+        - code: https://subdomain.trust.pagerduty.com
+        - text: ), or in the PagerDuty web app by navigating to
+        - strong: Incidents
+        - strong: External Status Page
+        - text: and selecting a status page's
+        - strong: title
+        - text: from the list.
+      - heading "Edit an External Status Page#" [level=3]:
+        - link "Edit an External Status Page#":
+          - /url: "#edit-an-external-status-page"
+      - paragraph: Required User Permissions
+      - paragraph: Only the Page Owner (i.e., the user who created the status page draft), the Account Owner, and members of a Team with edit access can edit a status page.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click next to the desired status page and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: On the first page you can make changes to your
+          - strong: Status Page Name
+          - text: . Click
+          - strong: Next
+          - text: at bottom left to continue on to edit
+          - strong: Business Services
+          - text: ","
+          - strong: Permissions
+          - text: and
+          - strong: Customize
+          - text: settings.
+        - listitem:
+          - text: When ready, click
+          - strong: Publish
+          - text: .
+      - heading "Publish a Draft Status Page#" [level=3]:
+        - link "Publish a Draft Status Page#":
+          - /url: "#publish-a-draft-status-page"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click next to the desired status page and select
+          - strong: Publish
+          - text: .
+      - heading "View Incidents#" [level=3]:
+        - link "View Incidents#":
+          - /url: "#view-incidents"
+      - paragraph: You can see ongoing and resolved incidents, as well as pending communication approvals related to each of your External Status Pages.
+      - figure "View incidents":
+        - img "View incidents"
+        - text: View incidents
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click on the status page name. a. Use the
+          - strong: Ongoing Incidents
+          - text: tab to gain awareness of the incidents that are currently impacting the Business Services related to this External Status Page. b. The
+          - strong: Resolved Incidents
+          - text: tab will let you see the history of past incidents. c. The
+          - strong: Pending Approvals
+          - text: tab will display ad-hoc communications that
+          - link "need to be approved":
+            - /url: "#approve-a-status-update"
+          - text: in order to be published on your External Status Page. d. Click
+          - strong: New Incident
+          - text: to manually trigger a new incident in order to notify your user base about an issue.
+      - heading "Configure an External Status Page#" [level=3]:
+        - link "Configure an External Status Page#":
+          - /url: "#configure-an-external-status-page"
+      - paragraph: You can customize the metrics display on your status page. The status page uptime metrics calculation is based on major and minor outages, and their durations. Maintenance windows are reflected in the metrics but are not included in the uptime calculation.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: and select your preferred status page.
+        - listitem:
+          - text: In the left pane, click next to
+          - strong: Configuration
+          - text: and select
+          - strong: Metrics
+          - text: .
+        - listitem:
+          - text: From the dropdown, select your preferred
+          - strong: time period
+          - text: to preview status page metrics.
+          - list:
+            - listitem:
+              - strong: Don't display
+              - text: (default)
+            - listitem:
+              - strong: Last 90 days
+            - listitem:
+              - strong: Last 30 days
+            - listitem:
+              - strong: Last 7 days
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - figure "External status page metrics":
+        - img "A screenshot of external status page metrics"
+        - text: External status page metrics
+      - paragraph: "The uptime percentage is calculated based on the duration of partial or significant outage incidents on the external status page. For example, using the last 90 days option, if an incident occurred and lasted 1 hour, we would have 2159 hours of uptime out of 2160 total hours. This would equal 99.9% of uptime. In other words:"
+      - paragraph:
+        - emphasis: Hours of uptime Total hours 100 = Uptime percentage
+      - paragraph: "The number of bars will adapt to the screen size with each bar representing a specific timeframe. For example, a 13” screen display would show the following for the available time periods:"
+      - list:
+        - listitem: For 90 days, each bar represents 2 days.
+        - listitem: For 30 days, each bar represents 1 day.
+        - listitem: For 7 days, each bar represents roughly 4 hours and 20 minutes.
+      - heading "Set a Status Page Timezone#" [level=3]:
+        - link "Set a Status Page Timezone#":
+          - /url: "#set-a-status-page-timezone"
+      - paragraph: When status page email notifications always show times in UTC, subscribers have to convert incident and maintenance times to their own timezone. You can set a timezone for each status page, and subscriber email notifications will show incident and maintenance timestamps in that timezone, with its abbreviation (for example, "2:00 PM CDT").
+      - paragraph: Required User Permissions
+      - paragraph: "Users with the following base roles can set a status page timezone:"
+      - list:
+        - listitem: Manager
+        - listitem: Global Admin
+        - listitem: Account Owner
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: and select your preferred status page.
+        - listitem:
+          - text: In the left pane, click next to
+          - strong: Configuration
+          - text: and select
+          - strong: Timezone
+          - text: .
+        - listitem:
+          - text: From the
+          - strong: Notification timezone
+          - text: dropdown, select your preferred timezone. Your account's timezone is labeled
+          - strong: (Account default)
+          - text: . A preview below the dropdown shows how timestamps will appear in email notifications.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - figure "External status page timezone setting":
+        - img "The Timezone configuration page with the Notification timezone dropdown set to Eastern Time and a timestamp preview"
+        - text: External status page timezone setting
+      - paragraph: Default Timezone
+      - paragraph:
+        - text: New status pages use your PagerDuty account's
+        - link "timezone":
+          - /url: /account-admin/time-zone-settings
+        - text: by default. Existing status pages keep using UTC until you set a timezone.
+      - heading "How Timezones Display Across Channels#" [level=4]:
+        - link "How Timezones Display Across Channels#":
+          - /url: "#how-timezones-display-across-channels"
+      - paragraph: "The timezone you set for a status page applies only to subscriber email notifications. Other channels display timestamps as follows:"
+      - table:
+        - rowgroup:
+          - row "Channel Timestamp Display":
+            - columnheader "Channel"
+            - columnheader "Timestamp Display"
+        - rowgroup:
+          - row "Email Timestamps use the status page's timezone, with its abbreviation.":
+            - cell "Email"
+            - cell "Timestamps use the status page's timezone, with its abbreviation."
+          - row "Slack Timestamps use each subscriber's local Slack timezone.":
+            - cell "Slack"
+            - cell "Timestamps use each subscriber's local Slack timezone."
+          - row "Webhook Timestamps in webhook payloads always use UTC.":
+            - cell "Webhook"
+            - cell "Timestamps in webhook payloads always use UTC."
+          - row "Public status page Timestamps use each viewer's local browser time.":
+            - cell "Public status page"
+            - cell "Timestamps use each viewer's local browser time."
+      - heading "Delete an External Status Page#" [level=3]:
+        - link "Delete an External Status Page#":
+          - /url: "#delete-an-external-status-page"
+      - paragraph: Required User Permissions
+      - paragraph: Only the Page Owner (i.e., the user who created the status page draft), the Account Owner, and members of a Team with edit access can delete a status page.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem: Click on the name of the status page that you wish to delete.
+        - listitem: Click button in the sidebar at the left side of the page.
+        - listitem:
+          - text: Select
+          - strong: Delete Status Page
+          - text: .
+        - listitem:
+          - text: Confirm the deletion by typing "delete" in the modal window and click
+          - strong: Delete
+          - text: .
+      - heading "Status Page Incidents#" [level=2]:
+        - link "Status Page Incidents#":
+          - /url: "#status-page-incidents"
+      - paragraph:
+        - text: Status Page Incidents are different from other
+        - link "Incidents":
+          - /url: /incident-management/incidents/overview
+        - text: you or your monitoring tools may trigger on technical services. Status Page Incidents are bound to the status page only and are meant to be used to publish status updates and inform your external audience of the current status of an internal incident.
+      - paragraph: Prerequisite
+      - paragraph:
+        - text: In order to post Status Page Incidents, incident
+        - link "Priority":
+          - /url: /incident-management/incidents/incident-priority
+        - text: ", an account-level setting, must be enabled."
+      - figure "Status Page Incidents":
+        - img "Status Page Incidents"
+        - text: Status Page Incidents
+      - paragraph: Post Limits
+      - list:
+        - listitem:
+          - paragraph: Posts have a character limit of 5000 characters.
+        - listitem:
+          - paragraph: You can have a maximum of 500 ongoing posts per status page. This includes both incident and maintenance posts.
+        - listitem:
+          - paragraph: You can create up to 1000 posts per status page per month.
+      - heading "Create a Status Page Incident#" [level=3]:
+        - link "Create a Status Page Incident#":
+          - /url: "#create-a-status-page-incident"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click on the
+          - strong: name
+          - text: of the desired status page.
+        - listitem:
+          - text: Click
+          - strong: New Incident
+          - text: .
+        - listitem:
+          - text: "Select the incident status:"
+          - list:
+            - listitem:
+              - strong: Detected
+              - text: ": We've identified an issue and it's under investigation."
+            - listitem:
+              - strong: Investigating
+              - text: ": The incident is still under investigation, and efforts to resolve it are underway."
+            - listitem:
+              - strong: Resolved
+              - text: ": We've resolved the incident and resumed normal operations."
+              - list:
+                - listitem:
+                  - strong: For Automated Incidents
+                  - text: ":"
+                - listitem:
+                  - strong: Detected
+                  - text: ": Maps to the"
+                  - strong: Triggered
+                  - text: status of the linked technical incident.
+                - listitem:
+                  - strong: Investigating
+                  - text: ": Maps to the"
+                  - strong: Acknowledged
+                  - text: status of the linked technical incident.
+                - listitem:
+                  - strong: Resolved
+                  - text: ": Maps to the"
+                  - strong: Resolved
+                  - text: status of the linked technical incident.
+        - listitem:
+          - text: Give the Status Page Incident a descriptive
+          - strong: Title
+          - text: and write an initial
+          - strong: Message
+          - text: for External Status Page subscribers and visitors. The
+          - strong: Message
+          - text: field supports rich text, including hyperlinks. To add a hyperlink to a message, highlight the text your preferred text, then right-click and click
+          - strong: Link
+          - text: ", to fill out the URL and other information."
+          - strong: Optional
+          - text: ": Set the Incident start time to reflect when impact began. You can backdate the start time so the public timeline matches the actual impact window with the Published Time field"
+        - listitem:
+          - text: Select the
+          - strong: Impacted Business Services
+          - text: .
+        - listitem:
+          - text: "Select the level of impact:"
+          - strong: All Good
+          - text: ","
+          - strong: Major
+          - text: ", or"
+          - strong: Minor
+          - text: .
+        - listitem:
+          - emphasis: Optional
+          - text: ": Let users know the estimated"
+          - strong: Time till Next Update
+          - text: .
+        - listitem:
+          - emphasis: Optional
+          - text: ": Check the"
+          - strong: Send update notifications to subscribers
+          - text: checkbox to send notifications.
+        - listitem:
+          - text: Click
+          - strong: Post
+          - text: to post the incident.
+      - figure "Create a Status Page Incident":
+        - img "Create a Status Page Incident"
+        - text: Create a Status Page Incident
+      - paragraph:
+        - strong: Note
+        - text: ": External Status Pages refresh automatically when new posts or updates are published. No manual reload is required."
+      - heading "Publish a Status Update#" [level=3]:
+        - link "Publish a Status Update#":
+          - /url: "#publish-a-status-update"
+      - paragraph:
+        - text: To publish a new status update you’ll need to have an open
+        - link "Status Page Incident":
+          - /url: "#create-a-status-page-incident"
+        - text: or a regular
+        - link "incident":
+          - /url: /incident-management/incidents/overview
+        - text: that is impacting a
+        - link "Business Service":
+          - /url: /incident-management/services/business-services
+        - text: .
+      - paragraph: Status Update Limit
+      - paragraph: You can add up to 50 status updates per post.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click on the
+          - strong: name
+          - text: of the desired status page.
+        - listitem:
+          - text: In the open incidents list, click to the right of the desired incident and select
+          - strong: New Update
+          - text: .
+        - listitem:
+          - text: Select the
+          - strong: Post Status
+          - text: .
+        - listitem:
+          - text: Write a
+          - strong: Message
+          - text: for your External Status Page subscribers and visitors.
+        - listitem:
+          - text: Select the
+          - strong: Impacted Business Services
+          - text: .
+        - listitem:
+          - text: "Select the level of impact:"
+          - strong: All Good
+          - text: ","
+          - strong: Major
+          - text: ", or"
+          - strong: Minor
+          - text: .
+        - listitem:
+          - emphasis: Optional
+          - text: ": Let users know the estimated"
+          - strong: Time till Next Update
+          - text: .
+        - listitem:
+          - emphasis: Optional
+          - text: ": Check the"
+          - strong: Send update notifications to subscribers
+          - text: checkbox to send notifications.
+        - listitem:
+          - text: Click
+          - strong: Update
+          - text: to publish the status update.
+      - figure "Publish a status update":
+        - img "Publish a status update"
+        - text: Publish a status update
+      - heading "Approve a Status Update#" [level=4]:
+        - link "Approve a Status Update#":
+          - /url: "#approve-a-status-update"
+      - paragraph:
+        - text: When a status update requires approval, named approvers will receive an email notification, a banner will appear on a status page's Incidents screen, and the
+        - strong: Pending Approvals
+        - text: tab will also indicate that there are updates that need review.
+      - figure "Pending status updates banner":
+        - img "Pending status updates banner"
+        - text: Pending status updates banner
+      - paragraph: "Users with appropriate permissions can approve pending status updates in the web app:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click on the
+          - strong: name
+          - text: of the desired status page.
+        - listitem:
+          - text: Select the
+          - strong: Pending Approvals
+          - text: tab.
+        - listitem:
+          - text: Click next to the status update and select
+          - strong: Review Post
+          - text: .
+        - listitem:
+          - text: Review the details of the status update and click
+          - strong: Publish
+          - text: .
+      - heading "Reject a Status Update#" [level=4]:
+        - link "Reject a Status Update#":
+          - /url: "#reject-a-status-update"
+      - paragraph:
+        - text: While following the
+        - link "approval steps above":
+          - /url: "#approve-a-status-update"
+        - text: ", you also have the option to"
+        - strong: Reject
+        - text: a status update. Click
+        - strong: Reject
+        - text: and confirm your decision in the modal by clicking
+        - strong: Yes, delete
+        - text: .
+      - paragraph: Rejected Status Updates
+      - paragraph: Rejected status updates cannot be retrieved, and this action cannot be undone.
+      - figure "Reject a status update":
+        - img "Reject a status update"
+        - text: Reject a status update
+      - heading "Edit a Status Update#" [level=3]:
+        - link "Edit a Status Update#":
+          - /url: "#edit-a-status-update"
+      - paragraph: Your users can add information or make changes to existing status updates.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click on the
+          - strong: name
+          - text: of the desired status page.
+        - listitem:
+          - text: In the open incidents list, click next to the desired incident and select
+          - strong: Edit Timeline
+          - text: .
+        - listitem:
+          - text: Locate the status update that you need to update and click next to it. Make the necessary changes and click
+          - strong: Update
+          - text: .
+        - listitem:
+          - text: If you need to edit the impacted services, click icon under
+          - strong: Business Services Impacted
+          - text: ", select the desired business services, and then click"
+          - strong: Update
+          - text: .
+      - heading "Add a Postmortem to a Status Page#" [level=2]:
+        - link "Add a Postmortem to a Status Page#":
+          - /url: "#add-a-postmortem-to-a-status-page"
+      - paragraph: You can add public postmortems to any resolved External Status Page incident to share with your customers.
+      - paragraph: "To add a postmortem to a resolved External Status Page incident:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: and then select your preferred
+          - strong: status page
+          - text: .
+        - listitem:
+          - text: You will be directed to the
+          - strong: Posts
+          - strong: Incidents
+          - text: page by default. Select the
+          - strong: Resolved
+          - text: tab, click menu to the right of the incident, and then select
+          - strong: Add Postmortem
+          - text: .
+        - listitem:
+          - text: Enter your postmortem in the
+          - strong: Message
+          - text: field. You may use the text formatting options above to format your postmortem message.
+        - listitem:
+          - text: Once you are finished entering your postmortem message, under
+          - strong: Notifications
+          - text: you may
+          - emphasis: optionally
+          - text: select the checkbox to
+          - strong: Send update notifications to subscribers
+          - text: .
+        - listitem:
+          - text: Please note that once posted, postmortems will be published immediately, independent of any configured approval flow you may have for your page. When you are sure that you would like to proceed, click
+          - strong: Post
+          - text: .
+      - heading "Edit an External Status Page Postmortem#" [level=3]:
+        - link "Edit an External Status Page Postmortem#":
+          - /url: "#edit-an-external-status-page-postmortem"
+      - paragraph: "To edit an External Status Page postmortem that has already been posted:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: and then select your preferred
+          - strong: status page
+          - text: .
+        - listitem:
+          - text: You will be directed to the
+          - strong: Posts
+          - strong: Incidents
+          - text: page by default. Select the
+          - strong: Resolved
+          - text: tab, click menu to the right of the incident and then select
+          - strong: Edit Postmortem
+          - text: .
+        - listitem:
+          - text: Edit the postmortem in the
+          - strong: Message
+          - text: field. You may use the text formatting options above to format your postmortem message.
+        - listitem:
+          - text: Once you are finished editing your postmortem message, under
+          - strong: Notifications
+          - text: you may
+          - emphasis: optionally
+          - text: select the checkbox to
+          - strong: Send update notifications to subscribers
+          - text: .
+        - listitem:
+          - text: Please note that once posted, postmortems will be published immediately, independent of any configured approval flow you may have for your page. When you are sure that you would like to proceed, click
+          - strong: Update
+          - text: .
+      - heading "Delete an External Status Page Postmortem#" [level=3]:
+        - link "Delete an External Status Page Postmortem#":
+          - /url: "#delete-an-external-status-page-postmortem"
+      - paragraph: "To delete an External Status Page postmortem that has already been posted:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: and then select your preferred
+          - strong: status page
+          - text: .
+        - listitem:
+          - text: You will be directed to the
+          - strong: Posts
+          - strong: Incidents
+          - text: page by default. Select the
+          - strong: Resolved
+          - text: tab, click menu to the right of the incident and then select
+          - strong: Edit Postmortem
+          - text: .
+        - listitem:
+          - text: At the bottom right, click
+          - strong: Delete
+          - text: . A confirmation modal will appear, notifying you that this action cannot be undone and that subscribers are not notified of deleted posts. When you are ready to proceed, click
+          - strong: Delete
+          - text: again.
+      - heading "Scheduled Maintenance Notices#" [level=2]:
+        - link "Scheduled Maintenance Notices#":
+          - /url: "#scheduled-maintenance-notices"
+      - paragraph: You may let your users know about upcoming or ongoing maintenance windows for any components of your application or infrastructure. The external status page allows you to schedule maintenance notices, select the affected business services, and post updates.
+      - paragraph: Post Limits
+      - paragraph: You can have a maximum of 500 ongoing posts per status page. This includes both incident and maintenance posts.
+      - heading "Post a Maintenance Notice#" [level=3]:
+        - link "Post a Maintenance Notice#":
+          - /url: "#post-a-maintenance-notice"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click on the
+          - strong: name
+          - text: of the desired status page.
+        - listitem:
+          - text: On the left sidebar, select
+          - strong: Maintenance
+          - text: under
+          - strong: Posts
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Post Maintenance
+          - text: .
+        - listitem:
+          - text: Select the
+          - strong: Post Status
+          - text: ":"
+          - strong: Scheduled
+          - text: ","
+          - strong: In progress
+          - text: ", or"
+          - strong: Completed
+          - text: .
+        - listitem:
+          - text: Write a
+          - strong: Title
+          - text: for your notice and a
+          - strong: Message
+          - text: describing the maintenance. Visitors and subscribers will see this text.
+        - listitem:
+          - text: In the section
+          - strong: Scheduled Maintenance Time
+          - text: ", use the date and time pickers to select start and end times."
+        - listitem:
+          - text: Select the
+          - strong: Impacted Business Service(s)
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Notifications
+          - text: section, check or uncheck the box depending on whether you'd like to notify subscribers about the maintenance.
+        - listitem:
+          - text: Click
+          - strong: Post
+          - text: .
+      - figure "New maintenance notice submission form":
+        - img "New maintenance notice submission form"
+        - text: New maintenance notice submission form
+      - heading "Post a Maintenance Update#" [level=3]:
+        - link "Post a Maintenance Update#":
+          - /url: "#post-a-maintenance-update"
+      - paragraph: Status Update Limit
+      - paragraph: You can add up to 50 status updates per post.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click on the
+          - strong: name
+          - text: of the desired status page.
+        - listitem:
+          - text: On the left sidebar, select
+          - strong: Maintenance
+          - text: under
+          - strong: Posts
+          - text: .
+        - listitem:
+          - text: Click next to the desired maintenance notice and select
+          - strong: Post New Update
+      - figure "Post new maintenance update":
+        - img "Post new maintenance update"
+        - text: Post new maintenance update
+      - list:
+        - listitem: Select the Maintenance Status and write an update in the Message field.
+        - listitem: Select the impacted Business Services.
+        - listitem:
+          - text: Click
+          - strong: Post
+          - text: .
+      - heading "End a Maintenance Window#" [level=3]:
+        - link "End a Maintenance Window#":
+          - /url: "#end-a-maintenance-window"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: Click on the
+          - strong: name
+          - text: of the desired status page.
+        - listitem:
+          - text: Select
+          - strong: Maintenance
+          - text: under
+          - strong: Posts
+          - text: .
+        - listitem:
+          - text: Click next to the desired maintenance notice and select
+          - strong: Post New Update
+        - listitem:
+          - text: Under Maintenance Status, select
+          - strong: Completed
+          - text: .
+        - listitem:
+          - text: Post the update. The maintenance moves to the
+          - strong: Completed
+          - text: tab.
+      - figure "Completed maintenance windows":
+        - img "Completed maintenance windows"
+        - text: Completed maintenance windows
+      - heading "Delete a Maintenance Notice#" [level=3]:
+        - link "Delete a Maintenance Notice#":
+          - /url: "#delete-a-maintenance-notice"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem: Click on the name of the desired status page.
+        - listitem:
+          - text: On the left sidebar, select
+          - strong: Maintenance
+          - text: under
+          - strong: Posts
+          - text: .
+        - listitem:
+          - text: Click next to the desired maintenance notice and select
+          - strong: Delete
+        - listitem:
+          - text: Confirm the action by clicking
+          - strong: Delete
+          - text: button. Deleted maintenance notices cannot be restored.
+      - heading "Subscribe to Status Updates#" [level=2]:
+        - link "Subscribe to Status Updates#":
+          - /url: "#subscribe-to-status-updates"
+      - paragraph: "There are multiple ways you or other users can subscribe to status updates:"
+      - list:
+        - listitem:
+          - link "In the Subscriber Console":
+            - /url: "#in-the-subscriber-console"
+        - listitem:
+          - link "On the Public-Facing Status Page":
+            - /url: "#on-the-public-facing-status-page"
+        - listitem:
+          - link "Slack Subscriptions":
+            - /url: "#slack-subscriptions"
+        - listitem:
+          - link "Webhook Subscriptions":
+            - /url: "#webhook-subscriptions"
+      - heading "In the Subscriber Console#" [level=3]:
+        - link "In the Subscriber Console#":
+          - /url: "#in-the-subscriber-console"
+      - paragraph: You can subscribe yourself or another user to receive status updates via email.
+      - list:
+        - listitem:
+          - text: In the web app, navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: To the right of your desired status page, click
+          - strong: Subscribers
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Add Subscriber
+          - text: .
+        - listitem:
+          - text: In the modal, enter a user's
+          - strong: email address
+          - text: and select
+          - strong: Status Page
+          - text: or
+          - strong: Business Services
+          - text: .
+          - list:
+            - listitem:
+              - text: If you select
+              - strong: Status Page
+              - text: ", the user will be notified for all incidents and updates to this status page."
+            - listitem:
+              - text: If you select
+              - strong: Business Services
+              - text: ", please enter one or more"
+              - link "Business Services":
+                - /url: /incident-management/services/business-services
+              - text: . This option only notifies the user when there is a status page update related to their selected business service(s).
+      - figure "Subscribe a user to a business service":
+        - img "Subscribe a user to a business service"
+        - text: Subscribe a user to a business service
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Add
+          - text: .
+      - paragraph: Subscribed users will receive an email notification whenever there is an incident on the status page or their selected business services.
+      - figure "Example email notification":
+        - img "Example email notification"
+        - text: Example email notification
+      - paragraph: Subscriber Count
+      - paragraph:
+        - text: To view the number of subscribers, navigate to your preferred status page and select
+        - strong: Subscribers
+        - text: in the left menu.
+        - strong: Page Subscribers
+        - text: indicates how many users are subscribed to the currently selected status page, while
+        - strong: Total Account Subscribers
+        - text: shows how many users are subscribed to
+        - emphasis: all
+        - text: status pages.
+      - figure "Status page subscribers":
+        - img "Status page subscribers"
+        - text: Status page subscribers
+      - paragraph:
+        - text: If you reach the maximum number of subscribers, the option to add subscribers will be disabled. Please contact our
+        - link "Sales Team":
+          - /url: https://www.pagerduty.com/contact-us/#contact-sales
+        - text: to purchase additional status page subscriber licenses.
+      - paragraph: You can have a maximum number of 150,000 subscriptions per status page. This includes all email, Slack and webhook subscription channels.
+      - heading "Import Subscribers from a CSV File#" [level=4]:
+        - link "Import Subscribers from a CSV File#":
+          - /url: "#import-subscribers-from-a-csv-file"
+      - paragraph: Notification Method
+      - paragraph: The Import Subscribers feature only supports email subscriptions at this time.
+      - list:
+        - listitem:
+          - text: In the web app, navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: and select your preferred status page's
+          - strong: name
+          - text: .
+        - listitem:
+          - text: In the left pane, click
+          - strong: Subscribers
+          - text: .
+        - listitem:
+          - text: To the right of
+          - strong: Add Subscriber
+          - text: ", click"
+          - strong: Import Subscribers (CSV)
+          - text: .
+      - figure "Select Import Subscribers":
+        - img "Select Import Subscribers"
+        - text: Select Import Subscribers
+      - list:
+        - listitem:
+          - text: In the modal, download the
+          - strong: CSV Template
+          - text: (
+          - code: PD-import-subscribers-template.csv
+          - text: ), and then add your subscribers' email addresses to the file.
+          - list:
+            - listitem:
+              - strong: Note
+              - text: ": The file type must be CSV, and a maximum of 5000 rows is allowed."
+      - figure "Downland CSV template":
+        - img "Downland CSV template"
+        - text: Downland CSV template
+      - list:
+        - listitem:
+          - text: In the section
+          - strong: CSV File
+          - text: ", click"
+          - strong: Browse
+          - text: and select the file with your subscribers' email addresses.
+        - listitem:
+          - text: Select
+          - strong: Status Page
+          - text: to notify users whenever there is a post or update on the status page,
+          - emphasis: or
+          - strong: Business Service
+          - text: to only notify when a specific
+          - link "business service":
+            - /url: /incident-management/services/business-services
+          - text: is affected.
+          - list:
+            - listitem:
+              - text: If you select
+              - strong: Business Service
+              - text: ", a section"
+              - strong: Subscribe to a Service
+              - text: will appear. Select your preferred business service.
+              - strong: Note
+              - text: ": Only the business service(s) that you selected while"
+              - link "configuring the status page":
+                - /url: "#create-an-external-status-page"
+              - text: will appear in this section.
+        - listitem:
+          - emphasis: Optional
+          - text: ": Check the box"
+          - strong: Send subscription consent emails
+          - text: if you'd like users to receive a confirmation email. They will need to confirm their subscription before they begin receiving status updates.
+        - listitem:
+          - text: Click
+          - strong: Import
+          - text: .
+      - heading "On the Public-Facing Status Page#" [level=3]:
+        - link "On the Public-Facing Status Page#":
+          - /url: "#on-the-public-facing-status-page"
+      - paragraph: You can also subscribe to a status page from its public URL.
+      - list:
+        - listitem:
+          - text: Visit a status page's public URL, e.g.,
+          - code: https://status.pagerduty.com/
+          - text: .
+        - listitem:
+          - text: In the top-right, click
+          - strong: Subscribe to Updates
+          - text: .
+        - listitem:
+          - text: In the modal, enter your
+          - strong: email address
+          - text: and select which business services you'd like to be notified for. To receive notifications for all incidents on this status page, leave the default selection,
+          - strong: All Services
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Subscribe
+          - text: .
+      - figure "Subscribe on the public-facing status page":
+        - img "Subscribe on the public-facing status page"
+        - text: Subscribe on the public-facing status page
+      - list:
+        - listitem:
+          - text: You should receive a confirmation email; open it and click
+          - strong: Confirm your subscription
+          - text: .
+        - listitem:
+          - text: On the following page, click
+          - strong: Yes, subscribe
+          - text: .
+      - heading "Slack Subscriptions#" [level=3]:
+        - link "Slack Subscriptions#":
+          - /url: "#slack-subscriptions"
+      - paragraph:
+        - text: A status page administrator can
+        - link "enable Slack subscriptions":
+          - /url: "#enable-slack-subscriptions"
+        - text: so that end users can
+        - link "receive status updates in Slack":
+          - /url: "#subscribe-via-slack"
+        - text: .
+      - heading "Enable Slack Subscriptions#" [level=4]:
+        - link "Enable Slack Subscriptions#":
+          - /url: "#enable-slack-subscriptions"
+      - list:
+        - listitem:
+          - text: In the web app, navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: To the right of your desired status page, click
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: Under step 4
+          - strong: Customize
+          - text: ", select the"
+          - strong: Status Page
+          - text: tab.
+      - figure "Edit External Status Page":
+        - img "Edit External Status Page"
+        - text: Edit External Status Page
+      - list:
+        - listitem:
+          - text: Under
+          - strong: Select the subscription method(s) shown on the Status Page
+          - text: ", select"
+          - strong: Slack
+          - text: .
+      - figure "Select \"Slack\"":
+        - img "Select \"Slack\""
+        - text: Select "Slack"
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "Subscribe via Slack#" [level=4]:
+        - link "Subscribe via Slack#":
+          - /url: "#subscribe-via-slack"
+      - list:
+        - listitem:
+          - text: In your web browser, navigate to the status page's public URL and click
+          - strong: Subscribe to Updates
+          - text: in the top-right.
+        - listitem:
+          - text: Select the
+          - strong: Slack
+          - text: tab and click
+          - strong: Add to Slack
+          - text: .
+      - figure "Add to Slack":
+        - img "The Add to Slack button"
+        - text: Add to Slack
+      - list:
+        - listitem:
+          - text: If you have administrative permissions to add apps to your Slack workspace, select a channel from the dropdown and click
+          - strong: Allow
+          - text: to authorize your workspace. If you do not have administrative permissions, you can
+          - strong: add a message for your App Managers
+          - text: and click
+          - strong: Submit
+          - text: to send the installation request to your organization's Slack admins.
+          - list:
+            - listitem:
+              - strong: Note
+              - text: ": If you are part of more than one Slack workspace, you can select the appropriate workspace from the dropdown in the top-right."
+      - figure "Connect Slack workspace":
+        - img "Connect Slack workspace"
+        - text: Connect Slack workspace
+      - figure "Request to install":
+        - img "Request to install"
+        - text: Request to install
+      - list:
+        - listitem:
+          - text: "After successful installation, you will receive a Slack message in the connected channel:"
+          - code: "added an integration to this channel: PagerDuty Status Pages"
+          - text: .
+      - paragraph: Now, whenever there is a post on the status page, you'll receive an update in Slack, too.
+      - figure "Slack Status Update":
+        - img "Slack Status Update"
+        - text: Slack Status Update
+      - heading "Webhook Subscriptions#" [level=3]:
+        - link "Webhook Subscriptions#":
+          - /url: "#webhook-subscriptions"
+      - paragraph:
+        - text: A status page administrator can
+        - link "enable webhook subscriptions":
+          - /url: "#enable-webhook-subscriptions"
+        - text: so that end users can
+        - link "receive a webhook":
+          - /url: "#subscribe-via-webhooks"
+        - text: when there is a status update.
+      - heading "Enable Webhook Subscriptions#" [level=4]:
+        - link "Enable Webhook Subscriptions#":
+          - /url: "#enable-webhook-subscriptions"
+      - list:
+        - listitem:
+          - text: In web app, navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: To the right of your desired status page, click
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: Under step 4
+          - strong: Customize
+          - text: ", select the"
+          - strong: Status Page
+          - text: tab.
+        - listitem:
+          - text: Under
+          - strong: Select the subscription method(s) shown on the Status Page
+          - text: ", select"
+          - strong: Webhook
+          - text: .
+      - figure "Select \"Webhook\"":
+        - img "Select \"Webhook\""
+        - text: Select "Webhook"
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "Subscribe via Webhooks#" [level=4]:
+        - link "Subscribe via Webhooks#":
+          - /url: "#subscribe-via-webhooks"
+      - list:
+        - listitem: Navigate to an external status page's public-facing site.
+        - listitem:
+          - text: In the top-right, click
+          - strong: Subscribe to Updates
+          - text: .
+        - listitem:
+          - text: Select the tab
+          - strong: Webhook
+          - text: and enter your webhook's URL in the field
+          - strong: Webhook URL
+          - text: .
+          - emphasis: Optionally
+          - text: enter an email address; we will send a notification to this email address if there are issues delivering the webhook.
+        - listitem:
+          - text: Click
+          - strong: Subscribe Webhook
+          - text: .
+      - paragraph: Source IP Addresses
+      - paragraph:
+        - text: Status page webhook notifications are not sent from the IP addresses listed in PagerDuty's
+        - link "webhook IP documentation":
+          - /url: /developer/webhook-ips
+        - text: . That list applies to incident and event webhooks only. The source IP addresses for status page webhook notifications are not published and are subject to change, so we don't recommend relying on IP allowlisting to receive them. If your endpoint is behind a firewall or VPN, authenticate using the token in your webhook URL instead.
+      - heading "Example Payload#" [level=4]:
+        - link "Example Payload#":
+          - /url: "#example-payload"
+      - code: "{ \"ends_at\": null, \"href\": \"https://subdomain.trust.pagerduty.com/incident_details/PXXXXXX\", \"message\": \"We are currently working on the issue.\", \"next_update_ms\": 900000, \"post_type\": \"incident\", \"reported_at\": \"2023-05-15T20:47:12Z\", \"services\": [ { \"service_name\": \"Checkout\", \"severity\": \"minor\" } ], \"severity\": \"minor\", \"starts_at\": null, \"status\": \"investigating\", \"status_page\": \"Acme Corp\", \"title\": \"Checkout is temporarily unavailable\" }"
+      - code: "{ status_page: <string>, post_type: <incident | maintenance>, title: <string>, starts_at: <datetime | null>, ends_at: <datetime | null>, reported_at: <datetime>, message: <string>, href: <url>, status: <detected | investigating | resolved | scheduled | in_progress | completed>, severity: <minor | major | all_good | maintenance>, services: <listOf(<object({ service_name: <string>, severity: <minor | major | all_good | maintenance>})>)>, next_update_ms: <integer> }"
+      - heading "Unsubscribe from Status Updates#" [level=3]:
+        - link "Unsubscribe from Status Updates#":
+          - /url: "#unsubscribe-from-status-updates"
+      - list:
+        - listitem:
+          - link "In the Subscriber Console":
+            - /url: "#in-the-subscriber-console"
+        - listitem:
+          - link "In a Status Update Email":
+            - /url: "#in-a-status-update-email"
+        - listitem:
+          - link "Disconnect Slack Connection":
+            - /url: "#disconnect-slack-connection"
+        - listitem:
+          - link "Unsubscribe a Webhook":
+            - /url: "#unsubscribe-a-webhook"
+      - heading "In the Subscriber Console#" [level=4]:
+        - link "In the Subscriber Console#":
+          - /url: "#in-the-subscriber-console-1"
+      - paragraph: As an admin, you may wish to unsubscribe a user from a status page.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: To the right of your desired status page, select
+          - strong: Subscribers
+          - text: .
+        - listitem:
+          - text: To the right of the desired users, select
+          - strong: Delete
+          - text: .
+        - listitem:
+          - text: Read the warning modal and click
+          - strong: Yes, delete
+          - text: .
+      - heading "In a Status Update Email#" [level=4]:
+        - link "In a Status Update Email#":
+          - /url: "#in-a-status-update-email"
+      - paragraph: Users can unsubscribe themselves from a status page using a link in an email notification.
+      - list:
+        - listitem:
+          - text: Open an email related to a status page update and click
+          - strong: Manage your subscription
+          - text: at the bottom.
+        - listitem:
+          - text: Click
+          - strong: Yes, unsubscribe
+          - text: .
+      - heading "Disconnect Slack Connection#" [level=4]:
+        - link "Disconnect Slack Connection#":
+          - /url: "#disconnect-slack-connection"
+      - paragraph:
+        - text: If you'd like to stop receiving status updates in Slack, please refer to Slack's documentation about how to
+        - link "Remove apps and custom integrations from your workspace":
+          - /url: https://slack.com/help/articles/360003125231-Remove-apps-and-custom-integrations-from-your-workspace
+        - text: .
+      - heading "Unsubscribe a Webhook#" [level=4]:
+        - link "Unsubscribe a Webhook#":
+          - /url: "#unsubscribe-a-webhook"
+      - paragraph: As an admin, you can unsubscribe a webhook from a status page.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: .
+        - listitem:
+          - text: To the right of your desired status page, select
+          - strong: Subscribers
+          - text: .
+        - listitem:
+          - text: Select the tab
+          - strong: Webhook
+          - text: click to the right of the desired webhook URL
+          - strong: Delete
+          - text: .
+        - listitem:
+          - text: Read the warning modal and click
+          - strong: Yes, delete
+          - text: .
+      - paragraph:
+        - strong: Note
+        - text: ": This action cannot be undone. Users will not receive a notice that the webhook was unsubscribed."
+      - heading "Status Page Templates#" [level=2]:
+        - link "Status Page Templates#":
+          - /url: "#status-page-templates"
+      - paragraph: Use status page templates to create preset posts that can be selected during an incident or maintenance.
+      - heading "Create a Status Page Template#" [level=3]:
+        - link "Create a Status Page Template#":
+          - /url: "#create-a-status-page-template"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: select your preferred
+          - strong: Status Page
+          - strong: Posts
+          - strong: Templates
+          - text: and then click
+          - strong: New Template
+          - text: .
+      - figure "Create a status page template":
+        - img "Create a status page template"
+        - text: Create a status page template
+      - list:
+        - listitem: "Perform the following:"
+      - table:
+        - rowgroup:
+          - row "Field Instruction":
+            - columnheader "Field":
+              - paragraph: Field
+            - columnheader "Instruction":
+              - paragraph: Instruction
+        - rowgroup:
+          - 'row "Post Type Select the type of post you would like to create a template for: Incident or Maintenance."':
+            - cell "Post Type":
+              - paragraph: Post Type
+            - 'cell "Select the type of post you would like to create a template for: Incident or Maintenance."':
+              - paragraph:
+                - text: "Select the type of post you would like to create a template for:"
+                - strong: Incident
+                - text: or
+                - strong: Maintenance
+                - text: .
+          - row "Template Name Enter a template name.":
+            - cell "Template Name":
+              - paragraph: Template Name
+            - cell "Enter a template name.":
+              - paragraph:
+                - text: Enter a
+                - strong: template name
+                - text: .
+          - row "Description Enter an optional template description.":
+            - cell "Description":
+              - paragraph: Description
+            - cell "Enter an optional template description.":
+              - paragraph:
+                - text: Enter an
+                - emphasis: optional
+                - strong: template description
+                - text: .
+          - row "Incident or Maintenance Status Depending on the post type selected above, you will see either Incident Status or Maintenance Status. Select your post's status from the dropdown.":
+            - cell "Incident or Maintenance Status":
+              - paragraph: Incident or Maintenance Status
+            - cell "Depending on the post type selected above, you will see either Incident Status or Maintenance Status. Select your post's status from the dropdown.":
+              - paragraph:
+                - text: Depending on the post type selected above, you will see either Incident Status or Maintenance Status. Select your post's
+                - strong: status
+                - text: from the dropdown.
+          - row "Title Enter an optional title for the post.":
+            - cell "Title":
+              - paragraph: Title
+            - cell "Enter an optional title for the post.":
+              - paragraph:
+                - text: Enter an
+                - emphasis: optional
+                - strong: title
+                - text: for the post.
+          - row "Message Enter the post message.":
+            - cell "Message":
+              - paragraph: Message
+            - cell "Enter the post message.":
+              - paragraph:
+                - text: Enter the post
+                - strong: message
+                - text: .
+          - row "Impacted Business Services Search and select impacted business services by checking the checkbox to the left of the business service. If you have selected an Incident post type, select the outage status in the dropdown to the right.":
+            - cell "Impacted Business Services":
+              - paragraph: Impacted Business Services
+            - cell "Search and select impacted business services by checking the checkbox to the left of the business service. If you have selected an Incident post type, select the outage status in the dropdown to the right.":
+              - paragraph:
+                - text: Search and select
+                - strong: impacted business services
+                - text: by checking the checkbox to the left of the business service. If you have selected an Incident post type, select the
+                - strong: outage status
+                - text: in the dropdown to the right.
+          - row "Impact (Incident Post Type Only) Select the incident impact level. This will determine the status level on your page.":
+            - cell "Impact (Incident Post Type Only)":
+              - paragraph: Impact
+              - paragraph:
+                - text: (
+                - strong: Incident Post Type Only
+                - text: )
+            - cell "Select the incident impact level. This will determine the status level on your page.":
+              - paragraph:
+                - text: Select the incident
+                - strong: impact level
+                - text: . This will determine the status level on your page.
+          - row "Time till Next Update (Incident Post Type Only) Select the time duration until the next status update.":
+            - cell "Time till Next Update (Incident Post Type Only)":
+              - paragraph: Time till Next Update
+              - paragraph:
+                - text: (
+                - strong: Incident Post Type Only
+                - text: )
+            - cell "Select the time duration until the next status update.":
+              - paragraph:
+                - text: Select the
+                - strong: time duration
+                - text: until the next status update.
+          - row "Notifications Check this checkbox if you would like status update notifications to be sent to subscribers.":
+            - cell "Notifications":
+              - paragraph: Notifications
+            - cell "Check this checkbox if you would like status update notifications to be sent to subscribers.":
+              - paragraph:
+                - strong: Check
+                - text: this checkbox if you would like status update notifications to be sent to subscribers.
+      - list:
+        - listitem:
+          - text: Once you have finished entering your preferred settings, click
+          - strong: Create Template
+          - text: .
+      - heading "Edit or Delete a Status Page Template#" [level=3]:
+        - link "Edit or Delete a Status Page Template#":
+          - /url: "#edit-or-delete-a-status-page-template"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: select your preferred
+          - strong: Status Page
+          - strong: Posts
+          - strong: Templates
+          - text: .
+        - listitem: "Click to the right of your template and select from the following:"
+      - list:
+        - listitem:
+          - strong: Edit Template
+          - text: ": Edit your preferred details and then click"
+          - strong: Save
+          - text: .
+        - listitem:
+          - strong: Delete
+          - text: ": A modal will appear to let you know that this action cannot be undone once deleted. If you wish to proceed, click"
+          - strong: Yes, delete
+          - text: .
+      - heading "Apply a Status Page Template#" [level=3]:
+        - link "Apply a Status Page Template#":
+          - /url: "#apply-a-status-page-template"
+      - paragraph: Apply a status page template to populate a post with preset values. Templates can be used with new posts and post updates.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Incidents
+          - strong: External Status Page
+          - text: select your preferred
+          - strong: Status Page
+          - text: select
+          - strong: Posts
+          - text: .
+        - listitem: "Perform the following depending on your use case:"
+      - list:
+        - listitem:
+          - strong: New Post
+          - text: ": Click"
+          - strong: Post New Incident
+          - text: . On the next screen, click
+          - strong: Apply Template
+          - text: and then select your preferred
+          - strong: template
+          - text: from the dropdown. Your template will automatically apply to all of its preset fields. You may make edits after applying the template, or you can leave it as is. Click
+          - strong: Post
+          - text: to post your incident.
+        - listitem:
+          - strong: Post Update
+          - text: ": Select the menu to the right of your preferred incident and select"
+          - strong: Post Update
+          - text: . On the next screen, click
+          - strong: Apply Template
+          - text: and then select your preferred
+          - strong: template
+          - text: from the dropdown. Your template will automatically apply to all of its preset fields. You may make edits after applying the template, or you can leave it as is. Click
+          - strong: Update
+          - text: to post your update.
+      - figure "New post":
+        - img "New post"
+        - text: New post
+      - heading "FAQ#" [level=2]:
+        - link "FAQ#":
+          - /url: "#faq"
+      - button "Expand all"
+      - button "Who will be able to access the status page externally?"
+      - button "Can I customize my public URL?"
+      - button "What is a subscriber?"
+      - button "How can I customize my page layout?"
+      - button "Does the external status page support rich text and hyperlinks?"
+      - button "What claim formats does the status page support?"
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Create an External Status Page":
+              - /url: "#create-an-external-status-page"
+          - listitem:
+            - link "Configure DNS Records":
+              - /url: "#configure-dns-records"
+          - listitem:
+            - link "Why We Require These Records":
+              - /url: "#why-we-require-these-records"
+          - listitem:
+            - link "View an External Status Page":
+              - /url: "#view-an-external-status-page"
+          - listitem:
+            - link "Edit an External Status Page":
+              - /url: "#edit-an-external-status-page"
+          - listitem:
+            - link "Publish a Draft Status Page":
+              - /url: "#publish-a-draft-status-page"
+          - listitem:
+            - link "View Incidents":
+              - /url: "#view-incidents"
+          - listitem:
+            - link "Configure an External Status Page":
+              - /url: "#configure-an-external-status-page"
+          - listitem:
+            - link "Set a Status Page Timezone":
+              - /url: "#set-a-status-page-timezone"
+          - listitem:
+            - link "Delete an External Status Page":
+              - /url: "#delete-an-external-status-page"
+          - listitem:
+            - link "Status Page Incidents":
+              - /url: "#status-page-incidents"
+          - listitem:
+            - link "Create a Status Page Incident":
+              - /url: "#create-a-status-page-incident"
+          - listitem:
+            - link "Publish a Status Update":
+              - /url: "#publish-a-status-update"
+          - listitem:
+            - link "Edit a Status Update":
+              - /url: "#edit-a-status-update"
+          - listitem:
+            - link "Add a Postmortem to a Status Page":
+              - /url: "#add-a-postmortem-to-a-status-page"
+          - listitem:
+            - link "Edit an External Status Page Postmortem":
+              - /url: "#edit-an-external-status-page-postmortem"
+          - listitem:
+            - link "Delete an External Status Page Postmortem":
+              - /url: "#delete-an-external-status-page-postmortem"
+          - listitem:
+            - link "Scheduled Maintenance Notices":
+              - /url: "#scheduled-maintenance-notices"
+          - listitem:
+            - link "Post a Maintenance Notice":
+              - /url: "#post-a-maintenance-notice"
+          - listitem:
+            - link "Post a Maintenance Update":
+              - /url: "#post-a-maintenance-update"
+          - listitem:
+            - link "End a Maintenance Window":
+              - /url: "#end-a-maintenance-window"
+          - listitem:
+            - link "Delete a Maintenance Notice":
+              - /url: "#delete-a-maintenance-notice"
+          - listitem:
+            - link "Subscribe to Status Updates":
+              - /url: "#subscribe-to-status-updates"
+          - listitem:
+            - link "In the Subscriber Console":
+              - /url: "#in-the-subscriber-console"
+          - listitem:
+            - link "On the Public-Facing Status Page":
+              - /url: "#on-the-public-facing-status-page"
+          - listitem:
+            - link "Slack Subscriptions":
+              - /url: "#slack-subscriptions"
+          - listitem:
+            - link "Webhook Subscriptions":
+              - /url: "#webhook-subscriptions"
+          - listitem:
+            - link "Unsubscribe from Status Updates":
+              - /url: "#unsubscribe-from-status-updates"
+          - listitem:
+            - link "Status Page Templates":
+              - /url: "#status-page-templates"
+          - listitem:
+            - link "Create a Status Page Template":
+              - /url: "#create-a-status-page-template"
+          - listitem:
+            - link "Edit or Delete a Status Page Template":
+              - /url: "#edit-or-delete-a-status-page-template"
+          - listitem:
+            - link "Apply a Status Page Template":
+              - /url: "#apply-a-status-page-template"
+          - listitem:
+            - link "FAQ":
+              - /url: "#faq"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

@@ -402,6 +402,63 @@ async function main() {
     }
   }
 
+  const existingServices = await db.service.count();
+  if (existingServices === 0) {
+    const platformServices = [
+      { name: "Public API", description: "Public REST and GraphQL endpoints." },
+      { name: "Edge CDN", description: "Caching and edge delivery." },
+      { name: "Auth Service", description: "Sign-in, sessions and tokens." },
+    ];
+    const paymentsServices = [
+      { name: "Checkout API", description: "Card authorization and checkout." },
+      { name: "Billing Worker", description: "Ledger, invoices and settlement." },
+    ];
+
+    for (const service of platformServices) {
+      await db.service.create({ data: { teamId: platform.id, ...service } });
+    }
+    for (const service of paymentsServices) {
+      await db.service.create({ data: { teamId: payments.id, ...service } });
+    }
+
+    const serviceTitles: Record<string, string> = {
+      "Public API latency above 2s at the edge": "Public API",
+      "CDN cache hit-ratio drop in eu-west": "Edge CDN",
+      "Card authorization timeouts at processor": "Checkout API",
+      "Invoice PDF rendering delays": "Billing Worker",
+    };
+
+    for (const [title, serviceName] of Object.entries(serviceTitles)) {
+      const incident = await db.incident.findFirst({ where: { title } });
+      if (!incident) continue;
+      const service = await db.service.findFirst({
+        where: { teamId: incident.teamId, name: serviceName },
+      });
+      if (service) {
+        await db.incident.update({
+          where: { id: incident.id },
+          data: { serviceId: service.id },
+        });
+      }
+    }
+
+    const billing = await db.service.findFirst({
+      where: { teamId: payments.id, name: "Billing Worker" },
+    });
+    await db.statusSubscription.create({
+      data: { email: "oncall@cascade.dev", token: "seed-status-sub-all" },
+    });
+    if (billing) {
+      await db.statusSubscription.create({
+        data: {
+          email: "payments-lead@cascade.dev",
+          serviceId: billing.id,
+          token: "seed-status-sub-billing",
+        },
+      });
+    }
+  }
+
   const existingNotifications = await db.notification.count();
   if (existingNotifications === 0) {
     const platformIncident = await db.incident.findFirst({

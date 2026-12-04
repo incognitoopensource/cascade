@@ -89,6 +89,7 @@ export const createIncidentSchema = z.object({
     .optional(),
   severity: severitySchema,
   urgency: urgencySchema,
+  serviceId: z.string().optional(),
 });
 
 const datePattern = /^\d{4}-\d{2}-\d{2}$/;

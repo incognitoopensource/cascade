@@ -91,6 +91,13 @@ export async function createIncident(userId: string, input: unknown) {
     throw new ForbiddenError("Viewers cannot create incidents.");
   }
 
+  if (data.serviceId) {
+    const service = await db.service.findUnique({ where: { id: data.serviceId } });
+    if (!service || service.teamId !== data.teamId) {
+      throw new NotFoundError("That service does not belong to this workspace.");
+    }
+  }
+
   const last = await db.incident.aggregate({
     where: { teamId: data.teamId },
     _max: { number: true },
@@ -105,6 +112,7 @@ export async function createIncident(userId: string, input: unknown) {
         description: data.description?.trim() ? data.description.trim() : null,
         severity: data.severity,
         urgency: data.urgency,
+        serviceId: data.serviceId ?? null,
         createdById: userId,
       },
       include: { team: { select: { name: true, slug: true } } },

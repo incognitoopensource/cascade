@@ -91,6 +91,7 @@ model Team {
   schedules   Schedule[]
   escalationPolicies EscalationPolicy[]
   notifications Notification[]
+  services Service[]
 }
 
 model Membership {
@@ -158,6 +159,8 @@ model Incident {
   assignee  User? @relation("AssignedIncidents", fields: [assigneeId], references: [id], onDelete: SetNull)
   events    IncidentEvent[]
   notifications Notification[]
+  serviceId String?
+  service   Service? @relation(fields: [serviceId], references: [id], onDelete: SetNull)
 
   @@unique([teamId, number])
   @@index([teamId, status])
@@ -290,4 +293,30 @@ model Notification {
 
   @@index([userId, createdAt])
   @@index([status, nextAttemptAt])
+}
+
+model Service {
+  id          String   @id @default(cuid())
+  teamId      String
+  name        String
+  description String?
+  createdAt   DateTime @default(now())
+
+  team          Team                @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  incidents     Incident[]
+  subscriptions StatusSubscription[]
+
+  @@unique([teamId, name])
+}
+
+model StatusSubscription {
+  id        String   @id @default(cuid())
+  email     String
+  token     String   @unique
+  serviceId String?
+  createdAt DateTime @default(now())
+
+  service Service? @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+
+  @@index([email])
 }

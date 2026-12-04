@@ -1,0 +1,12 @@
+{
+  "status-pages-overview": {
+    "evidence_id": "ev_95c0f87e38c30656204d847b97e7f84df5a90359c42a6f2981754fa0594f28d8",
+    "url": "https://docs.pagerduty.com/incident-management/communicate/status-pages-overview",
+    "a11y_chars": 14479
+  },
+  "external-status-page": {
+    "evidence_id": "ev_66612be45e947a0986d8577db3a4863de429475502edb4f9b78e0013b10c2d27",
+    "url": "https://docs.pagerduty.com/incident-management/communicate/external-status-page",
+    "a11y_chars": 95760
+  }
+}

@@ -299,6 +299,19 @@ try {
   const anonPage = await anon.newPage();
   await anonPage.goto(`${BASE}/dashboard`, { waitUntil: "load" });
   check("anonymous /dashboard redirects to /login", anonPage.url().includes("/login"));
+
+  // public status page (no auth)
+  await anonPage.goto(`${BASE}/status`, { waitUntil: "load" });
+  await anonPage.waitForSelector("h1");
+  check("public status page loads without auth", (await anonPage.locator("h1").innerText()) === "System status");
+  check("status page lists services", (await anonPage.locator("text=Public API").count()) > 0);
+  check("status page shows uptime", (await anonPage.locator("text=%").count()) > 0);
+  const statusEmail = `verify-status-${Date.now()}@cascade.dev`;
+  await anonPage.fill("#status-email", statusEmail);
+  await anonPage.click('button:has-text("Subscribe to updates")');
+  await anonPage.waitForSelector(`text=Subscribed ${statusEmail}`, { timeout: 15000 });
+  check("status subscription works anonymously", true);
+  await anonPage.screenshot({ path: path.join(outDir, "verify-status.png") });
 } finally {
   await browser.close();
 }

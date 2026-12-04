@@ -1,6 +1,6 @@
 # BUILD PROGRESS — Cascade
 
-Updated: 2026-12-04 · Phase 1–6 complete, Phase 7 not started.
+Updated: 2026-12-04 · Phase 1–7 complete, Phase 8 not started.
 
 ## Phase 1 — Auth, Users & Teams ✅
 
@@ -243,11 +243,52 @@ Study: official notification docs (`content-and-behavior`, `notification-rules`,
   records only); a small hook could fan out on declare/acknowledge/resolve.
 - No push/phone/WhatsApp channels; no verification of contact methods.
 
-## Phase 7–8 — Not started
+## Phase 7 — Public status page ✅
 
-Status page (public) → integrations.
+Study: official status-page docs (`status-pages-overview`, `external-status-page`).
+Evidence: `evidence/phase7/STUDY.md`.
+
+| Item | Status | Notes |
+| --- | --- | --- |
+| Public `/status` | ✅ | no auth; outside dashboard guard |
+| Services | ✅ | Service model, 5 seeded services |
+| Overall state | ✅ | worst of service states |
+| Service state | ✅ | operational / degraded / major outage (from open SEV) |
+| Uptime 24h/7d/30d | ✅ | incident downtime overlap per service |
+| Active incidents | ✅ | public list, service + time |
+| Incident history | ✅ | resolved incidents |
+| Subscriptions | ✅ | all services or one; local SQLite; dedupe |
+| Tests | ✅ | 5 new (50 total) |
+| Build + click-through | ✅ | see log |
+
+### Verification log (2026-12-04, final run)
+
+- `npx vitest run` → **50 passed / 12 files**.
+- `npm run build` → **passes**, 14 routes.
+- `node scripts/verify-ui.mjs` → **46/46 checks**, including anonymous `/status` load,
+  service list, uptime display and anonymous subscription.
+- Screenshot: `evidence/phase1/verify-status.png`.
+
+### Evidence vs. inference (Phase 7)
+
+- SEEN: external pages are public and brandable; visitors see ongoing incidents/updates and can
+  subscribe via email/Slack/webhook; status-page incidents have Detected/Investigating/Resolved
+  and impact All Good/Major/Minor; subscribers can be scoped to business services.
+- INFERRED: state from technical incidents; uptime from incident windows; public incident list
+  from the incident model; subscription stored locally without email.
+- UNKNOWN: exact uptime computation, auto-mapping of technical↔status incidents, verification /
+  unsubscribe flows, webhook payloads, private pages.
+
+### Known limitations
+
+- No separate status-page incident type or impact selection; no custom branding, Slack/webhook
+  subscriptions, subscriber console or emails.
+
+## Phase 8 — Not started
+
+Integrations (webhooks, alert parsing, mapping, health).
 
 ## Repo
 
-Commits: Phase 1 `e4e3e14`, UI fix `b1866ae`, Phase 2 `f5f0fb8`, Phase 3 `3e6b942`, Phase 4 `9fee6b7`, Phase 5 `1426167`, Phase 6 pending commit.
+Commits: Phase 1 `e4e3e14`, UI fix `b1866ae`, Phase 2 `f5f0fb8`, Phase 3 `3e6b942`, Phase 4 `9fee6b7`, Phase 5 `1426167`, Phase 6 `98d51f8`, Phase 7 pending commit.
 Run gate before every commit: `npx tsc --noEmit && npx vitest run && npm run build` (+ `node scripts/verify-ui.mjs`).

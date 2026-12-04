@@ -141,7 +141,12 @@ export default async function LandingPage() {
       <footer className="relative border-t border-white/10 py-6">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 text-[12px] text-white/40">
           <span>Cascade — a local demo. Not affiliated with any commercial incident platform.</span>
-          <span>Demo sign-in: ada@cascade.dev / demo1234</span>
+          <span className="flex items-center gap-3">
+            <Link href="/status" className="hover:text-white/70">
+              Status page
+            </Link>
+            <span>Demo sign-in: ada@cascade.dev / demo1234</span>
+          </span>
         </div>
       </footer>
     </div>
