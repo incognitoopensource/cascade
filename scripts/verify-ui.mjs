@@ -133,6 +133,22 @@ try {
     (await page.locator(`text=${uniqueTitle}`).count()) > 0,
   );
 
+  // 4c. On-call
+  await page.click('a:has-text("On-call")');
+  await page.waitForURL("**/dashboard/on-call", { timeout: 15000 });
+  await page.waitForSelector("h1");
+  check("on-call page lists seeded schedule", (await page.locator("text=Platform on-call").count()) > 0);
+  check("on-call page shows who is on call now", (await page.locator("text=On call now").count()) > 0);
+  await page.screenshot({ path: path.join(outDir, "verify-oncall.png") });
+
+  await page.click('a:has-text("Platform on-call")');
+  await page.waitForURL(/dashboard\/on-call\/[a-z0-9]+/);
+  await page.waitForSelector("h1");
+  check("schedule detail shows rotation", (await page.locator("text=Next 4 weeks").count()) > 0);
+  check("schedule detail lists 3 members", (await page.locator("ol >> li").count()) === 3);
+  check("override dialog is available", (await page.locator('button:has-text("Schedule an override")').count()) > 0);
+  await page.screenshot({ path: path.join(outDir, "verify-schedule.png") });
+
   // 5. Sign out
   await page.click('button:has-text("Sign out")');
   await page.waitForURL("**/login", { timeout: 10000 });
@@ -167,6 +183,14 @@ try {
   check(
     "viewer has no New incident button",
     (await viewer.locator('button:has-text("New incident")').count()) === 0,
+  );
+
+  // viewer cannot edit schedules
+  await viewer.goto(`${BASE}/dashboard/on-call`, { waitUntil: "load" });
+  await viewer.waitForSelector("h1");
+  check(
+    "viewer has no New schedule button",
+    (await viewer.locator('button:has-text("New schedule")').count()) === 0,
   );
 
   const anon = await browser.newContext();

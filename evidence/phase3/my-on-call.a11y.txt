@@ -1,0 +1,466 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Schedules My On-Call Shifts
+      - heading "My On-Call Shifts" [level=1]
+      - paragraph: An at-a-glance view of your on-call shifts
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/schedules/my-on-call-shifts.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: My On-Call Shifts allows users to view their current and upcoming on-call responsibilities in a single, easy-to-use view, where they can also create overrides for any of their shifts. My On-Call Shifts is also available as a widget on the right side of the Incidents page, which displays a user's current shift and when they are on call next.
+      - paragraph: Schedules and Escalation Policies
+      - paragraph:
+        - text: My On-Call Shifts displays schedule shifts if the schedule is part of an active
+        - link "escalation policy":
+          - /url: /incident-management/schedules/escalation-policies
+        - text: (i.e., a service uses the escalation policy). If you have shifts on a schedule that
+        - emphasis: do not
+        - text: appear in My On-Call Shifts, please check that the schedule is on an escalation policy, and that a service uses the escalation policy.
+      - heading "My On-Call Shifts in the Web App#" [level=2]:
+        - link "My On-Call Shifts in the Web App#":
+          - /url: "#my-on-call-shifts-in-the-web-app"
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: People
+        - strong: My On-Call Shifts
+        - text: instead of
+        - strong: Schedules
+        - strong: My On-Call Shifts
+        - text: in the steps in this article.
+      - paragraph: "To access the My On-Call Shifts page:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: My On-Call Shifts
+          - text: ", or"
+          - strong: User Icon
+          - strong: My Profile
+          - strong: On-Call Shifts
+          - text: tab.
+      - paragraph: "The following information is displayed here:"
+      - list:
+        - listitem:
+          - strong: Currently On-Call
+          - text: ": In the upper-left you will see shifts that you are currently on call for."
+        - listitem:
+          - strong: My On-Call Shifts
+          - text: ": Below on the left, you will see a list of all your on-call shifts."
+        - listitem:
+          - strong: Calendar
+          - text: ": In the center of the screen you will see a calendar of your upcoming on-call shifts, up to 90 days in the future."
+          - list:
+            - listitem:
+              - text: Use the dropdown in the top right to adjust the time range by
+              - strong: month
+              - text: ","
+              - strong: week
+              - text: ","
+              - strong: day
+              - text: or
+              - strong: list
+              - text: view.
+      - paragraph: 90-Day Calendar Limit
+      - paragraph: The calendar will only display shifts up to 90 days in the future. You may view calendar dates beyond 90 days, but shifts will not be visible.
+      - heading "Shift Types#" [level=3]:
+        - link "Shift Types#":
+          - /url: "#shift-types"
+      - paragraph: "Shifts types are denoted by the following:"
+      - list:
+        - listitem:
+          - paragraph:
+            - text: Recurring on-call shifts have a
+            - strong: solid color
+            - text: .
+        - listitem:
+          - paragraph:
+            - text: Shifts where you are always on-call have a
+            - strong: diagonal line pattern
+            - text: .
+      - heading "Adjust the Time Zone#" [level=3]:
+        - link "Adjust the Time Zone#":
+          - /url: "#adjust-the-time-zone"
+      - paragraph: You can adjust the time zone using the dropdown on the left side of the screen.
+      - heading "Toggle Escalation Policy Layers#" [level=3]:
+        - link "Toggle Escalation Policy Layers#":
+          - /url: "#toggle-escalation-policy-layers"
+      - paragraph:
+        - text: To add or remove on-call shifts from the view, click the
+        - strong: eye icon
+        - text: to the right of a shift in your
+        - strong: My On-Call Shifts
+        - text: list. Your selection is saved when you navigate away from the page.
+      - heading "View Another User's On-Call Shifts#" [level=3]:
+        - link "View Another User's On-Call Shifts#":
+          - /url: "#view-another-users-on-call-shifts"
+      - paragraph:
+        - text: Go to
+        - strong: People
+        - strong: Users
+        - text: and select another user to visit their profile page. Select the
+        - strong: On-Call Shifts
+        - text: tab.
+      - paragraph: Tip
+      - paragraph:
+        - text: You can
+        - link "create overrides":
+          - /url: "#create-override-button"
+        - text: while viewing another user's On-Call Shifts page.
+      - heading "Create Overrides on My On-Call Shifts#" [level=2]:
+        - link "Create Overrides on My On-Call Shifts#":
+          - /url: "#create-overrides-on-my-on-call-shifts"
+      - paragraph: "There are two ways to create overrides on the My On-Call Shifts page:"
+      - list:
+        - listitem:
+          - link "Use the Multi-Overrides tool":
+            - /url: /incident-management/schedules/my-on-call-shifts#multi-overrides-tool
+        - listitem:
+          - link "Use the Create Override button":
+            - /url: /incident-management/schedules/my-on-call-shifts#create-override-button
+      - heading "Multi-Overrides Tool#" [level=3]:
+        - link "Multi-Overrides Tool#":
+          - /url: "#multi-overrides-tool"
+      - paragraph: Delete Overrides Made Using the Multi-Overrides Tool
+      - paragraph:
+        - text: If you wish to delete any overrides that were made with the Multi-Overrides tool, you will need to delete them individually. This is typically done on the associated schedule's detail page. Read
+        - link "Delete an Override":
+          - /url: /incident-management/schedules/edit-schedules#delete-an-override
+        - text: for more information.
+      - paragraph: Multi-Overrides can only be made up to three months ahead of the current date.
+      - list:
+        - listitem:
+          - paragraph:
+            - text: Navigate to
+            - strong: Schedules
+            - strong: My On-Call Shifts
+            - text: .
+        - listitem:
+          - paragraph: In the calendar, hover over a date, then click and drag to select the range of dates you would like to override.
+        - listitem:
+          - paragraph:
+            - text: In the modal, select a user from the
+            - strong: Who should take this shift?
+            - text: dropdown.
+        - listitem:
+          - paragraph:
+            - text: Review the shifts that you are overriding — you may
+            - emphasis: optionally
+            - text: edit the start and end times, as well as uncheck shifts from the list at the bottom of the modal.
+        - listitem:
+          - paragraph:
+            - text: Click
+            - strong: Create Override
+            - text: .
+      - heading "Create Override Button#" [level=3]:
+        - link "Create Override Button#":
+          - /url: "#create-override-button"
+      - list:
+        - listitem:
+          - paragraph:
+            - text: Navigate to
+            - strong: Schedules
+            - strong: My On-Call Shifts
+            - strong: Create Override
+            - text: .
+        - listitem:
+          - paragraph:
+            - text: In the modal, select a user to override in the
+            - strong: Who should take this shift?
+            - text: dropdown, select a user to override the shift.
+        - listitem:
+          - paragraph: Update the start and end times to cover the appropriate time range.
+      - list:
+        - listitem:
+          - emphasis: Optional
+          - text: ": If you do not wish to override all of a user's shifts, you can uncheck shifts from the list at the bottom of the modal."
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Create Override
+          - text: .
+      - heading "My On-Call Shifts Widget#" [level=2]:
+        - link "My On-Call Shifts Widget#":
+          - /url: "#my-on-call-shifts-widget"
+      - paragraph:
+        - text: To access the
+        - strong: My On-Call Shifts
+        - text: widget, navigate to the right side of the
+        - strong: Incidents
+        - text: page. The widget displays your current on-call shifts with dates and times, as well as escalation policies you are on-call for and upcoming shifts.
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "My On-Call Shifts in the Web App":
+              - /url: "#my-on-call-shifts-in-the-web-app"
+          - listitem:
+            - link "Shift Types":
+              - /url: "#shift-types"
+          - listitem:
+            - link "Adjust the Time Zone":
+              - /url: "#adjust-the-time-zone"
+          - listitem:
+            - link "Toggle Escalation Policy Layers":
+              - /url: "#toggle-escalation-policy-layers"
+          - listitem:
+            - link "View Another User's On-Call Shifts":
+              - /url: "#view-another-users-on-call-shifts"
+          - listitem:
+            - link "Create Overrides on My On-Call Shifts":
+              - /url: "#create-overrides-on-my-on-call-shifts"
+          - listitem:
+            - link "Multi-Overrides Tool":
+              - /url: "#multi-overrides-tool"
+          - listitem:
+            - link "Create Override Button":
+              - /url: "#create-override-button"
+          - listitem:
+            - link "My On-Call Shifts Widget":
+              - /url: "#my-on-call-shifts-widget"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

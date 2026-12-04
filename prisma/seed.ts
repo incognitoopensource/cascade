@@ -1,6 +1,7 @@
 import { PrismaClient, type Role } from "@prisma/client";
 import { hashPassword } from "../lib/password";
 import { hashToken } from "../lib/auth-service";
+import { zonedToUtc } from "../lib/tz";
 
 const db = new PrismaClient();
 
@@ -221,6 +222,67 @@ async function main() {
         },
       });
     }
+  }
+
+  const existingSchedules = await db.schedule.count();
+  if (existingSchedules === 0) {
+    const platformAnchor = zonedToUtc("2026-01-05", "09:00", "Asia/Kolkata");
+    const platformSchedule = await db.schedule.create({
+      data: {
+        teamId: platform.id,
+        name: "Platform on-call",
+        timezone: "Asia/Kolkata",
+        shiftLengthHours: 168,
+        anchorAt: platformAnchor,
+        members: {
+          create: [
+            { userId: users["ada@cascade.dev"], position: 1 },
+            { userId: users["miguel@cascade.dev"], position: 2 },
+            { userId: users["priya@cascade.dev"], position: 3 },
+          ],
+        },
+      },
+    });
+
+    await db.override.create({
+      data: {
+        scheduleId: platformSchedule.id,
+        userId: users["priya@cascade.dev"],
+        createdById: users["ada@cascade.dev"],
+        startsAt: new Date(platformAnchor.getTime() + 7 * 24 * 60 * 60 * 1000),
+        endsAt: new Date(platformAnchor.getTime() + 8 * 24 * 60 * 60 * 1000),
+        reason: "Priya covers Miguel's week while he travels",
+      },
+    });
+
+    const paymentsAnchor = zonedToUtc("2026-01-05", "09:00", "America/Los_Angeles");
+    const paymentsSchedule = await db.schedule.create({
+      data: {
+        teamId: payments.id,
+        name: "Payments rotation",
+        timezone: "America/Los_Angeles",
+        shiftLengthHours: 168,
+        anchorAt: paymentsAnchor,
+        members: {
+          create: [
+            { userId: users["jonas@cascade.dev"], position: 1 },
+            { userId: users["lena@cascade.dev"], position: 2 },
+            { userId: users["ada@cascade.dev"], position: 3 },
+          ],
+        },
+      },
+    });
+
+    await db.override.create({
+      data: {
+        scheduleId: paymentsSchedule.id,
+        userId: users["jonas@cascade.dev"],
+        createdById: users["jonas@cascade.dev"],
+        startsAt: new Date(paymentsAnchor.getTime() + 7 * 24 * 60 * 60 * 1000),
+        endsAt: new Date(paymentsAnchor.getTime() + 9 * 24 * 60 * 60 * 1000),
+        reason: "Shift swap",
+      },
+    });
   }
 
   console.log("Seeded Cascade demo data.");

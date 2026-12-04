@@ -1,6 +1,8 @@
 import { z } from "zod";
 import { ROLES } from "./roles";
 import { SEVERITIES, URGENCIES } from "./incident-meta";
+import { ROTATIONS } from "./schedule-meta";
+import { isValidTimeZone } from "./tz";
 import { ValidationError } from "./errors";
 
 export const emailSchema = z
@@ -87,4 +89,38 @@ export const createIncidentSchema = z.object({
     .optional(),
   severity: severitySchema,
   urgency: urgencySchema,
+});
+
+const datePattern = /^\d{4}-\d{2}-\d{2}$/;
+const timePattern = /^\d{2}:\d{2}$/;
+
+export const createScheduleSchema = z
+  .object({
+    teamId: z.string().min(1, "Choose a workspace."),
+    name: z.string().trim().min(2, "Name must be at least 2 characters.").max(80, "Name is too long."),
+    timezone: z.string().refine(isValidTimeZone, "Choose a valid time zone."),
+    rotation: z.enum(ROTATIONS),
+    customDays: z.string().optional(),
+    startDate: z.string().regex(datePattern, "Choose a start date."),
+    handoffTime: z.string().regex(timePattern, "Choose a handoff time."),
+  })
+  .superRefine((value, context) => {
+    if (value.rotation !== "CUSTOM") return;
+    const days = Number(value.customDays);
+    if (!Number.isInteger(days) || days < 1 || days > 30) {
+      context.addIssue({
+        code: "custom",
+        path: ["customDays"],
+        message: "Custom rotations need a shift length of 1–30 days.",
+      });
+    }
+  });
+
+export const overrideSchema = z.object({
+  userId: z.string().min(1, "Choose who takes the shift."),
+  startDate: z.string().regex(datePattern, "Choose a start date."),
+  startTime: z.string().regex(timePattern, "Choose a start time."),
+  endDate: z.string().regex(datePattern, "Choose an end date."),
+  endTime: z.string().regex(timePattern, "Choose an end time."),
+  reason: z.string().trim().max(240, "Reason must be 240 characters or fewer.").optional(),
 });

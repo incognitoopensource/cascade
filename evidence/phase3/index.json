@@ -1,0 +1,27 @@
+{
+  "schedule-basics": {
+    "evidence_id": "ev_a16f30d8931fd1ef8ab72bc2f26566e0e006b5a80552ac8767c0251fec54f108",
+    "url": "https://docs.pagerduty.com/incident-management/schedules/schedule-basics",
+    "a11y_chars": 40943
+  },
+  "schedule-examples": {
+    "evidence_id": "ev_1d33c4f06d4e99f2e40af5712288a44783af397abe57afe5a9398e1df223e014",
+    "url": "https://docs.pagerduty.com/incident-management/schedules/schedule-examples",
+    "a11y_chars": 50031
+  },
+  "shift-based": {
+    "evidence_id": "ev_2249c3e6a6c73aef30e7718814f236228edbb03d78f32814c40dbe8929e9e02f",
+    "url": "https://docs.pagerduty.com/incident-management/schedules/shift-based-schedules",
+    "a11y_chars": 31239
+  },
+  "my-on-call": {
+    "evidence_id": "ev_a6a6e3a4d7cf6bf714e9180926c47b7dd8cc8c92b8ac935dff05014d15b49cbb",
+    "url": "https://docs.pagerduty.com/incident-management/schedules/my-on-call-shifts",
+    "a11y_chars": 19622
+  },
+  "edit-schedules": {
+    "evidence_id": "ev_cf35bf7e495c881894b1cf78fe2542ab9e3f58e38d68d4a40458914199656168",
+    "url": "https://docs.pagerduty.com/incident-management/schedules/edit-schedules",
+    "a11y_chars": 45279
+  }
+}

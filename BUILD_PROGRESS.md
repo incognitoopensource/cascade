@@ -1,6 +1,6 @@
 # BUILD PROGRESS — Cascade
 
-Updated: 2026-12-04 · Phase 1–2 complete, Phase 3 not started.
+Updated: 2026-12-04 · Phase 1–3 complete, Phase 4 not started.
 
 ## Phase 1 — Auth, Users & Teams ✅
 
@@ -67,10 +67,50 @@ interaction checks run on the Chromium bundled with REA via playwright-core. The
 is REA-captured. The target console is not accessible, so nothing about authenticated target UI
 is claimed.
 
-## Phase 3 — On-call rotations (NOT STARTED — awaiting approval)
+## Phase 3 — On-call rotations ✅
 
-Proposed study source: official PagerDuty docs (schedules, rotations, overrides, on-call
-lookup) via REA, same labelling. Needs user go-ahead.
+Study: official PagerDuty schedule docs (authenticated console inaccessible).
+Evidence: `evidence/phase3/STUDY.md` + five REA captures:
+schedule-basics, schedule-examples, shift-based-schedules, my-on-call-shifts,
+edit-schedules (overrides).
+
+| Item | Status | Notes |
+| --- | --- | --- |
+| Schedule creation | ✅ | daily / weekly / custom, handoff time, IANA zone |
+| Rotation members | ✅ | ordered top→bottom, add/remove, re-indexed positions |
+| On-call lookup | ✅ | pure `resolveOnCall` at any instant, wraps correctly |
+| Time zones | ✅ | local handoff → UTC conversion; display + GMT offset in zone |
+| 4-week calendar | ✅ | per-day on-call, today highlighted, override markers |
+| Overrides | ✅ | user + start/end in zone, reason, delete; precedence over rotation |
+| RBAC | ✅ | viewers read-only (no create/add/override/delete); enforced server-side |
+| Seed | ✅ | 2 schedules (IST + US/Pacific), 3 members each, 1 override each |
+| Tests | ✅ | 5 new (30 total) |
+| Build + click-through | ✅ | see log |
+
+### Verification log (2026-12-04, final run)
+
+- `npx vitest run` → **30 passed / 8 files**.
+- `npm run build` → **passes**, 10 routes.
+- `node scripts/verify-ui.mjs` → **22/22 checks**, including on-call page + schedule detail
+  (rotation list, 4-week calendar, override dialog) and viewer read-only schedule controls.
+- Screenshots: `evidence/phase1/verify-oncall.png`, `verify-schedule.png`.
+
+### Evidence vs. inference (Phase 3)
+
+- SEEN: schedules route notifications via escalation policies; daily/weekly/custom rotations
+  with handoff time; users rotate top→bottom; per-schedule time zone (defaults account zone);
+  layers with start time and newest-layer precedence (max 60); shift-based named rotations and
+  quick-start templates; overrides with User + Start/End date-time, created as a layer; all
+  roles except restricted can create overrides; My On-Call Shifts view.
+- INFERRED: single-layer model; computed on-call (no cron); 4-week grid; viewer read-only.
+- UNKNOWN: multi-layer precedence in practice; DST re-anchoring for recurring shifts; exact
+  builder/override UI; "active days/times" splitting; API pagination.
+
+### Known limitations
+
+- Fixed-length shifts mean a schedule anchored before a DST change keeps the original UTC
+  offset until recreated; docs do not describe the target algorithm either (UNKNOWN).
+- Positions are re-indexed after removal to keep rotation order stable.
 
 ## Phase 4–8 — Not started
 
@@ -78,5 +118,5 @@ Escalation policies → incident lifecycle → notifications → status page →
 
 ## Repo
 
-Commits: Phase 1 `e4e3e14`, UI fix `b1866ae`, Phase 2 pending commit.
+Commits: Phase 1 `e4e3e14`, UI fix `b1866ae`, Phase 2 `f5f0fb8`, Phase 3 pending commit.
 Run gate before every commit: `npx tsc --noEmit && npx vitest run && npm run build` (+ `node scripts/verify-ui.mjs`).

@@ -1,0 +1,999 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Schedules Schedule Examples
+      - heading "Schedule Examples" [level=1]
+      - paragraph: Common use cases for different schedule types
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/schedules/schedule-examples.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - heading "Schedule Examples#" [level=2]:
+        - link "Schedule Examples#":
+          - /url: "#schedule-examples"
+      - paragraph: PagerDuty schedules handle complex on-call scenarios through layered configurations, time restrictions, and custom rotations. The examples below demonstrate various scheduling patterns — from basic schedules, irregular shifts, and split rotations to follow-the-sun coverage and primary/secondary backup systems.
+      - list:
+        - listitem:
+          - 'link "Example 1: Basic 9 to 5 Schedules"':
+            - /url: "#example-1-basic-9-to-5-schedules"
+        - listitem:
+          - 'link "Example 2: Complex Irregular Schedules"':
+            - /url: "#example-2-complex-irregular-schedules"
+        - listitem:
+          - 'link "Example 3: Complex Schedule for 2 Users on a 2-Day Rotation with Separate Weekends"':
+            - /url: "#example-3-complex-schedule-for-2-users-on-a-2-day-rotation-with-separate-weekends"
+        - listitem:
+          - 'link "Example 4: Complex Split Shift Rotation"':
+            - /url: "#example-4-complex-split-shift-rotation"
+        - listitem:
+          - 'link "Example 5: Complex Schedule with Restrictions"':
+            - /url: "#example-5-complex-schedule-with-restrictions"
+        - listitem:
+          - 'link "Example 6: Create Primary and Secondary On-Call Schedules"':
+            - /url: "#example-6-create-primary-and-secondary-on-call-schedules"
+        - listitem:
+          - 'link "Example 7: Inverse Schedules"':
+            - /url: "#example-7-inverse-schedules"
+        - listitem:
+          - 'link "Example 8: Follow-the-Sun Schedule"':
+            - /url: "#example-8-follow-the-sun-schedule"
+        - listitem:
+          - 'link "Example 9: Schedule Users Every Other Week"':
+            - /url: "#example-9-schedule-users-every-other-week"
+        - listitem:
+          - 'link "Example 10: Weekend/Weekday Schedule"':
+            - /url: "#example-10-weekendweekday-schedule"
+      - 'heading "Example 1: Basic 9 to 5 Schedules#" [level=2]':
+        - 'link "Example 1: Basic 9 to 5 Schedules#"':
+          - /url: "#example-1-basic-9-to-5-schedules"
+      - paragraph: This schedule is for teams that follow a standard weekday 9 AM–5 PM rotation, with each team member taking the daily shift in turn. It is ideal for consistent weekday coverage without overlapping on-call periods or complex week-to-week variations.
+      - paragraph: Basic Schedule
+      - paragraph: This example illustrates the most straightforward on-call setup. It provides standard weekday coverage from 9 AM to 5 PM and does not include evening or weekend shifts, which should be factored in when planning full-time coverage.
+      - heading "Ex. 1 Schedule Requirements#" [level=3]:
+        - link "Ex. 1 Schedule Requirements#":
+          - /url: "#ex-1-schedule-requirements"
+      - paragraph: This schedule rotates daily between team members, providing 9 AM–5 PM coverage each weekday.
+      - list:
+        - listitem: Each user is on call for one full day at a time.
+        - listitem: Shifts rotate automatically every morning at 9:00 AM.
+        - listitem: The daily rotation ensures equal coverage and predictable scheduling.
+        - listitem: There is no evening or weekend coverage with this schedule.
+      - heading "Ex. 1 Schedule Configuration#" [level=3]:
+        - link "Ex. 1 Schedule Configuration#":
+          - /url: "#ex-1-schedule-configuration"
+      - paragraph: Layer 1 includes the team members in a daily rotation.
+      - list:
+        - listitem:
+          - strong: Rotation type
+          - text: ": Daily"
+        - listitem:
+          - strong: Handoff time
+          - text: ": 9:00 AM"
+        - listitem:
+          - strong: Restricted hours
+          - text: ": 9:00 AM–5:00 PM"
+      - figure "Example 1 configuration":
+        - img "A screenshot of the PagerDuty web app showing the Example 1 schedule configuration with a daily rotation and 9 AM to 5 PM restrictions"
+        - text: Example 1 configuration
+      - heading "Ex. 1 Final Schedule#" [level=3]:
+        - link "Ex. 1 Final Schedule#":
+          - /url: "#ex-1-final-schedule"
+      - paragraph: The final schedule automatically rotates daily coverage between team members. One person is scheduled from 9:00 AM to 5:00 PM, ensuring weekday coverage with predictable handoff times.
+      - figure "Example 1 final schedule":
+        - img "A screenshot of the PagerDuty web app showing the Example 1 final schedule with daily 9 AM to 5 PM coverage rotating between team members"
+        - text: Example 1 final schedule
+      - 'heading "Example 2: Complex Irregular Schedules#" [level=2]':
+        - 'link "Example 2: Complex Irregular Schedules#"':
+          - /url: "#example-2-complex-irregular-schedules"
+      - paragraph: This schedule is for teams that rotate 12-hour shifts, on call for one week and then off call for a few.
+      - heading "Ex. 2 Schedule Requirements#" [level=3]:
+        - link "Ex. 2 Schedule Requirements#":
+          - /url: "#ex-2-schedule-requirements"
+      - paragraph: This schedule has six users that alternate shifts every other week. One week, they work Sunday-Tuesday-Thursday-Saturday (STTS). The next week, they work Monday-Wednesday-Friday (MWF). There are two six-week rotations in total — one where everyone rotates through the MWF schedule, and one staggered by three weeks where they work through STTS.
+      - heading "Ex. 2 Schedule Configuration#" [level=3]:
+        - link "Ex. 2 Schedule Configuration#":
+          - /url: "#ex-2-schedule-configuration"
+      - paragraph:
+        - text: Layer 1 rotates weekly with a handoff time at the beginning of the first time restriction, Sunday at 12:00 AM. It covers the STTS days by restricting on-call duty to
+        - strong: specific times-of-the-week
+        - text: .
+      - figure "Example 2, layer 1":
+        - img "A screenshot of the PagerDuty web app showing Example 2, layer 1 with STTS day restrictions"
+        - text: Example 2, layer 1
+      - paragraph:
+        - text: Layer 2 rotates weekly with a handoff time at the beginning of its first time restriction, Monday at 12:00 AM. It covers MWF by restricting on-call duty to
+        - strong: specific times-of-the-week
+        - text: .
+      - figure "Example 2, layer 2":
+        - img "A screenshot of the PagerDuty web app showing Example 2, layer 2 with MWF day restrictions"
+        - text: Example 2, layer 2
+      - heading "Ex. 2 Final Schedule#" [level=3]:
+        - link "Ex. 2 Final Schedule#":
+          - /url: "#ex-2-final-schedule"
+      - figure "Example 2 final schedule":
+        - img "A screenshot of the PagerDuty web app showing the Example 2 final schedule with alternating STTS and MWF rotations"
+        - text: Example 2 final schedule
+      - 'heading "Example 3: Complex Schedule for 2 Users on a 2-Day Rotation with Separate Weekends#" [level=2]':
+        - 'link "Example 3: Complex Schedule for 2 Users on a 2-Day Rotation with Separate Weekends#"':
+          - /url: "#example-3-complex-schedule-for-2-users-on-a-2-day-rotation-with-separate-weekends"
+      - paragraph: This example shows a complex schedule for two users on a two-day rotation. They are on call in the evenings from 5:00 PM to 8:00 AM. On Saturday and Sunday, responders are on call for 24 hours from 8:00 AM until 8:00 AM the next day.
+      - heading "Ex. 3 Schedule Requirements#" [level=3]:
+        - link "Ex. 3 Schedule Requirements#":
+          - /url: "#ex-3-schedule-requirements"
+      - paragraph: "During the weekdays, User 1 and User 2 are on call from 5:00 PM to 8:00 AM. They take turns covering the weekends from Friday at 5:00 PM to Monday at 8:00 AM. Shifts are:"
+      - list:
+        - listitem: User 1 is on call Tuesday and Wednesday from 5:00 PM to 8:00 AM.
+        - listitem: User 2 is on call Thursday and Friday from 5:00 PM to 8:00 AM.
+        - listitem: User 1 is on call Saturday at 8:00 AM to Sunday at 8:00 AM.
+        - listitem: User 2 is on call Sunday at 8:00 AM to Monday 8:00 AM, and Monday 5:00 PM to Tuesday 8:00 AM.
+      - heading "Ex. 3 Configuration#" [level=3]:
+        - link "Ex. 3 Configuration#":
+          - /url: "#ex-3-configuration"
+      - paragraph: Create four layers, each with its own weekly rotation that fulfills one of the requirements listed in the previous section.
+      - paragraph: The handoff time should be the day and time that the first restriction begins. The effective date of change should be the first date that a layer's restriction begins on. The date in Step 3 for each layer will therefore be different.
+      - heading "Layer 1#" [level=4]:
+        - link "Layer 1#":
+          - /url: "#layer-1"
+      - paragraph: User 1 is on call Tuesday and Wednesday from 5:00 PM to 8:00 AM.
+      - figure "Example 3, layer 1":
+        - img "A screenshot of the PagerDuty web app showing Example 3, layer 1 with User 1 on call Tuesday and Wednesday evenings"
+        - text: Example 3, layer 1
+      - heading "Layer 2#" [level=4]:
+        - link "Layer 2#":
+          - /url: "#layer-2"
+      - paragraph: User 2 is on call Thursday and Friday from 5:00 PM to 8:00 AM. Note the change in Step 3 for the Start time — the date selected is a Thursday.
+      - figure "Example 3, layer 2":
+        - img "A screenshot of the PagerDuty web app showing Example 3, layer 2 with User 2 on call Thursday and Friday evenings"
+        - text: Example 3, layer 2
+      - heading "Layer 3#" [level=4]:
+        - link "Layer 3#":
+          - /url: "#layer-3"
+      - paragraph: User 1 is on call Saturday at 8:00 AM to Sunday at 8:00 AM.
+      - figure "Example 3, layer 3":
+        - img "A screenshot of the PagerDuty web app showing Example 3, layer 3 with User 1 on call Saturday to Sunday"
+        - text: Example 3, layer 3
+      - heading "Layer 4#" [level=4]:
+        - link "Layer 4#":
+          - /url: "#layer-4"
+      - paragraph: User 2 is on call Sunday at 8:00 AM to Monday 8:00 AM, and Monday 5:00 PM to Tuesday 8:00 AM.
+      - figure "Example 3, layer 4":
+        - img "A screenshot of the PagerDuty web app showing Example 3, layer 4 with User 2 on call Sunday through Tuesday morning"
+        - text: Example 3, layer 4
+      - heading "Ex. 3 Final Schedule#" [level=3]:
+        - link "Ex. 3 Final Schedule#":
+          - /url: "#ex-3-final-schedule"
+      - figure "Example 3 final schedule":
+        - img "A screenshot of the PagerDuty web app showing the Example 3 final schedule with all four layers combined"
+        - text: Example 3 final schedule
+      - 'heading "Example 4: Complex Split Shift Rotation#" [level=2]':
+        - 'link "Example 4: Complex Split Shift Rotation#"':
+          - /url: "#example-4-complex-split-shift-rotation"
+      - paragraph: This example shows how to create a time-restricted four-person rotation where two users split each shift.
+      - heading "Ex. 4 Schedule Requirements#" [level=3]:
+        - link "Ex. 4 Schedule Requirements#":
+          - /url: "#ex-4-schedule-requirements"
+      - paragraph: These users are on call between 12:00 AM and 10:00 AM with a shift length of five hours. After five hours, the next user comes on call to cover the schedule until 10:00 AM.
+      - heading "Ex. 4 Configuration#" [level=3]:
+        - link "Ex. 4 Configuration#":
+          - /url: "#ex-4-configuration"
+      - list:
+        - listitem: Add four users to the schedule in Step 1.
+        - listitem:
+          - text: Under
+          - strong: Restrict on-call shifts to specific times
+          - text: ", click"
+          - strong: Edit Restrictions
+          - text: .
+        - listitem:
+          - text: Select
+          - strong: Restrict on-call duty to specific times-of-the-day
+          - text: and click
+          - strong: Add Restriction
+          - text: . Restrict the schedule from 12:00 AM to 10:00 AM.
+      - figure "Example 4 restrictions":
+        - img "A screenshot of the PagerDuty web app showing Example 4 time restrictions set from 12 AM to 10 AM"
+        - text: Example 4 restrictions
+      - list:
+        - listitem:
+          - text: "Create a custom rotation type with a shift length of 12 hours. Set the handoff time to halfway through the shift: 5:00 AM."
+          - list:
+            - listitem: A 12-hour shift is required to ensure that shifts consistently begin at 12:00 AM and 5:00 AM.
+      - figure "Example 4 rotation configuration":
+        - img "A screenshot of the PagerDuty web app showing Example 4 custom rotation configuration with a 12-hour shift and 5 AM handoff"
+        - text: Example 4 rotation configuration
+      - heading "Ex. 4 Final Schedule#" [level=3]:
+        - link "Ex. 4 Final Schedule#":
+          - /url: "#ex-4-final-schedule"
+      - figure "Example 4 final schedule":
+        - img "A screenshot of the PagerDuty web app showing the Example 4 final schedule with split shifts between four users"
+        - text: Example 4 final schedule
+      - 'heading "Example 5: Complex Schedule with Restrictions#" [level=2]':
+        - 'link "Example 5: Complex Schedule with Restrictions#"':
+          - /url: "#example-5-complex-schedule-with-restrictions"
+      - paragraph: "In this example, User 5 and User 6 trade off the early morning shift. User 3 takes the morning and User 4 takes the evening shift during a four-day week. User 1 and User 2 take shifts on the elongated weekend:"
+      - list:
+        - listitem: "Monday and Wednesday: User 5 for seven hours, then User 3 for six hours, then User 4 for 11 hours."
+        - listitem: "Tuesday and Thursday: User 6 for seven hours, User 3 for six hours, User 4 for 11 hours."
+        - listitem: "Friday, Saturday, and Sunday: User 1 for 12 hours, User 2 for 12 hours."
+      - figure "Example 5":
+        - img "A screenshot of the PagerDuty web app showing the Example 5 schedule overview across the full week"
+        - text: Example 5
+      - paragraph: User 1 and User 2 are straightforward to schedule because they have consistent shifts. Create a layer for each remaining user and restrict on-call duty to specific times of the week based on their scheduled shifts.
+      - figure "Example 5, layers 1 and 2":
+        - img "A screenshot of the PagerDuty web app showing Example 5, layers 1 and 2"
+        - text: Example 5, layers 1 and 2
+      - figure "Example 5, layers 3 and 4":
+        - img "A screenshot of the PagerDuty web app showing Example 5, layers 3 and 4"
+        - text: Example 5, layers 3 and 4
+      - figure "Example 5, layer 5":
+        - img "A screenshot of the PagerDuty web app showing Example 5, layer 5"
+        - text: Example 5, layer 5
+      - paragraph: "The final schedule follows:"
+      - figure "Example 5 with all layers":
+        - img "A screenshot of the PagerDuty web app showing Example 5 with all five layers applied"
+        - text: Example 5 with all layers
+      - paragraph: You can overlap layers to simplify the schedule. Moving the layer with User 1 and User 2 to the bottom — since lower schedule layers take precedence over higher layers — lets you simplify some of the restrictions. For example, Users 3, 4, and 5 then only need to be restricted by time of day.
+      - figure "Example 5, layers 2, 3 and 4 alternative":
+        - img "A screenshot of the PagerDuty web app showing the alternative layer configuration for Example 5 with simplified restrictions"
+        - text: Example 5, layers 2, 3 and 4 alternative
+      - heading "Ex. 5 Final Schedule#" [level=3]:
+        - link "Ex. 5 Final Schedule#":
+          - /url: "#ex-5-final-schedule"
+      - paragraph: By moving the layer with Users 1 and 2 to the bottom and keeping the restrictions for User 6 the same, these layers overwrite the higher layers. This produces the same final schedule as before, but with fewer restrictions outlined.
+      - figure "Example 5 final schedule using overlapping layers":
+        - img "A screenshot of the PagerDuty web app showing the Example 5 final schedule using overlapping layers"
+        - text: Example 5 final schedule using overlapping layers
+      - 'heading "Example 6: Create Primary and Secondary On-Call Schedules#" [level=2]':
+        - 'link "Example 6: Create Primary and Secondary On-Call Schedules#"':
+          - /url: "#example-6-create-primary-and-secondary-on-call-schedules"
+      - paragraph: Creating primary and secondary schedules is helpful when the primary responder misses a notification. This example uses a primary and secondary schedule. You may add more backup schedules to an escalation policy as needed.
+      - heading "Create a Primary On-Call Schedule#" [level=3]:
+        - link "Create a Primary On-Call Schedule#":
+          - /url: "#create-a-primary-on-call-schedule"
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: People
+        - strong: Schedules
+        - text: and
+        - strong: People
+        - strong: Escalation Policies
+        - text: instead of
+        - strong: Schedules
+        - strong: Schedules
+        - text: and
+        - strong: Schedules
+        - strong: Escalation Policies
+        - text: in the steps in this article.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and click
+          - strong: New Schedule
+          - text: .
+        - listitem:
+          - text: Enter a
+          - strong: Schedule name
+          - text: ", and optionally enter a"
+          - strong: description
+          - text: and adjust the
+          - strong: Time zone
+          - text: .
+        - listitem: "Configure the schedule to meet your primary on-call needs:"
+      - table:
+        - rowgroup:
+          - row "Field Value":
+            - columnheader "Field"
+            - columnheader "Value"
+        - rowgroup:
+          - row "Users Select users from the dropdown list.":
+            - cell "Users":
+              - strong: Users
+            - cell "Select users from the dropdown list."
+          - row "Rotation type Select the desired rotation type from the dropdown menu.":
+            - cell "Rotation type":
+              - strong: Rotation type
+            - cell "Select the desired rotation type from the dropdown menu."
+          - row "Handoff Time Set the desired handoff time.":
+            - cell "Handoff Time":
+              - strong: Handoff Time
+            - cell "Set the desired handoff time."
+          - row "Start time Set the schedule start time.":
+            - cell "Start time":
+              - strong: Start time
+            - cell "Set the schedule start time."
+          - row "Add Restrictions If necessary, add restrictions to the on-call shifts.":
+            - cell "Add Restrictions":
+              - strong: Add Restrictions
+            - cell "If necessary, add restrictions to the on-call shifts."
+      - list:
+        - listitem:
+          - text: Review the schedule and click
+          - strong: Save Schedule
+          - text: .
+      - figure "Example 6, primary schedule":
+        - img "A screenshot of the PagerDuty web app showing the Example 6 primary schedule configuration"
+        - text: Example 6, primary schedule
+      - heading "Create a Secondary On-Call Schedule#" [level=3]:
+        - link "Create a Secondary On-Call Schedule#":
+          - /url: "#create-a-secondary-on-call-schedule"
+      - list:
+        - listitem:
+          - text: Repeat the configuration steps from the
+          - link "primary on-call schedule setup":
+            - /url: "#create-a-primary-on-call-schedule"
+          - text: ", or navigate to the primary schedule you just created and select"
+          - strong: Copy this Schedule
+          - text: .
+        - listitem: Adjust the user order so that it is staggered from the primary schedule.
+        - listitem:
+          - text: Review the schedule and click
+          - strong: Save Schedule
+          - text: .
+      - figure "Example 6, secondary schedule":
+        - img "A screenshot of the PagerDuty web app showing the Example 6 secondary schedule configuration with staggered user order"
+        - text: Example 6, secondary schedule
+      - heading "Create an Escalation Policy#" [level=3]:
+        - link "Create an Escalation Policy#":
+          - /url: "#create-an-escalation-policy"
+      - paragraph:
+        - text: Create an escalation policy with the primary schedule at level one and the secondary schedule at level two. For more information about creating and configuring escalation policies, read
+        - link "Create an Escalation Policy":
+          - /url: /incident-management/schedules/escalation-policies#create-an-escalation-policy
+        - text: .
+      - figure "Example 6, escalation policy":
+        - img "A screenshot of the PagerDuty web app showing the Example 6 escalation policy with primary and secondary schedules at levels one and two"
+        - text: Example 6, escalation policy
+      - 'heading "Example 7: Inverse Schedules#" [level=2]':
+        - 'link "Example 7: Inverse Schedules#"':
+          - /url: "#example-7-inverse-schedules"
+      - paragraph:
+        - text: This setup is similar to
+        - link "Example 6":
+          - /url: "#example-6-create-primary-and-secondary-on-call-schedules"
+        - text: ", but with two users and the following conditions:"
+      - list:
+        - listitem: When User 1 is the primary on-call, User 2 is the secondary on-call.
+        - listitem: When User 2 is the primary on-call, User 1 is the secondary on-call.
+      - paragraph: This requires two on-call schedules, each added to a separate level of an escalation policy.
+      - heading "Ex. 7 Schedule Requirements#" [level=3]:
+        - link "Ex. 7 Schedule Requirements#":
+          - /url: "#ex-7-schedule-requirements"
+      - paragraph: This schedule has two users on call. When User 1 is the first point of escalation, User 2 is the backup, receiving all incidents that User 1 does not respond to. When User 2 is the first point of escalation, User 1 is the backup, receiving all incidents that User 2 does not respond to.
+      - heading "Ex. 7 Configuration#" [level=3]:
+        - link "Ex. 7 Configuration#":
+          - /url: "#ex-7-configuration"
+      - paragraph: Create two schedules — one for escalation level one and one for level two.
+      - heading "Schedule 1#" [level=4]:
+        - link "Schedule 1#":
+          - /url: "#schedule-1"
+      - figure "Example 7, schedule 1":
+        - img "A screenshot of the PagerDuty web app showing Example 7, schedule 1 with User 1 first in rotation"
+        - text: Example 7, schedule 1
+      - heading "Schedule 2#" [level=4]:
+        - link "Schedule 2#":
+          - /url: "#schedule-2"
+      - figure "Example 7, schedule 2":
+        - img "A screenshot of the PagerDuty web app showing Example 7, schedule 2 with User 2 first in rotation"
+        - text: Example 7, schedule 2
+      - paragraph: Tip
+      - paragraph:
+        - text: Select
+        - strong: Copy this Schedule
+        - text: to clone a schedule and then reorder the users. When viewing a specific schedule, this option appears on the right side of the page.
+      - heading "Ex. 7 Escalation Policy#" [level=3]:
+        - link "Ex. 7 Escalation Policy#":
+          - /url: "#ex-7-escalation-policy"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: and either click
+          - strong: New Escalation Policy
+          - text: or edit an existing one.
+        - listitem: Add Schedule 1 to Level 1 of the escalation policy.
+        - listitem:
+          - text: Click
+          - strong: Add a new Escalation Rule
+          - text: and add Schedule 2 to Level 2 of the escalation policy.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - figure "Example 7, escalation policy":
+        - img "A screenshot of the PagerDuty web app showing the Example 7 escalation policy with inverse schedules at levels one and two"
+        - text: Example 7, escalation policy
+      - 'heading "Example 8: Follow-the-Sun Schedule#" [level=2]':
+        - 'link "Example 8: Follow-the-Sun Schedule#"':
+          - /url: "#example-8-follow-the-sun-schedule"
+      - paragraph: A follow-the-sun schedule is common for international teams across different time zones and ensures 24/7 coverage. This schedule has three sets of users on call at different times of the day and week. This example uses a US team and an India team.
+      - heading "Ex. 8 Schedule Requirements#" [level=3]:
+        - link "Ex. 8 Schedule Requirements#":
+          - /url: "#ex-8-schedule-requirements"
+      - paragraph: This schedule has three rotating shifts, or layers. The first layer — for users in the US — consists of User 1 and User 2. They are on call weekdays from 8:00 AM to 8:00 PM US Pacific Time (PT) and rotate on a weekly basis.
+      - paragraph: The India layer consists of User 3 and User 4. They are on call weekdays starting at 8:00 PM PT until 8:00 AM PT the following day.
+      - paragraph: The third layer covers the weekends and includes all four users. The person on call during the weekend covers the entire weekend and rotates weekly. In this example, the weekend begins at Friday 8:00 PM Pacific and ends Sunday 8:00 PM Pacific.
+      - heading "Ex. 8 Configuration#" [level=3]:
+        - link "Ex. 8 Configuration#":
+          - /url: "#ex-8-configuration"
+      - list:
+        - listitem:
+          - text: In the PagerDuty web app, navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and click
+          - strong: New Schedule
+          - text: .
+        - listitem:
+          - text: Enter a
+          - strong: Schedule name
+          - text: and optionally adjust the time zone. All times you select are local to this time zone.
+      - heading "Team 1 (US)#" [level=4]:
+        - link "Team 1 (US)#":
+          - /url: "#team-1-us"
+      - list:
+        - listitem:
+          - text: Add the US users (User 1 and User 2) by selecting
+          - strong: Select a User
+          - text: in
+          - strong: Layer 1
+          - text: .
+        - listitem:
+          - text: Select
+          - strong: weekly
+          - text: as the rotation type and set the
+          - strong: Handoff time
+          - text: to the beginning of the shift.
+        - listitem:
+          - text: Under
+          - strong: Restrict on-call shifts to specific times
+          - text: ", click"
+          - strong: Add Restrictions
+          - text: .
+        - listitem:
+          - text: With
+          - strong: Restrict on-call duty to specific times-of-the-day
+          - text: selected, enter
+          - strong: 8:00 AM to 8:00 PM
+          - text: .
+      - figure "Example 8, layer 1 restrictions":
+        - img "A screenshot of the PagerDuty web app showing Example 8, layer 1 restrictions set to 8 AM to 8 PM"
+        - text: Example 8, layer 1 restrictions
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Apply
+          - text: .
+      - figure "Example 8, layer 1 (US)":
+        - img "A screenshot of the PagerDuty web app showing Example 8, layer 1 for the US team"
+        - text: Example 8, layer 1 (US)
+      - paragraph: Layer Precedence
+      - paragraph:
+        - text: You do not need to restrict this layer to weekdays, since the
+        - link "weekend rotation in Layer 3":
+          - /url: "#team-3-weekend"
+        - text: replaces weekend days on the final schedule. This follows the rule that the lowest layer takes precedence over any higher layers.
+      - heading "Team 2 (India)#" [level=4]:
+        - link "Team 2 (India)#":
+          - /url: "#team-2-india"
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Add a new layer
+          - text: and add the India users (User 3 and User 4) to
+          - strong: Layer 2
+          - text: .
+        - listitem:
+          - text: Select
+          - strong: weekly
+          - text: as the rotation type and set the
+          - strong: Handoff time
+          - text: to the beginning of this team's shift.
+        - listitem:
+          - text: Under
+          - strong: Restrict on-call shifts to specific times
+          - text: ", click"
+          - strong: Add Restrictions
+          - text: .
+        - listitem:
+          - text: With
+          - strong: Restrict on-call duty to specific times-of-the-day
+          - text: selected, enter
+          - strong: 8:00 PM to 8:00 AM
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Apply
+          - text: .
+      - figure "Example 8, layer 2 (India)":
+        - img "A screenshot of the PagerDuty web app showing Example 8, layer 2 for the India team"
+        - text: Example 8, layer 2 (India)
+      - heading "Team 3 (Weekend)#" [level=4]:
+        - link "Team 3 (Weekend)#":
+          - /url: "#team-3-weekend"
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Add a new layer
+          - text: and add all four users to
+          - strong: Layer 3
+          - text: .
+        - listitem:
+          - text: Select
+          - strong: weekly
+          - text: as the rotation type and set the
+          - strong: Handoff time
+          - text: to the beginning of this team's shift.
+        - listitem:
+          - text: Under
+          - strong: Restrict on-call shifts to specific times
+          - text: ", click"
+          - strong: Add Restrictions
+          - text: .
+        - listitem:
+          - text: With
+          - strong: Restrict on-call duty to specific times-of-the-week
+          - text: selected, enter
+          - strong: Friday 8:00 PM to Sunday 8:00 PM
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Apply
+          - text: .
+      - heading "Ex. 8 Final Schedule#" [level=3]:
+        - link "Ex. 8 Final Schedule#":
+          - /url: "#ex-8-final-schedule"
+      - figure "Example 8, final schedule":
+        - img "A screenshot of the PagerDuty web app showing the Example 8 final follow-the-sun schedule"
+        - text: Example 8, final schedule
+      - 'heading "Example 9: Schedule Users Every Other Week#" [level=2]':
+        - 'link "Example 9: Schedule Users Every Other Week#"':
+          - /url: "#example-9-schedule-users-every-other-week"
+      - heading "Ex. 9 Schedule Requirements#" [level=3]:
+        - link "Ex. 9 Schedule Requirements#":
+          - /url: "#ex-9-schedule-requirements"
+      - paragraph: This schedule has four users. Two users are on call during the weekdays. The other two are on call during the weekend. They rotate every week.
+      - heading "Ex. 9 Configuration#" [level=3]:
+        - link "Ex. 9 Configuration#":
+          - /url: "#ex-9-configuration"
+      - paragraph: Layer 1 handles the weekday rotation. User 1 and User 2 rotate on a weekly basis with a handoff time of Monday 12:00 AM.
+      - figure "Example 9, layer 1":
+        - img "A screenshot of the PagerDuty web app showing Example 9, layer 1 with weekday rotation for User 1 and User 2"
+        - text: Example 9, layer 1
+      - paragraph:
+        - text: Click
+        - strong: Add a new layer
+        - text: to create a second layer for the weekend. Layer 2 has Users 3 and 4 on a weekly rotation with a handoff time of Saturday 12:00 AM. Restrict this layer to the weekend.
+      - figure "Example 9, layer 2":
+        - img "A screenshot of the PagerDuty web app showing Example 9, layer 2 with weekend rotation for User 3 and User 4"
+        - text: Example 9, layer 2
+      - heading "Ex. 9 Final Schedule#" [level=3]:
+        - link "Ex. 9 Final Schedule#":
+          - /url: "#ex-9-final-schedule"
+      - figure "Example 9, final schedule":
+        - img "A screenshot of the PagerDuty web app showing the Example 9 final schedule with weekday and weekend layers"
+        - text: Example 9, final schedule
+      - 'heading "Example 10: Weekend/Weekday Schedule#" [level=2]':
+        - 'link "Example 10: Weekend/Weekday Schedule#"':
+          - /url: "#example-10-weekendweekday-schedule"
+      - paragraph: A weekend/weekday schedule requires one rotation for the working week and another for the weekend. This example uses one layer for each group.
+      - paragraph:
+        - text: Navigate to
+        - strong: Schedules
+        - strong: Schedules
+        - text: and click
+        - strong: New Schedule
+        - text: . Enter a name for your schedule.
+      - 'heading "Layer 1: Weekday#" [level=3]':
+        - 'link "Layer 1: Weekday#"':
+          - /url: "#layer-1-weekday"
+      - paragraph:
+        - text: The first layer is the weekday layer. Each member is on call for 24 hours in a daily rotation.
+        - link "Create a schedule":
+          - /url: /incident-management/schedules/schedule-basics#create-a-schedule
+        - text: with a daily rotation type and a handoff time at 12:00 AM.
+      - figure "Example 10, layer 1":
+        - img "A screenshot of the PagerDuty web app showing Example 10, layer 1 with a daily weekday rotation"
+        - text: Example 10, layer 1
+      - 'heading "Layer 2: Weekend#" [level=3]':
+        - 'link "Layer 2: Weekend#"':
+          - /url: "#layer-2-weekend"
+      - paragraph: This schedule layer represents the weekend rotation.
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Add a new layer
+          - text: .
+        - listitem:
+          - text: Add users to the layer and set the rotation type as
+          - strong: daily
+          - text: with a handoff time of
+          - strong: 00:00
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: Restrict on-call shifts to specific times
+          - text: ", click"
+          - strong: Add Restrictions
+          - text: .
+        - listitem:
+          - text: With
+          - strong: Restrict on-call duty to specific times-of-the-week
+          - text: selected, enter
+          - strong: Saturday 12:00 AM to Monday 12:00 AM
+          - text: to represent the weekend rotation.
+      - figure "Example 10, layer 2":
+        - img "A screenshot of the PagerDuty web app showing Example 10, layer 2 with weekend restrictions from Saturday to Monday 12 AM"
+        - text: Example 10, layer 2
+      - paragraph:
+        - text: Since the bottom layer takes precedence over other layers, the
+        - strong: Final Schedule
+        - text: shows that User 1 and User 2 take turns on call Monday to Friday on a daily basis. User 3 goes on call Saturday at 12:00 AM. User 4 goes on call Sunday at 12:00 AM.
+      - figure "Example 10, final schedule":
+        - img "A screenshot of the PagerDuty web app showing the Example 10 final schedule with weekday and weekend layers applied"
+        - text: Example 10, final schedule
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Schedule Examples":
+              - /url: "#schedule-examples"
+          - listitem:
+            - 'link "Example 1: Basic 9 to 5 Schedules"':
+              - /url: "#example-1-basic-9-to-5-schedules"
+          - listitem:
+            - link "Ex. 1 Schedule Requirements":
+              - /url: "#ex-1-schedule-requirements"
+          - listitem:
+            - link "Ex. 1 Schedule Configuration":
+              - /url: "#ex-1-schedule-configuration"
+          - listitem:
+            - link "Ex. 1 Final Schedule":
+              - /url: "#ex-1-final-schedule"
+          - listitem:
+            - 'link "Example 2: Complex Irregular Schedules"':
+              - /url: "#example-2-complex-irregular-schedules"
+          - listitem:
+            - link "Ex. 2 Schedule Requirements":
+              - /url: "#ex-2-schedule-requirements"
+          - listitem:
+            - link "Ex. 2 Schedule Configuration":
+              - /url: "#ex-2-schedule-configuration"
+          - listitem:
+            - link "Ex. 2 Final Schedule":
+              - /url: "#ex-2-final-schedule"
+          - listitem:
+            - 'link "Example 3: Complex Schedule for 2 Users on a 2-Day Rotation with Separate Weekends"':
+              - /url: "#example-3-complex-schedule-for-2-users-on-a-2-day-rotation-with-separate-weekends"
+          - listitem:
+            - link "Ex. 3 Schedule Requirements":
+              - /url: "#ex-3-schedule-requirements"
+          - listitem:
+            - link "Ex. 3 Configuration":
+              - /url: "#ex-3-configuration"
+          - listitem:
+            - link "Ex. 3 Final Schedule":
+              - /url: "#ex-3-final-schedule"
+          - listitem:
+            - 'link "Example 4: Complex Split Shift Rotation"':
+              - /url: "#example-4-complex-split-shift-rotation"
+          - listitem:
+            - link "Ex. 4 Schedule Requirements":
+              - /url: "#ex-4-schedule-requirements"
+          - listitem:
+            - link "Ex. 4 Configuration":
+              - /url: "#ex-4-configuration"
+          - listitem:
+            - link "Ex. 4 Final Schedule":
+              - /url: "#ex-4-final-schedule"
+          - listitem:
+            - 'link "Example 5: Complex Schedule with Restrictions"':
+              - /url: "#example-5-complex-schedule-with-restrictions"
+          - listitem:
+            - link "Ex. 5 Final Schedule":
+              - /url: "#ex-5-final-schedule"
+          - listitem:
+            - 'link "Example 6: Create Primary and Secondary On-Call Schedules"':
+              - /url: "#example-6-create-primary-and-secondary-on-call-schedules"
+          - listitem:
+            - link "Create a Primary On-Call Schedule":
+              - /url: "#create-a-primary-on-call-schedule"
+          - listitem:
+            - link "Create a Secondary On-Call Schedule":
+              - /url: "#create-a-secondary-on-call-schedule"
+          - listitem:
+            - link "Create an Escalation Policy":
+              - /url: "#create-an-escalation-policy"
+          - listitem:
+            - 'link "Example 7: Inverse Schedules"':
+              - /url: "#example-7-inverse-schedules"
+          - listitem:
+            - link "Ex. 7 Schedule Requirements":
+              - /url: "#ex-7-schedule-requirements"
+          - listitem:
+            - link "Ex. 7 Configuration":
+              - /url: "#ex-7-configuration"
+          - listitem:
+            - link "Ex. 7 Escalation Policy":
+              - /url: "#ex-7-escalation-policy"
+          - listitem:
+            - 'link "Example 8: Follow-the-Sun Schedule"':
+              - /url: "#example-8-follow-the-sun-schedule"
+          - listitem:
+            - link "Ex. 8 Schedule Requirements":
+              - /url: "#ex-8-schedule-requirements"
+          - listitem:
+            - link "Ex. 8 Configuration":
+              - /url: "#ex-8-configuration"
+          - listitem:
+            - link "Ex. 8 Final Schedule":
+              - /url: "#ex-8-final-schedule"
+          - listitem:
+            - 'link "Example 9: Schedule Users Every Other Week"':
+              - /url: "#example-9-schedule-users-every-other-week"
+          - listitem:
+            - link "Ex. 9 Schedule Requirements":
+              - /url: "#ex-9-schedule-requirements"
+          - listitem:
+            - link "Ex. 9 Configuration":
+              - /url: "#ex-9-configuration"
+          - listitem:
+            - link "Ex. 9 Final Schedule":
+              - /url: "#ex-9-final-schedule"
+          - listitem:
+            - 'link "Example 10: Weekend/Weekday Schedule"':
+              - /url: "#example-10-weekendweekday-schedule"
+          - listitem:
+            - 'link "Layer 1: Weekday"':
+              - /url: "#layer-1-weekday"
+          - listitem:
+            - 'link "Layer 2: Weekend"':
+              - /url: "#layer-2-weekend"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

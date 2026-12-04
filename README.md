@@ -3,8 +3,8 @@
 **Calm command for messy incidents.** A PagerDuty-style incident management demo that runs
 entirely on your machine — no cloud accounts, no API keys, no external services.
 
-> Phase 1–2: local auth/users/teams **and** the incident feed. On-call, escalations, notifications,
-> status page and integrations arrive in later phases (see `BUILD_PROGRESS.md`).
+> Phase 1–3: local auth/users/teams, the incident feed **and** on-call schedules. Escalations,
+> notifications, status page and integrations arrive in later phases (see `BUILD_PROGRESS.md`).
 
 ## Why it is safe to run
 
@@ -37,7 +37,7 @@ Open http://localhost:3000 and sign in:
 
 Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam first).
 
-## What works (Phase 1–2)
+## What works (Phase 1–3)
 
 - Sign up (3-step wizard: account → workspace → review), sign in (email-first, two steps), sign out
 - Local password reset: generates a one-hour link that is shown in the UI
@@ -57,6 +57,16 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - Per-team incident numbering (`#1`, `#2`, …), initial status always Triggered
 - Viewer role is read-only: no declare button and the server rejects creation
 - 11 seeded incidents across both workspaces
+
+### On-call schedules (Phase 3)
+
+- Daily, weekly or custom rotations per workspace, with a handoff time and IANA time zone
+- Ordered rotation (top to bottom), add/remove members from the workspace
+- **Who is on call now** computed live, with the shift window in the schedule zone
+- 4-week calendar of coverage, override days marked
+- Overrides: pick the covering user plus start/end date-time in the schedule zone; delete anytime
+- Viewer role is read-only (no create/edit/override controls; server enforces)
+- Two seeded schedules (Asia/Kolkata and America/Los_Angeles) with overrides
 
 ## Roles
 
@@ -89,6 +99,7 @@ npm run db:reset   # wipe + reseed
 - `tests/rbac.test.ts` — non-admin denial, last-admin guard, member removal, non-member access
 - `tests/validation.test.ts` — invalid email/role/name + full password reset flow
 - `tests/incidents.test.ts` — listing scope, severity/status filters, search, creation numbering, viewer denial
+- `tests/oncall.test.ts` — schedule creation + zone conversion, rotation math/wrap, time-zone handling, override precedence, invalid input
 - `tests/http.test.ts` — Supertest: signup over HTTP sets an HttpOnly cookie
 
 Click-through verification: `npm run verify:ui` (drives the real UI with the Chromium bundled by REA).
@@ -99,6 +110,10 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 | --- | --- |
 | ![Admin dashboard](evidence/phase1/verify-dashboard.png) | ![Incident feed](evidence/phase1/verify-incidents.png) |
 
+| On-call schedules | Schedule detail |
+| --- | --- |
+| ![On-call](evidence/phase1/verify-oncall.png) | ![Schedule](evidence/phase1/verify-schedule.png) |
+
 | Viewer workspace (read-only) |
 | --- |
 | ![Viewer view](evidence/phase1/verify-team-viewer.png) |
@@ -106,6 +121,8 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 ## Evidence
 
 - `evidence/phase1/` — REA captures of the public PagerDuty auth pages, `STUDY.md`.
+- `evidence/phase3/` — REA captures of the official schedule docs (basics, examples,
+  shift-based, my on-call shifts, edit schedules), `STUDY.md`.
 - `evidence/phase2/` — REA captures of the official PagerDuty **documentation** pages
   (incidents overview, navigate page, priority, create incident), each with its own `STUDY.md`.
   The authenticated console was not accessible, so behaviour is sourced from docs and labelled

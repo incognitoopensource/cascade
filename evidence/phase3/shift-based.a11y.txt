@@ -1,0 +1,655 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Collapse Shift-Based Schedules" [expanded]
+        - list:
+          - listitem:
+            - link "Edit Schedules":
+              - /url: /incident-management/schedules/edit-shift-based-schedules
+          - listitem:
+            - link "Shift-Based Schedule Examples":
+              - /url: /incident-management/schedules/shift-based-schedules/schedule-examples
+          - listitem:
+            - link "Upgrade Legacy Schedules to Shift-Based Schedules":
+              - /url: /incident-management/schedules/shift-based-schedules/upgrade-legacy-schedules-to-shift-based-schedules
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Schedules Shift-Based Schedules
+      - heading "Shift-Based Schedules" [level=1]
+      - paragraph: Create and configure shift-based on-call schedules — rotations, restrictions, handoff times, and shift assignment.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/schedules/shift-based-schedules.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: Use shift-based schedules to map your coverage needs and determine who receives a notification when an incident triggers. When an incident impacts a service, notifications go to the user on the
+        - link "service’s associated escalation policy":
+          - /url: /incident-management/schedules/escalation-policies
+        - text: . Shift-based schedules are the current scheduling experience and differ from
+        - link "legacy schedules":
+          - /url: /incident-management/schedules/schedule-basics
+        - text: in how coverage is structured. Shift-based schedules are built from named rotations, where each rotation defines active days, active times, a handoff, and a shift assignment type.
+      - paragraph: Feature Availability
+      - paragraph: If you do not see the option to create a shift-based schedule, your account may not have access yet. Contact your Customer Success Manager (CSM) to confirm availability for your account.
+      - paragraph: Required User Permissions
+      - paragraph: "If you have one of the following roles, you can create, edit, and delete on-call schedules:"
+      - list:
+        - listitem: User
+        - listitem:
+          - text: Manager base roles and team roles
+          - list:
+            - listitem: Manager team roles can only manage schedules associated with their team.
+        - listitem: Admin/Global Admin
+        - listitem: Account Owner
+      - heading "Create a Basic Schedule#" [level=2]:
+        - link "Create a Basic Schedule#":
+          - /url: "#create-a-basic-schedule"
+      - paragraph: A basic shift-based schedule consists of at least one rotation. However, you should have multiple rotations to ensure there are no gaps in the schedule. Each rotation defines the time window during which a user is on call. You can use multiple rotations to create different schedule arrangements and view your on-call coverage at a glance.
+      - paragraph: Availability
+      - paragraph: Free plans are limited to one schedule. Paid plans do not have a set schedule limit.
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: People
+        - strong: Schedules
+        - text: instead of
+        - strong: Schedules
+        - strong: Schedules
+        - text: in the steps in this article.
+      - paragraph: "To create a shift-based schedule in the web app:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: + Create Shift-Based Schedule
+          - text: .
+        - listitem:
+          - text: Enter the following schedule details and click
+          - strong: Continue
+          - text: ":"
+      - table:
+        - rowgroup:
+          - row "Field Value":
+            - columnheader "Field"
+            - columnheader "Value"
+        - rowgroup:
+          - row "Schedule Name Enter a unique name.":
+            - cell "Schedule Name":
+              - strong: Schedule Name
+            - cell "Enter a unique name."
+          - row "Description (Optional) Enter a description to provide context.":
+            - cell "Description (Optional)":
+              - strong: Description
+              - text: (Optional)
+            - cell "Enter a description to provide context."
+          - row "Quick Start Option Select Custom, or choose a Quick Start template (Weekly Handoff, Workweek / Weekend, or Follow the Sun) to pre-populate your schedule settings.":
+            - cell "Quick Start Option":
+              - strong: Quick Start Option
+            - cell "Select Custom, or choose a Quick Start template (Weekly Handoff, Workweek / Weekend, or Follow the Sun) to pre-populate your schedule settings.":
+              - text: Select
+              - strong: Custom
+              - text: ", or choose a Quick Start template (Weekly Handoff, Workweek / Weekend, or Follow the Sun) to pre-populate your schedule settings."
+      - list:
+        - listitem:
+          - text: Click
+          - strong: + Create Rotation
+          - text: .
+        - listitem: "Configure the following rotation settings in the modal:"
+      - table:
+        - rowgroup:
+          - row "Field Value":
+            - columnheader "Field"
+            - columnheader "Value"
+        - rowgroup:
+          - row "Rotation Name Add a descriptive name that you can clearly identify from the schedule.":
+            - cell "Rotation Name":
+              - strong: Rotation Name
+            - cell "Add a descriptive name that you can clearly identify from the schedule."
+          - row "Time Zone Review the time zone for the region. The time zone is set to the account-level time zone by default. Use the dropdown to change to the desired time zone.":
+            - cell "Time Zone":
+              - strong: Time Zone
+            - cell "Review the time zone for the region. The time zone is set to the account-level time zone by default. Use the dropdown to change to the desired time zone."
+          - row "Rotation Type Select a rotation type. You can set it to Hourly_Daily, Weekly, or Monthly. This value determines how frequently users change on-call responsibilities.":
+            - cell "Rotation Type":
+              - strong: Rotation Type
+            - cell "Select a rotation type. You can set it to Hourly_Daily, Weekly, or Monthly. This value determines how frequently users change on-call responsibilities.":
+              - text: Select a rotation type. You can set it to
+              - emphasis: Hourly_Daily
+              - text: ","
+              - emphasis: Weekly
+              - text: ", or"
+              - emphasis: Monthly
+              - text: . This value determines how frequently users change on-call responsibilities.
+          - row "Active Days of the Week Set the active days of the week. You can select specific days or a range that starts and ends on specific days and times.":
+            - cell "Active Days of the Week":
+              - strong: Active Days of the Week
+            - cell "Set the active days of the week. You can select specific days or a range that starts and ends on specific days and times."
+          - row "Active Times of Day If you selected specific days under Active Days of the Week, select the active times of day.":
+            - cell "Active Times of Day":
+              - strong: Active Times of Day
+            - cell "If you selected specific days under Active Days of the Week, select the active times of day.":
+              - text: If you selected specific days under
+              - strong: Active Days of the Week
+              - text: ", select the active times of day."
+          - row "Shift assignment type Choose whether shifts rotate through individual members or if all team members are on-call at the same time.":
+            - cell "Shift assignment type":
+              - strong: Shift assignment type
+            - cell "Choose whether shifts rotate through individual members or if all team members are on-call at the same time."
+          - row "Handoff Select a handoff time to determine specifically when responsibilities must rotate.":
+            - cell "Handoff":
+              - strong: Handoff
+            - cell "Select a handoff time to determine specifically when responsibilities must rotate."
+          - row "Members Click the Members tab to add individual users or teams to the rotation.":
+            - cell "Members":
+              - strong: Members
+            - cell "Click the Members tab to add individual users or teams to the rotation.":
+              - text: Click the
+              - strong: Members
+              - text: tab to add individual users or
+              - link "teams":
+                - /url: /account-admin/teams
+              - text: to the rotation.
+      - paragraph: Adding Users
+      - paragraph: You can add all users, except Limited and Full Stakeholders, to schedules. If someone does not appear in the dropdown, Admin users or higher can add users to the account.
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Create Rotation
+          - text: .
+        - listitem: Repeat steps 4 through 6 for additional rotations.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: .
+      - figure "Basic Schedule":
+        - img "Basic Schedule"
+        - text: Basic Schedule
+      - paragraph: Connect a Schedule to a Service
+      - paragraph:
+        - strong: "Important:"
+        - text: You must connect the schedule to a service via an escalation policy. After you associate a schedule with an escalation policy, on-call users receive notifications about incidents on any service(s) that use the escalation policy.
+      - paragraph:
+        - text: Once you create an
+        - link "escalation policy":
+          - /url: /incident-management/schedules/escalation-policies#create-an-escalation-policy
+        - text: ", follow the instructions in"
+        - link "Connect a Schedule to a Service via Escalation Policy":
+          - /url: /incident-management/schedules/escalation-policies-and-schedules#connect-a-schedule-to-a-service-via-escalation-policy
+        - text: .
+      - separator
+      - heading "Edit Schedules#" [level=2]:
+        - link "Edit Schedules#":
+          - /url: "#edit-schedules"
+      - paragraph:
+        - text: Review the
+        - link "Edit Schedules article":
+          - /url: /incident-management/schedules/edit-shift-based-schedules
+        - text: for more information.
+      - heading "Shifts and Overrides#" [level=3]:
+        - link "Shifts and Overrides#":
+          - /url: "#shifts-and-overrides"
+      - paragraph:
+        - text: Within
+        - link "Edit Schedules":
+          - /url: /incident-management/schedules/edit-shift-based-schedules
+        - text: ", you can find content on manual adjustments such as:"
+      - list:
+        - listitem:
+          - strong:
+            - link "Custom Shifts":
+              - /url: /incident-management/schedules/edit-shift-based-schedules#create-a-custom-shift
+          - text: ": Create one-off changes to an existing rotation that differ from the recurring pattern."
+        - listitem:
+          - strong:
+            - link "Overrides":
+              - /url: /incident-management/schedules/edit-shift-based-schedules#create-an-override-in-the-web-app
+          - text: ": View, create, or delete manual one-time adjustments (such as vacations or shift swaps)."
+      - paragraph: Note
+      - paragraph:
+        - text: Need help deciding? Learn
+        - link "when to pick an override versus a custom shift":
+          - /url: /incident-management/schedules/edit-shift-based-schedules#deciding-between-an-override-and-a-custom-shift
+        - text: based on whether you are replacing an existing responder or adding extra coverage to your schedule.
+      - heading "Schedule Settings Overview#" [level=2]:
+        - link "Schedule Settings Overview#":
+          - /url: "#schedule-settings-overview"
+      - paragraph: "To access a rotation's configuration settings:"
+      - list:
+        - listitem:
+          - text: For the desired schedule, select and click
+          - strong: Edit
+          - text: .
+      - figure "Edit Rotation":
+        - img "Edit rotation"
+        - text: Edit Rotation
+      - heading "Rotation Name#" [level=3]:
+        - link "Rotation Name#":
+          - /url: "#rotation-name"
+      - paragraph: When naming your rotation, choose a clear, descriptive name that helps you easily identify it in the schedule. A good naming convention helps distinguish between multiple rotations, especially when managing complex or overlapping shifts.
+      - paragraph: "For example: Support - Weekday AM (PST)"
+      - heading "Time Zone#" [level=3]:
+        - link "Time Zone#":
+          - /url: "#time-zone"
+      - paragraph:
+        - text: When you create a new schedule, it is set to the
+        - link "account-level time zone":
+          - /url: /account-admin/time-zone-settings#change-the-account-level-time-zone
+        - text: by default. Follow the instructions in
+        - link "Change the Schedule-Level Time Zone":
+          - /url: /account-admin/time-zone-settings#change-the-schedule-level-time-zone
+        - text: if you want your schedule to have a different time zone than the account.
+      - heading "Rotation Types#" [level=3]:
+        - link "Rotation Types#":
+          - /url: "#rotation-types"
+      - paragraph: Rotation types determine how frequently responsibilities change.
+      - list:
+        - listitem:
+          - text: You can set the rotation type to
+          - emphasis: Hourly
+          - text: ","
+          - emphasis: Daily
+          - text: ","
+          - emphasis: Weekly
+          - text: ", or"
+          - emphasis: Monthly
+          - text: .
+        - listitem:
+          - text: For example,
+          - emphasis: Hourly
+          - text: is useful for eight-hour shift coverage, while a
+          - emphasis: Monthly
+          - text: rotation can work better for lower-urgency situations where a single individual remains on call for longer periods.
+      - heading "Schedule Restrictions#" [level=3]:
+        - link "Schedule Restrictions#":
+          - /url: "#schedule-restrictions"
+      - paragraph: "When creating a rotation, you can set the following:"
+      - list:
+        - listitem:
+          - strong: "Active Days of the Week:"
+          - text: This option creates uniform shifts for every day of the week and determines the days the rotation is active. You can select either specific days when you are on call or a range that starts on one day at a specific time and ends on another day at a specific time.
+        - listitem:
+          - strong: "Active Times of Day:"
+          - text: This defines the window during which a responder is on call. You can set the time window for specific days here.
+      - paragraph: Note
+      - paragraph:
+        - text: If you select
+        - strong: Day range
+        - text: in
+        - strong: Active days of the week
+        - text: ", this field remains hidden."
+      - figure "Active Days and Times":
+        - img "Active days and times"
+        - text: Active Days and Times
+      - heading "Shift Assignment Type#" [level=3]:
+        - link "Shift Assignment Type#":
+          - /url: "#shift-assignment-type"
+      - paragraph:
+        - text: Select
+        - strong: Handoff and rotate to next member
+        - text: to set a handoff time when on-call responsibilities rotate. You can configure this rotation to occur at a set frequency.
+      - figure "Handoff Times":
+        - img "Handoff times"
+        - text: Handoff Times
+      - paragraph:
+        - text: If you select
+        - strong: All members are on-call for each shift
+        - text: ", all members assigned to the rotation are on call simultaneously."
+      - heading "Rotation Start and End#" [level=3]:
+        - link "Rotation Start and End#":
+          - /url: "#rotation-start-and-end"
+      - list:
+        - listitem:
+          - strong: Rotation starts
+          - text: defines when the rotation must begin — either immediately or at a specific date and time in the future.
+        - listitem:
+          - strong: Rotation ends
+          - text: specifies when the rotation must conclude. You can configure it to continue indefinitely or specify an exact end date and time.
+      - heading "Export a Schedule to Your Calendar#" [level=2]:
+        - link "Export a Schedule to Your Calendar#":
+          - /url: "#export-a-schedule-to-your-calendar"
+      - paragraph:
+        - text: You can add a schedule to an external calendar application, such as Google Calendar or Outlook, using a calendar feed or file. Choose a
+        - strong: WebCal
+        - text: feed to subscribe to a live feed that updates as the schedule changes, or an
+        - strong: iCalendar
+        - text: feed to download a static
+        - code: .ics
+        - text: file.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: .
+        - listitem:
+          - text: Locate your schedule in the list and click the
+          - strong: Export
+          - text: dropdown.
+        - listitem: "Select one of the following options:"
+      - table:
+        - rowgroup:
+          - row "Option Description":
+            - columnheader "Option"
+            - columnheader "Description"
+        - rowgroup:
+          - row "WebCal feed — My calendar Provides a webcal:// subscription link for only your own on-call shifts on this schedule.":
+            - cell "WebCal feed — My calendar":
+              - strong: WebCal feed — My calendar
+            - cell "Provides a webcal:// subscription link for only your own on-call shifts on this schedule.":
+              - text: Provides a
+              - code: webcal://
+              - text: subscription link for only your own on-call shifts on this schedule.
+          - row "WebCal feed — Everyone's calendar Provides a webcal:// subscription link for all members' shifts on this schedule.":
+            - cell "WebCal feed — Everyone's calendar":
+              - strong: WebCal feed — Everyone's calendar
+            - cell "Provides a webcal:// subscription link for all members' shifts on this schedule.":
+              - text: Provides a
+              - code: webcal://
+              - text: subscription link for all members' shifts on this schedule.
+          - row "iCalendar feed — My calendar Downloads an .ics file containing only your own on-call shifts on this schedule.":
+            - cell "iCalendar feed — My calendar":
+              - strong: iCalendar feed — My calendar
+            - cell "Downloads an .ics file containing only your own on-call shifts on this schedule.":
+              - text: Downloads an
+              - code: .ics
+              - text: file containing only your own on-call shifts on this schedule.
+          - row "iCalendar feed — Everyone's calendar Downloads an .ics file containing all members' shifts on this schedule.":
+            - cell "iCalendar feed — Everyone's calendar":
+              - strong: iCalendar feed — Everyone's calendar
+            - cell "Downloads an .ics file containing all members' shifts on this schedule.":
+              - text: Downloads an
+              - code: .ics
+              - text: file containing all members' shifts on this schedule.
+      - paragraph: Keep Your Calendar Feed Private
+      - paragraph: A WebCal subscription link grants access to your on-call schedule. Treat it like a password — anyone with the link can view the calendar. Do not share it publicly or paste it where others can see it.
+      - heading "FAQ#" [level=2]:
+        - link "FAQ#":
+          - /url: "#faq"
+      - button "Expand all"
+      - button "Can I create an open schedule with unassigned rotations/shifts?"
+      - button "Can I create a future schedule to prepare for team changes or new hires?"
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Create a Basic Schedule":
+              - /url: "#create-a-basic-schedule"
+          - listitem:
+            - link "Edit Schedules":
+              - /url: "#edit-schedules"
+          - listitem:
+            - link "Shifts and Overrides":
+              - /url: "#shifts-and-overrides"
+          - listitem:
+            - link "Schedule Settings Overview":
+              - /url: "#schedule-settings-overview"
+          - listitem:
+            - link "Rotation Name":
+              - /url: "#rotation-name"
+          - listitem:
+            - link "Time Zone":
+              - /url: "#time-zone"
+          - listitem:
+            - link "Rotation Types":
+              - /url: "#rotation-types"
+          - listitem:
+            - link "Schedule Restrictions":
+              - /url: "#schedule-restrictions"
+          - listitem:
+            - link "Shift Assignment Type":
+              - /url: "#shift-assignment-type"
+          - listitem:
+            - link "Rotation Start and End":
+              - /url: "#rotation-start-and-end"
+          - listitem:
+            - link "Export a Schedule to Your Calendar":
+              - /url: "#export-a-schedule-to-your-calendar"
+          - listitem:
+            - link "FAQ":
+              - /url: "#faq"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

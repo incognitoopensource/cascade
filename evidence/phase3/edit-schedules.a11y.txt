@@ -1,0 +1,1033 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Collapse Schedule Basics (Legacy)" [expanded]
+        - list:
+          - listitem:
+            - link "Edit Schedules":
+              - /url: /incident-management/schedules/edit-schedules
+          - listitem:
+            - link "Schedules in Third-Party Apps":
+              - /url: /incident-management/schedules/schedules-in-apps
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Schedules Edit Schedules
+      - heading "Edit Schedules" [level=1]
+      - paragraph: Add users or create overrides on a schedule. Pause a schedule or restore previous versions.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/schedules/edit-schedules.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: As people join and leave your on-call rotations, you must edit your schedules so that the right people are on-call and notified at the right times.
+      - paragraph: Create a Schedule
+      - text: If you are creating a schedule for the first time, visit our article on
+      - link "Schedule Basics (Legacy)":
+        - /url: /incident-management/schedules/schedule-basics
+      - text: .
+      - paragraph: Schedule Changes
+      - paragraph: Any changes made to a schedule (including adding and removing people) do not affect the historical record of that schedule — changes apply only to future dates and times. When adding or removing people, check the effective date to rotate schedules on the right date and time.
+      - paragraph:
+        - text: If you want to revert a schedule to a previous version, see the section
+        - link "Restore a Schedule to a Previous Version":
+          - /url: "#restore-a-schedule-to-a-previous-version"
+        - text: .
+      - paragraph: Required User Permissions
+      - paragraph: You can add any role to schedules, with the exception of Limited and Full Stakeholders.
+      - paragraph:
+        - text: The following roles can add or remove
+        - link "Teams":
+          - /url: /account-admin/teams
+        - text: "while editing:"
+      - list:
+        - listitem: Global Admin
+        - listitem: Account Owner
+      - paragraph: "The following roles can make other edits to on-call schedules:"
+      - list:
+        - listitem: User role
+        - listitem: Admin/Global Admin
+        - listitem:
+          - text: Manager base roles and team roles.
+          - list:
+            - listitem: Manager Team roles can only manage schedules associated with their Team.
+        - listitem: Account Owner
+      - heading "Add Users to Existing Schedules#" [level=2]:
+        - link "Add Users to Existing Schedules#":
+          - /url: "#add-users-to-existing-schedules"
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: People
+        - strong: Schedules
+        - text: instead of
+        - strong: Schedules
+        - strong: Schedules
+        - text: in the steps in this article.
+      - paragraph: "To add additional people to an existing on-call schedule:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: . Click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Select a user
+          - text: dropdown, find and select a person.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to select a user on a schedule"
+        - emphasis: Select a user
+      - list:
+        - listitem: Repeat the previous step until the required people are in the rotation. People move through the rotation in top-to-bottom order. You can drag and drop names to adjust the rotation order.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: in the bottom right corner of the screen.
+      - paragraph: Inactive Users
+      - text: If you see "inactive" next to a person's name on a schedule, it means that their account is deleted. To add this person to a schedule, create a new account for them in
+      - link "Users":
+        - /url: /account-admin/manage-users#add-users
+      - text: and then add the new account to the rotation.
+      - heading "Copy Users#" [level=3]:
+        - link "Copy Users#":
+          - /url: "#copy-users"
+      - paragraph: If you use the same people in multiple layers, you can copy a layer’s participants and paste them into another layer.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: . Click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: "Step 1: Add Users"
+          - text: ", click"
+          - strong: More
+          - text: and select
+          - strong: Copy Users
+          - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to copy users from a schedule layer"
+        - emphasis: Copy users from a layer
+      - list:
+        - listitem:
+          - paragraph: "Select one of the following options:"
+          - list:
+            - listitem:
+              - text: Navigate to the target layer, click
+              - strong: More
+              - text: and select
+              - strong: Add Users
+              - text: . This option adds the copied people to the existing ones in that layer.
+            - listitem:
+              - text: Navigate to the target layer, click
+              - strong: More
+              - text: and select
+              - strong: Replace Users
+              - text: . This option overwrites the existing people in that layer.
+      - heading "Remove Users From Existing Schedules#" [level=3]:
+        - link "Remove Users From Existing Schedules#":
+          - /url: "#remove-users-from-existing-schedules"
+      - paragraph: "To permanently remove a person from an on-call schedule:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: . Click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: Click the
+          - strong
+          - text: icon next to the name of the person you want to remove.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to remove a user from a schedule layer"
+        - emphasis: Remove a user
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: in the bottom right corner.
+      - paragraph: Overrides
+      - text: Removing a person from a schedule does not delete their future overrides, if any exist. Read
+      - link "Delete an Override":
+        - /url: "#delete-an-override"
+      - text: for more information.
+      - heading "Duplicate a Schedule#" [level=2]:
+        - link "Duplicate a Schedule#":
+          - /url: "#duplicate-a-schedule"
+      - paragraph: Copying an existing schedule to create a new one with the same people and settings allows you to create new schedules at scale.
+      - paragraph: "You can duplicate a schedule in two places in the web app:"
+      - list:
+        - listitem:
+          - text: On the
+          - link "Schedule List":
+            - /url: "#schedule-list"
+          - text: page
+        - listitem:
+          - text: On the
+          - link "Schedule Details":
+            - /url: "#schedule-details"
+          - text: page
+      - paragraph: Team Association
+      - text: The
+      - strong: Team
+      - text: selection for copied schedules is initially blank. Roles with Team Manager permissions can associate the new schedule with any
+      - link "Teams":
+        - /url: /account-admin/teams
+      - text: they belong to.
+      - heading "Schedule List#" [level=3]:
+        - link "Schedule List#":
+          - /url: "#schedule-list"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: .
+        - listitem:
+          - text: Click the
+          - strong
+          - text: icon and select
+          - strong: Duplicate
+          - text: . This action creates a new schedule that copies all people and settings from the previous schedule, excluding the team association.
+        - listitem:
+          - text: Enter a
+          - strong: Schedule Name
+          - text: for the new on-call schedule and make any necessary edits.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: .
+      - heading "Schedule Details#" [level=3]:
+        - link "Schedule Details#":
+          - /url: "#schedule-details"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and select the
+          - strong: name
+          - text: of your desired schedule.
+        - listitem:
+          - text: On the right side, click
+          - strong: Copy this Schedule
+          - text: .
+        - listitem:
+          - text: Enter a
+          - strong: Schedule Name
+          - text: for the new on-call schedule and make any necessary edits.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: .
+      - heading "Rename Schedule Layers#" [level=2]:
+        - link "Rename Schedule Layers#":
+          - /url: "#rename-schedule-layers"
+      - paragraph: You can edit a schedule layer's name to provide a descriptive title. A schedule layer's name can be up to 100 characters long and supports emojis.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: . Click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem: Click the layer name you want to update and enter a new value.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to edit a schedule layer name"
+        - emphasis: Edit schedule layer name
+      - heading "Reorder Schedule Layers#" [level=2]:
+        - link "Reorder Schedule Layers#":
+          - /url: "#reorder-schedule-layers"
+      - paragraph: The order of schedule layers determines how the final schedule is computed. For example, if Layer 1 and Layer 2 have shifts that overlap and Layer 2 appears below Layer 1 in the UI, the final schedule includes only shift times from Layer 1 that shifts from Layer 2 do not cover.
+      - paragraph: You can change the order of a schedule's layers to adjust how the final schedule is computed.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: . Click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem: Click and hold the gray bar at the top of the layer you want to move, drag it to your preferred position, and release it.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: .
+      - paragraph: Note
+      - text: Changing the order of schedule layers can cause the final schedule to appear incorrect when viewing past schedules. This occurs because the final schedule was computed using a layer order that is no longer in effect.
+      - heading "Duplicate a Layer#" [level=2]:
+        - link "Duplicate a Layer#":
+          - /url: "#duplicate-a-layer"
+      - paragraph: You can duplicate an entire layer’s configuration (including people, on-call rotation type, handoff time, and restrictions) into a new layer.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: . Click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: More
+          - text: to the right of the layer you want to duplicate and select
+          - strong: Duplicate Layer
+          - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to duplicate a schedule layer"
+        - emphasis: Duplicate a schedule layer
+      - list:
+        - listitem: A new layer is created with the same configuration after the last layer in your schedule. You can move this layer by dragging and dropping it to your preferred position.
+      - heading "Copy Layer Configuration#" [level=3]:
+        - link "Copy Layer Configuration#":
+          - /url: "#copy-layer-configuration"
+      - paragraph:
+        - text: You can copy a layer’s
+        - strong: Rotation Type
+        - text: and
+        - strong: Handoff Time
+        - text: configuration and paste it into another layer. This action overwrites the configurations of the target layer.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: . Click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: More
+          - text: to the right of the desired layer and select
+          - strong: Copy Layer Configuration
+          - text: .
+        - listitem:
+          - text: Navigate to the target layer, click
+          - strong: More
+          - text: and select
+          - strong: Paste Layer Configuration
+          - text: .
+      - heading "Copy Layer Restrictions#" [level=3]:
+        - link "Copy Layer Restrictions#":
+          - /url: "#copy-layer-restrictions"
+      - paragraph:
+        - text: You can copy a layer’s
+        - strong: Restrict on-call shifts to specific times
+        - text: configuration into another layer. This action overwrites the configurations of the target layer.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: . Click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: "Step 2: Set up an On-call rotation"
+          - text: ", click"
+          - strong: More
+          - text: within the desired layer and select
+          - strong: Copy Layer Restrictions
+          - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to copy layer restrictions"
+        - emphasis: Copy layer restrictions
+      - list:
+        - listitem:
+          - text: Navigate to the target layer, click
+          - strong: More
+          - text: and select
+          - strong: Replace Layer Restrictions
+          - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to replace layer restrictions"
+        - emphasis: Replace layer restrictions
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing layer restrictions"
+        - emphasis: Layer restrictions
+      - heading "Create Overrides#" [level=2]:
+        - link "Create Overrides#":
+          - /url: "#create-overrides"
+      - paragraph: Overrides allow you to make manual one-time adjustments to on-call schedules. Overrides are most commonly used when a person is sick, goes on vacation, or wants to swap on-call shifts.
+      - paragraph:
+        - text: Scheduling an override creates an override layer on a schedule. Scheduled overrides display beneath your schedule layers as the lowest layer before the
+        - strong: Final Schedule
+        - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing an override layer on the final schedule"
+        - emphasis: Override layer on the final schedule
+      - paragraph:
+        - text: You can create overrides in the
+        - link "web app":
+          - /url: "#create-overrides-in-the-web-app"
+        - text: or
+        - link "using the REST API":
+          - /url: "#create-overrides-using-the-rest-api"
+        - text: .
+      - paragraph: Required User Permissions
+      - text: All roles, with the exception of Restricted Access, Observers, Limited Stakeholders, and Full Stakeholders, can create overrides.
+      - heading "Create Overrides in the Web App#" [level=3]:
+        - link "Create Overrides in the Web App#":
+          - /url: "#create-overrides-in-the-web-app"
+      - paragraph: "You can schedule overrides on existing schedules in two places:"
+      - list:
+        - listitem: On a specific schedule shift
+        - listitem: On any span of time on a schedule
+      - heading "Override a Specific Schedule Shift#" [level=4]:
+        - link "Override a Specific Schedule Shift#":
+          - /url: "#override-a-specific-schedule-shift"
+      - paragraph: Scheduling an override by selecting a specific shift pre-populates the relevant information.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: .
+        - listitem:
+          - text: From the
+          - strong: Schedules
+          - text: page or from a schedule's edit page, click directly on the shift you want to override. You can tab forward by days, weeks, and months to locate the shift if necessary.
+        - listitem:
+          - text: In the
+          - strong: Schedule an Override
+          - text: "modal, fill out or confirm the following fields:"
+      - table:
+        - rowgroup:
+          - row "Field Action":
+            - columnheader "Field"
+            - columnheader "Action"
+        - rowgroup:
+          - row "Who should take this shift? Select the person taking the shift.":
+            - cell "Who should take this shift?":
+              - strong: Who should take this shift?
+            - cell "Select the person taking the shift."
+          - row "Start Date Confirm or edit the start date.":
+            - cell "Start Date":
+              - strong: Start Date
+            - cell "Confirm or edit the start date."
+          - row "Start time Confirm or edit the start time.":
+            - cell "Start time":
+              - strong: Start time
+            - cell "Confirm or edit the start time."
+          - row "End Date Confirm or edit the end date.":
+            - cell "End Date":
+              - strong: End Date
+            - cell "Confirm or edit the end date."
+          - row "End time Confirm or edit the end time.":
+            - cell "End time":
+              - strong: End time
+            - cell "Confirm or edit the end time."
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Create Override
+          - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to override an on-call shift"
+        - emphasis: Override an on-call shift
+      - heading "Override Any Span of Time on a Schedule#" [level=4]:
+        - link "Override Any Span of Time on a Schedule#":
+          - /url: "#override-any-span-of-time-on-a-schedule"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: . Click the
+          - strong
+          - text: icon to the right of the desired schedule and select
+          - strong: Schedule an override
+          - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to schedule an override from the Schedules list"
+        - emphasis: Schedule an override from the Schedules list
+      - list:
+        - listitem:
+          - text: Alternatively, click into a schedule and select
+          - strong: Schedule an Override
+          - text: on the right side.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to schedule an override from a schedule"
+        - emphasis: Schedule an override from a schedule
+      - list:
+        - listitem:
+          - text: In the
+          - strong: Schedule an Override
+          - text: "modal, select values for the fields:"
+      - table:
+        - rowgroup:
+          - row "Field Action":
+            - columnheader "Field"
+            - columnheader "Action"
+        - rowgroup:
+          - row "User Select the person taking the override.":
+            - cell "User":
+              - strong: User
+            - cell "Select the person taking the override."
+          - row "Starts on Select the start date and time.":
+            - cell "Starts on":
+              - strong: Starts on
+            - cell "Select the start date and time."
+          - row "Ends on Select the end date and time.":
+            - cell "Ends on":
+              - strong: Ends on
+            - cell "Select the end date and time."
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Create Override
+          - text: .
+      - heading "Create Overrides in My On-Call Shifts#" [level=3]:
+        - link "Create Overrides in My On-Call Shifts#":
+          - /url: "#create-overrides-in-my-on-call-shifts"
+      - paragraph:
+        - text: Follow
+        - link "our documentation on My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts#create-overrides-on-my-on-call-shifts
+        - text: to create overrides from this page.
+      - heading "Create Overrides Using the REST API#" [level=3]:
+        - link "Create Overrides Using the REST API#":
+          - /url: "#create-overrides-using-the-rest-api"
+      - paragraph:
+        - text: "An example Python script to schedule overrides for a person going on vacation is located here:"
+        - link "vacation_overrides.py":
+          - /url: https://github.com/PagerDuty/public-support-scripts/tree/master/overrides_bulk_operations
+        - text: .
+      - paragraph:
+        - text: Our developer docs provide more information on
+        - link "creating":
+          - /url: /developer/api/reference/rest/schedules/create-schedule-override
+        - text: and
+        - link "deleting":
+          - /url: /developer/api/reference/rest/schedules/delete-schedule-override
+        - text: overrides using the REST API.
+      - heading "Delete an Override#" [level=2]:
+        - link "Delete an Override#":
+          - /url: "#delete-an-override"
+      - paragraph: You can delete an upcoming override if it is no longer needed. If you delete an override during the middle of the scheduled shift, the regular schedule resumes immediately. You cannot delete past overrides; you can only delete present or future overrides.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and select your desired schedule, or click the
+          - strong
+          - text: icon and select
+          - strong: View
+          - text: .
+        - listitem: Navigate to the scheduled override time within the timeline or calendar view.
+        - listitem:
+          - text: In the
+          - strong: Upcoming Overrides
+          - text: list on the right side, click the
+          - strong
+          - text: icon.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to delete an override"
+        - emphasis: Delete an override
+      - heading "Edit Schedule Time Zone Settings#" [level=2]:
+        - link "Edit Schedule Time Zone Settings#":
+          - /url: "#edit-schedule-time-zone-settings"
+      - paragraph:
+        - text: When you create a new schedule, it defaults to the
+        - link "account-level time zone":
+          - /url: /account-admin/time-zone-settings#change-the-account-level-time-zone
+        - text: . Follow the instructions in
+        - link "Change the Schedule-Level Time Zone":
+          - /url: /account-admin/time-zone-settings#change-the-schedule-level-time-zone
+        - text: to use a different time zone for your schedule than the account.
+      - heading "Pause or Deactivate an On-Call Schedule#" [level=2]:
+        - link "Pause or Deactivate an On-Call Schedule#":
+          - /url: "#pause-or-deactivate-an-on-call-schedule"
+      - paragraph: Sometimes you might want to stop using a schedule without deleting it.
+      - paragraph: "For example:"
+      - list:
+        - listitem: The schedule is a draft which you are not ready to implement. (Note, however, that you can set an effective date for future changes without deactivating your current schedule.)
+        - listitem: The schedule is only used for particular occasions, such as on-call shadowing.
+      - paragraph:
+        - text: To take an on-call schedule out of use, remove the schedule from any escalation policies it is assigned to, or
+        - link "change the escalation policy your services use":
+          - /url: /incident-management/services/services-and-integrations#edit-a-services-escalation-policy
+        - text: to another that does not include the schedule.
+      - 'heading "Option 1: Remove a Schedule from an Escalation Policy#" [level=3]':
+        - 'link "Option 1: Remove a Schedule from an Escalation Policy#"':
+          - /url: "#option-1-remove-a-schedule-from-an-escalation-policy"
+      - paragraph: The right sidebar displays any escalation policies where the schedule is in use.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing escalation policies that use this schedule"
+        - emphasis: Escalation policies that use this schedule
+      - list:
+        - listitem:
+          - text: Select the
+          - strong: escalation policy
+          - text: you want to remove the schedule from. This action opens the escalation policy page.
+        - listitem:
+          - text: Click
+          - strong: Edit
+          - text: in the top right corner of the page.
+        - listitem:
+          - text: Locate your schedule in the
+          - strong: Notify the following users or schedules
+          - text: field and click the
+          - strong
+          - text: icon to remove it from the escalation rule.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to remove a schedule from an escalation policy"
+        - emphasis: Remove schedule from an escalation policy
+      - paragraph: Tip
+      - text: If the schedule is the only target (person or schedule) in the escalation rule, click the
+      - strong
+      - text: icon for the entire rule, as each rule must contain at least one target.
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: at the bottom of the escalation policy.
+      - 'heading "Option 2: Change the Escalation Policy for a Service#" [level=3]':
+        - 'link "Option 2: Change the Escalation Policy for a Service#"':
+          - /url: "#option-2-change-the-escalation-policy-for-a-service"
+      - paragraph:
+        - text: Visit
+        - link "Escalation Policies and Schedules":
+          - /url: /incident-management/schedules/escalation-policies-and-schedules#deactivate-schedules-via-escalation-policies
+        - text: for instructions to change a service’s escalation policy. This action ensures that incidents triggered for the service do not alert the schedule you want to take out of use.
+      - heading "Restore a Schedule to a Previous Version#" [level=2]:
+        - link "Restore a Schedule to a Previous Version#":
+          - /url: "#restore-a-schedule-to-a-previous-version"
+      - paragraph: If you or another person alters a schedule in an undesired way, you can quickly revert a schedule back to a previously saved version. This feature also allows you to see when a change occurred.
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Schedules
+          - strong: Schedules
+          - text: .
+        - listitem:
+          - text: Select the
+          - strong: name
+          - text: of the schedule you want to revert.
+        - listitem:
+          - text: On the right side of the page, select
+          - strong: Revert this Schedule
+          - text: to view recent versions.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to restore a schedule to a previous version"
+        - emphasis: Restore a schedule to a previous version
+      - list:
+        - listitem: Select an option from the dropdown menu to open the schedule's edit page with that version populated.
+        - listitem:
+          - text: Confirm the schedule details, optionally make additional changes, and click
+          - strong: Revert Schedule
+          - text: in the upper right corner.
+      - paragraph: Schedule Limitation with Overrides
+      - text: Only changes made to the schedule layers can be reverted. Overrides are not affected if you revert a schedule. For more information about reviewing who made a change to a schedule, see
+      - link "View Schedule Audit Trail Reporting":
+        - /url: /incident-management/analytics/audit-trail#schedule-audit-trail-reporting
+      - text: .
+      - heading "Schedules and Teams Behavior#" [level=2]:
+        - link "Schedules and Teams Behavior#":
+          - /url: "#schedules-and-teams-behavior"
+      - paragraph:
+        - text: For accounts with
+        - link "Teams":
+          - /url: /account-admin/teams
+        - text: ", if you"
+        - link "assign a schedule to a Team":
+          - /url: /incident-management/schedules/schedule-basics#create-a-schedule
+        - text: ", all people on the schedule are added to the Team. Similarly, if a schedule is already assigned to a Team, adding people to the schedule adds them to the Team. You can view a schedule's Teams in the"
+        - strong: Schedule Information
+        - text: sidebar on the right side.
+      - heading "Add a Schedule to a Team#" [level=3]:
+        - link "Add a Schedule to a Team#":
+          - /url: "#add-a-schedule-to-a-team"
+      - paragraph: Required User Permissions
+      - text: While editing an on-call schedule, only Global Admins and the Account Owner can add the schedule to a Team.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Teams
+          - text: section, select the Team(s) you want to associate the schedule with.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: .
+      - heading "Remove a Schedule from a Team#" [level=3]:
+        - link "Remove a Schedule from a Team#":
+          - /url: "#remove-a-schedule-from-a-team"
+      - paragraph: "Before you can remove a schedule from a Team, keep the following items in mind:"
+      - list:
+        - listitem: If you manually added a schedule to a Team, a person with a base role of Admin or higher can remove the schedule from the Team.
+        - listitem: If you manually added an escalation policy with a schedule to a Team, remove the escalation policy from the Team before removing the schedule.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and click the
+          - strong
+          - text: icon to the right of your desired schedule and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Teams
+          - text: section, click the
+          - strong
+          - text: icon to the right of the Team(s) you want to remove the schedule from.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: in the bottom right corner.
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Add Users to Existing Schedules":
+              - /url: "#add-users-to-existing-schedules"
+          - listitem:
+            - link "Copy Users":
+              - /url: "#copy-users"
+          - listitem:
+            - link "Remove Users From Existing Schedules":
+              - /url: "#remove-users-from-existing-schedules"
+          - listitem:
+            - link "Duplicate a Schedule":
+              - /url: "#duplicate-a-schedule"
+          - listitem:
+            - link "Schedule List":
+              - /url: "#schedule-list"
+          - listitem:
+            - link "Schedule Details":
+              - /url: "#schedule-details"
+          - listitem:
+            - link "Rename Schedule Layers":
+              - /url: "#rename-schedule-layers"
+          - listitem:
+            - link "Reorder Schedule Layers":
+              - /url: "#reorder-schedule-layers"
+          - listitem:
+            - link "Duplicate a Layer":
+              - /url: "#duplicate-a-layer"
+          - listitem:
+            - link "Copy Layer Configuration":
+              - /url: "#copy-layer-configuration"
+          - listitem:
+            - link "Copy Layer Restrictions":
+              - /url: "#copy-layer-restrictions"
+          - listitem:
+            - link "Create Overrides":
+              - /url: "#create-overrides"
+          - listitem:
+            - link "Create Overrides in the Web App":
+              - /url: "#create-overrides-in-the-web-app"
+          - listitem:
+            - link "Create Overrides in My On-Call Shifts":
+              - /url: "#create-overrides-in-my-on-call-shifts"
+          - listitem:
+            - link "Create Overrides Using the REST API":
+              - /url: "#create-overrides-using-the-rest-api"
+          - listitem:
+            - link "Delete an Override":
+              - /url: "#delete-an-override"
+          - listitem:
+            - link "Edit Schedule Time Zone Settings":
+              - /url: "#edit-schedule-time-zone-settings"
+          - listitem:
+            - link "Pause or Deactivate an On-Call Schedule":
+              - /url: "#pause-or-deactivate-an-on-call-schedule"
+          - listitem:
+            - 'link "Option 1: Remove a Schedule from an Escalation Policy"':
+              - /url: "#option-1-remove-a-schedule-from-an-escalation-policy"
+          - listitem:
+            - 'link "Option 2: Change the Escalation Policy for a Service"':
+              - /url: "#option-2-change-the-escalation-policy-for-a-service"
+          - listitem:
+            - link "Restore a Schedule to a Previous Version":
+              - /url: "#restore-a-schedule-to-a-previous-version"
+          - listitem:
+            - link "Schedules and Teams Behavior":
+              - /url: "#schedules-and-teams-behavior"
+          - listitem:
+            - link "Add a Schedule to a Team":
+              - /url: "#add-a-schedule-to-a-team"
+          - listitem:
+            - link "Remove a Schedule from a Team":
+              - /url: "#remove-a-schedule-from-a-team"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

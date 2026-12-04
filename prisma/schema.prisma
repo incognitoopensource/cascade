@@ -45,6 +45,9 @@ model User {
   invitesSent   Invite[]        @relation("InvitedBy")
   passwordResets PasswordReset[]
   createdIncidents Incident[]   @relation("CreatedIncidents")
+  scheduleMembers  ScheduleMember[]
+  overridesTaken   Override[]     @relation("OverrideUser")
+  overridesCreated Override[]     @relation("OverrideCreatedBy")
 }
 
 model Session {
@@ -67,6 +70,7 @@ model Team {
   memberships Membership[]
   invites     Invite[]
   incidents   Incident[]
+  schedules   Schedule[]
 }
 
 model Membership {
@@ -131,4 +135,50 @@ model Incident {
   @@unique([teamId, number])
   @@index([teamId, status])
   @@index([severity])
+}
+
+model Schedule {
+  id            String   @id @default(cuid())
+  teamId        String
+  name          String
+  timezone      String
+  shiftLengthHours Int
+  anchorAt      DateTime
+  createdAt     DateTime @default(now())
+
+  team      Team             @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  members   ScheduleMember[]
+  overrides Override[]
+
+  @@index([teamId])
+}
+
+model ScheduleMember {
+  id         String @id @default(cuid())
+  scheduleId String
+  userId     String
+  position   Int
+
+  schedule Schedule @relation(fields: [scheduleId], references: [id], onDelete: Cascade)
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([scheduleId, userId])
+  @@unique([scheduleId, position])
+}
+
+model Override {
+  id          String   @id @default(cuid())
+  scheduleId  String
+  userId      String
+  createdById String
+  startsAt    DateTime
+  endsAt      DateTime
+  reason      String?
+  createdAt   DateTime @default(now())
+
+  schedule  Schedule @relation(fields: [scheduleId], references: [id], onDelete: Cascade)
+  user      User     @relation("OverrideUser", fields: [userId], references: [id], onDelete: Cascade)
+  createdBy User     @relation("OverrideCreatedBy", fields: [createdById], references: [id], onDelete: Cascade)
+
+  @@index([scheduleId, startsAt])
 }

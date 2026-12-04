@@ -6,15 +6,23 @@ import { usePathname } from "next/navigation";
 const links = [
   { href: "/dashboard", label: "Overview" },
   { href: "/dashboard/incidents", label: "Incidents" },
+  { href: "/dashboard/on-call", label: "On-call" },
 ];
 
 const future = [
-  { label: "On-call", phase: "Phase 3" },
-  { label: "Escalations", phase: "Phase 4" },
+  { label: "Escalation policies", phase: "Phase 4" },
   { label: "Integrations", phase: "Phase 8" },
 ];
 
 function NavIcon({ name }: { name: string }) {
+  if (name === "On-call") {
+    return (
+      <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="16" rx="2" />
+        <path d="M3 10h18M8 3v4M16 3v4" strokeLinecap="round" />
+      </svg>
+    );
+  }
   if (name === "Incidents") {
     return (
       <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">

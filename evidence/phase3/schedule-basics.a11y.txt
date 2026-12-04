@@ -1,0 +1,897 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Collapse Schedule Basics (Legacy)" [expanded]
+        - list:
+          - listitem:
+            - link "Edit Schedules":
+              - /url: /incident-management/schedules/edit-schedules
+          - listitem:
+            - link "Schedules in Third-Party Apps":
+              - /url: /incident-management/schedules/schedules-in-apps
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Schedules Schedule Basics (Legacy)
+      - heading "Schedule Basics (Legacy)" [level=1]
+      - paragraph: Build a legacy, layer-based on-call schedule where only one user is on call at a time and the newest layer takes precedence.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/schedules/schedule-basics.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: Use legacy schedules to map your coverage needs and determine who receives a notification when an incident triggers. When an incident impacts a service, notifications are sent to the on-call user in the
+        - link "service's associated escalation policy":
+          - /url: /incident-management/schedules/escalation-policies
+        - text: . Legacy schedules differ from
+        - link "shift-based schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - text: ", the current scheduling experience, in how coverage is structured. Legacy schedules are built from schedule layers, where the last-created layer takes precedence over earlier layers and only one user per schedule is on call at a time."
+      - heading "Create a Schedule#" [level=2]:
+        - link "Create a Schedule#":
+          - /url: "#create-a-schedule"
+      - paragraph:
+        - text: Basic schedules are most often comprised of a single
+        - link "schedule layer":
+          - /url: "#schedule-layers"
+        - text: ", where you add users on a daily or weekly rotation. You can use layers to organize shifts visually so that you can tell at a glance what days and hours a shift covers."
+      - paragraph: Free Plan Limit
+      - paragraph: Free plans are limited to one schedule.
+      - paragraph: Required User Permissions
+      - paragraph: "Users with the following roles can create, edit, and delete on-call schedules:"
+      - list:
+        - listitem: User
+        - listitem: Manager base roles and team roles. Manager team roles can only manage schedules associated with their team.
+        - listitem: Admin/Global Admin
+        - listitem: Account Owner
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: People
+        - strong: Schedules
+        - text: instead of
+        - strong: Schedules
+        - strong: Schedules
+        - text: in the steps in this article.
+      - paragraph: "To create a new schedule in the web app:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and click
+          - strong: New Schedule
+          - text: .
+        - listitem:
+          - text: Enter a
+          - strong: Schedule Name
+          - text: (required) and an optional
+          - strong: Description
+          - text: . If your account has
+          - link "Advanced Permissions":
+            - /url: /account-admin/advanced-permissions
+          - text: ", you may optionally assign the schedule to a"
+          - link "Team":
+            - /url: /account-admin/teams
+          - text: using the
+          - strong: Teams
+          - text: dropdown.
+      - paragraph: Schedule Name and Description
+      - paragraph:
+        - text: Emojis are supported in both the
+        - strong: Schedule Name
+        - text: and
+        - strong: Description
+        - text: fields. Schedule names are limited to 255 characters and descriptions are limited to 1024 characters.
+      - list:
+        - listitem:
+          - text: Review the
+          - strong: Time Zone
+          - text: .
+          - list:
+            - listitem:
+              - text: The time zone is set to the
+              - link "account-level time zone":
+                - /url: /account-admin/time-zone-settings#change-the-account-level-time-zone
+              - text: by default. Use the dropdown to change the time zone if needed.
+        - listitem:
+          - strong: "Step 1: Add Users"
+          - text: ": In the"
+          - strong: Select a User
+          - text: dropdown, select all of the users you would like to add to the rotation. Users rotate through their on-call responsibilities from top to bottom. You can drag and drop users to adjust their on-call order.
+          - list:
+            - listitem:
+              - text: If someone does not appear in the dropdown, Admin users or higher can select
+              - strong: Invite your team to PagerDuty
+              - text: to
+              - link "add users":
+                - /url: /account-admin/manage-users#add-users
+              - text: to your account.
+      - paragraph: Who Can Be Added to Schedules
+      - paragraph: All users, with the exception of Limited and Full Stakeholders, can be added to schedules.
+      - paragraph:
+        - text: If you are not sure what role you have, or if you need your permissions adjusted, see
+        - link "Check Your User Role":
+          - /url: /account-admin/user-roles#check-your-user-role
+        - text: or
+        - link "Edit User Roles":
+          - /url: /account-admin/manage-users#edit-user-roles
+        - text: .
+      - list:
+        - listitem:
+          - strong: "Step 2: Set Up an On-Call Rotation"
+          - text: ": In the"
+          - strong: Rotation type
+          - text: dropdown, select
+          - strong: daily
+          - text: ","
+          - strong: weekly
+          - text: ", or"
+          - strong: custom
+          - text: .
+          - list:
+            - listitem: This value determines how frequently the users from Step 1 change on-call responsibilities.
+            - listitem:
+              - text: For
+              - strong: custom
+              - text: rotation types, enter a value for
+              - strong: Shift length
+              - text: and then select
+              - strong: hours
+              - text: ","
+              - strong: days
+              - text: ", or"
+              - strong: weeks
+              - text: .
+        - listitem:
+          - text: Select a
+          - strong: Handoff time
+          - text: via the time picker to determine when responsibilities should rotate.
+        - listitem:
+          - emphasis: (Optional)
+          - text: Configure the schedule to
+          - strong: Restrict on-call shifts to specific times
+          - text: . See
+          - link "Schedule Restrictions":
+            - /url: "#schedule-restrictions"
+          - text: for more information.
+        - listitem:
+          - strong: "Step 3: Start Time for This Layer"
+          - text: ": The"
+          - strong: Start time for this layer
+          - text: is automatically populated from the information in Step 2. You can optionally change it so that it takes effect at a future date and time.
+      - paragraph: Final Schedule
+      - paragraph:
+        - text: In some cases, such as when updating handoff times or setting a future start date for a schedule layer, the user order may differ between the schedule layer and the final schedule in order to preserve the rotation order. Refer to the
+        - strong: Final Schedule
+        - text: section at the bottom of the page for a preview of what the schedule will look like after saving changes.
+      - list:
+        - listitem:
+          - text: Review the
+          - strong: Final Schedule
+          - text: section at the bottom of the page and click
+          - strong: Save Schedule
+          - text: .
+      - paragraph: Layer Requirement
+      - paragraph: A schedule must have at least one layer before you can save it. You cannot save a schedule with no layers.
+      - paragraph: Connect a Schedule to a Service
+      - paragraph:
+        - text: You will need to connect the schedule to a service via an escalation policy. After associating a schedule with an escalation policy, on-call users can be notified about incidents on any service that uses the escalation policy.
+        - strong: If you do not add your schedule to an escalation policy, incident notifications will not be sent to users on call on the schedule.
+      - paragraph:
+        - text: Once you have
+        - link "created an escalation policy":
+          - /url: /incident-management/schedules/escalation-policies#create-an-escalation-policy
+        - text: ", follow the instructions in"
+        - link "Connect a Schedule to a Service via Escalation Policy":
+          - /url: /incident-management/schedules/escalation-policies-and-schedules#connect-a-schedule-to-a-service-via-escalation-policy
+        - text: .
+      - heading "Edit a Schedule#" [level=2]:
+        - link "Edit a Schedule#":
+          - /url: "#edit-a-schedule"
+      - paragraph:
+        - text: See
+        - link "Edit Schedules":
+          - /url: /incident-management/schedules/edit-schedules
+        - text: for more information.
+      - heading "Delete a Schedule#" [level=2]:
+        - link "Delete a Schedule#":
+          - /url: "#delete-a-schedule"
+      - paragraph: Warning
+      - paragraph:
+        - text: Deleting a schedule is permanent and cannot be restored. If you would like to deactivate a schedule instead, see
+        - link "Pause or Deactivate an On-Call Schedule":
+          - /url: /incident-management/schedules/edit-schedules#pause-or-deactivate-an-on-call-schedule
+        - text: .
+      - list:
+        - listitem:
+          - text: Go to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and select a schedule.
+        - listitem:
+          - text: From the actions on the right, select
+          - strong: Delete this Schedule
+          - text: .
+        - listitem: Confirm your selection in the dialog window.
+      - heading "Optional Schedule Components#" [level=2]:
+        - link "Optional Schedule Components#":
+          - /url: "#optional-schedule-components"
+      - paragraph: Depending on your organization's needs, you may find these features helpful when developing your PagerDuty schedules.
+      - heading "Schedule Layers#" [level=3]:
+        - link "Schedule Layers#":
+          - /url: "#schedule-layers"
+      - paragraph:
+        - text: A schedule layer consists of a group of people who rotate on-call responsibilities through the same shift. In a basic weekly schedule, you create a single layer where each member is on call for one week, with a set day and time for transferring on-call responsibility. A schedule layer is also the foundation for more
+        - link "complex schedules":
+          - /url: /incident-management/schedules/schedule-examples
+        - text: that you can tailor to your team's needs. Schedule layers are expandable and collapsible to help save screen space while you are creating or editing a schedule.
+      - paragraph:
+        - text: PagerDuty's schedule builder enables you to create multiple layers for one schedule. This feature can be useful for international companies that need to create a
+        - link "follow-the-sun schedule":
+          - /url: /incident-management/schedules/schedule-examples#example-8-follow-the-sun-schedule
+        - text: ", where each time zone can be grouped as a layer."
+      - paragraph: Schedule Layer Limit
+      - paragraph: Schedules can contain a maximum of 60 layers.
+      - heading "Schedule Layer Precedence#" [level=4]:
+        - link "Schedule Layer Precedence#":
+          - /url: "#schedule-layer-precedence"
+      - paragraph: "When a schedule has multiple layers, the last layer created — the bottom layer on the schedule creation page — has precedence over any previous layers. The example below illustrates this:"
+      - figure "Last layer takes precedence over previous layers":
+        - img "Schedule layers"
+        - text: Last layer takes precedence over previous layers
+      - paragraph: Alex is scheduled consistently in Layer 1, but since Layer 2 has Barbara and Edward scheduled over the time that Alex had in Layer 1, their layer takes precedence in the Final Schedule.
+      - paragraph:
+        - text: This allows for
+        - link "complex schedules":
+          - /url: /incident-management/schedules/schedule-examples
+        - text: where different users fill in gaps in coverage. For example, if you want Alex to be on call during the work week and Barbara and Edward to be on call on the weekends, you would create
+        - link "restrictions":
+          - /url: "#schedule-restrictions"
+        - text: "so that Layer 1 and Layer 2 fit together to create continuous coverage in the Final Schedule:"
+      - figure "Complex schedule example":
+        - img "Complex schedule example"
+        - text: Complex schedule example
+      - heading "Delete a Schedule Layer#" [level=4]:
+        - link "Delete a Schedule Layer#":
+          - /url: "#delete-a-schedule-layer"
+      - list:
+        - listitem:
+          - text: To delete a schedule layer while
+          - link "creating a schedule":
+            - /url: "#create-a-schedule"
+          - text: ", select"
+          - strong: More
+          - strong: Delete Layer
+          - text: in the top-right of the layer you would like to delete.
+          - strong: This will delete a layer immediately if the schedule has not been saved.
+        - listitem:
+          - text: To preserve historical accuracy,
+          - strong: PagerDuty does not delete schedule layers after they have been saved
+          - text: to the schedule. If you would like to remove a previously-saved layer from an on-call schedule, you can set an
+          - link "end-date":
+            - /url: "#end-date-a-schedule-layer"
+          - text: .
+      - paragraph: Layer Requirement
+      - paragraph: You must have at least one layer in order to save the schedule.
+      - heading "End-Date a Schedule Layer#" [level=4]:
+        - link "End-Date a Schedule Layer#":
+          - /url: "#end-date-a-schedule-layer"
+      - paragraph: To preserve historical accuracy, PagerDuty does not delete schedule layers after they have been created. If you would like to remove a layer from an on-call schedule, you can set an end-date.
+      - paragraph: "To end-date a schedule layer:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: .
+        - listitem:
+          - text: To the right of your desired schedule, select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: To the right of the schedule layer you want to remove, select
+          - strong: Delete Layer
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Schedule Layer Removal
+          - text: modal, enter a
+          - strong: date and time
+          - text: to remove the layer and click
+          - strong: Remove Layer
+          - text: .
+          - list:
+            - listitem: To remove the layer immediately, leave the date and time as they are.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: .
+      - paragraph: "When a schedule layer has been end-dated, it will appear until the date it was set to be removed. For example, Barbara Baxter was on Layer 2 of this schedule, and then it was end-dated for November 8th. This layer will continue to appear until November 8th and then disappear afterwards:"
+      - figure "End-dated schedule layer example":
+        - img "End-dated schedule layer example"
+        - text: End-dated schedule layer example
+      - heading "Edit an End-Dated Schedule Layer#" [level=4]:
+        - link "Edit an End-Dated Schedule Layer#":
+          - /url: "#edit-an-end-dated-schedule-layer"
+      - paragraph: If a layer's end-date is still in the future, you will have the option to edit or undo the end-date.
+      - list:
+        - listitem:
+          - text: Go to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and select
+          - strong: Edit
+          - text: to the right of your preferred schedule.
+        - listitem:
+          - text: "On the end-dated layer, select your preferred action:"
+          - strong: Edit
+          - text: or
+          - strong: Undo
+          - text: .
+          - strong: Edit
+          - text: allows you to
+          - link "schedule a new deletion date":
+            - /url: "#end-date-a-schedule-layer"
+          - text: ", while"
+          - strong: Undo
+          - text: restores the layer and removes the end-date.
+        - listitem:
+          - text: Click
+          - strong: Save Schedule
+          - text: at the bottom-left of the page.
+      - heading "Schedule Restrictions#" [level=3]:
+        - link "Schedule Restrictions#":
+          - /url: "#schedule-restrictions"
+      - paragraph: "By default, PagerDuty distributes on-call shifts over a 24-hour period. You may wish to limit the times and days that users are on call. PagerDuty offers two methods depending on how much fine-tuning you need:"
+      - list:
+        - listitem:
+          - link "Restrict on-call duty to specific times of the day":
+            - /url: "#restrict-on-call-duty-to-specific-times-of-the-day"
+          - text: ": Creates uniform shifts for every day of the week. This option does not allow you to modify individual days. For example, if you select a shift from 17:00–09:00, every day of the week will have that shift by default."
+        - listitem:
+          - link "Restrict on-call duty to specific times of the week":
+            - /url: "#restrict-on-call-duty-to-specific-times-of-the-week"
+          - text: ": Allows you to set different shifts for every day of the week. For example, you can set Monday to have a shift from 17:00–09:00 and Tuesday to have a shift from 13:00–20:00."
+      - paragraph: Schedule Coverage Gaps
+      - paragraph: Restricting hours creates coverage gaps in a schedule when no one is on call. This may be the desired behavior, but there are some items to keep in mind.
+      - paragraph:
+        - text: In relation to an escalation policy, if the schedule is on the first level and no one is on call, the incident will immediately escalate to the next escalation level. If no one is on call on the entire escalation policy,
+        - strong: an incident will not be created
+        - text: .
+      - paragraph:
+        - text: If you try to create a new incident in the web app on a service where no one is on call, you will get an error message that the
+        - strong: Incident cannot be assigned
+        - text: . Similarly, any trigger events sent to an integration where no one is on call
+        - strong: will not trigger an incident
+        - text: .
+      - paragraph:
+        - text: You can also fill coverage gaps with other layers, as in
+        - link "follow-the-sun":
+          - /url: /incident-management/schedules/schedule-examples#example-8-follow-the-sun-schedule
+        - text: or
+        - link "weekend/weekday":
+          - /url: /incident-management/schedules/schedule-examples#example-10-weekendweekday-schedule
+        - text: schedules.
+      - heading "Restrict On-Call Duty to Specific Times of the Day#" [level=4]:
+        - link "Restrict On-Call Duty to Specific Times of the Day#":
+          - /url: "#restrict-on-call-duty-to-specific-times-of-the-day"
+      - paragraph: This option lets you restrict a schedule so that users are on call every day, but only for specific hours.
+      - list:
+        - listitem:
+          - text: Go to
+          - strong: Schedules
+          - strong: Schedules
+          - text: .
+        - listitem:
+          - text: Select a schedule and click
+          - strong: Edit this Schedule
+          - text: .
+        - listitem:
+          - text: Select the
+          - strong: Rotation type
+          - text: from the dropdown.
+        - listitem:
+          - text: Set the
+          - strong: Handoff time
+          - text: to the beginning of the shift via the time picker.
+        - listitem:
+          - text: Under
+          - strong: Restrict on-call shifts to specific times
+          - text: ", click"
+          - strong: Add Restrictions
+          - text: .
+      - figure "Add schedule restrictions":
+        - img "Add schedule restrictions"
+        - text: Add schedule restrictions
+      - list:
+        - listitem:
+          - text: In the modal window, select
+          - strong: Restrict on-call duty to specific times-of-the-day
+          - text: and enter
+          - strong: from
+          - text: and
+          - strong: to
+          - text: "values, or click :clock4: to use the time picker to select appropriate times."
+        - listitem:
+          - text: Click
+          - strong: Apply
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Save Changes
+          - text: .
+      - paragraph:
+        - strong: "Example:"
+        - text: "If you want users on this schedule to only be on call from 5:00 PM to 9:00 AM after business hours, select the following:"
+      - figure "Restricted to specific times of the day":
+        - img "Restricted to specific times of the day"
+        - text: Restricted to specific times of the day
+      - heading "Restrict On-Call Duty to Specific Times of the Week#" [level=4]:
+        - link "Restrict On-Call Duty to Specific Times of the Week#":
+          - /url: "#restrict-on-call-duty-to-specific-times-of-the-week"
+      - paragraph: For more fine-grained control, you can create individual restrictions for each day of the week.
+      - list:
+        - listitem:
+          - text: Go to
+          - strong: Schedules
+          - strong: Schedules
+          - text: .
+        - listitem:
+          - text: Select a schedule and click
+          - strong: Edit this Schedule
+          - text: .
+        - listitem:
+          - text: Select the checkbox
+          - strong: Restrict on-call shifts to specific times
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: Restrict on-call shifts to specific times
+          - text: ", click"
+          - strong: Add Restrictions
+          - text: .
+      - figure "Add schedule restrictions":
+        - img "Add schedule restrictions"
+        - text: Add schedule restrictions
+      - list:
+        - listitem:
+          - text: Use the dropdown and time picker to specify the
+          - strong: days
+          - text: and
+          - strong: times
+          - text: users should be on call.
+        - listitem:
+          - text: Click
+          - strong: Apply
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Save Changes
+          - text: .
+      - paragraph:
+        - strong: "Example:"
+        - text: "If you want after-hours coverage from 17:00 to 09:00 on weekdays, with continuous coverage over the weekend, input the following (the last day/time selections cover the weekend from Friday to Monday):"
+      - figure "Restricted to specific times and days of the week":
+        - img "Restricted to specific times and days of the week"
+        - text: Restricted to specific times and days of the week
+      - heading "Assign a Schedule to a Team via Escalation Policy#" [level=3]:
+        - link "Assign a Schedule to a Team via Escalation Policy#":
+          - /url: "#assign-a-schedule-to-a-team-via-escalation-policy"
+      - paragraph:
+        - text: Schedules can be associated with
+        - link "Teams":
+          - /url: /account-admin/teams
+        - text: via escalation policies. To assign a Team to your schedule,
+        - link "add your schedule to an escalation policy":
+          - /url: /incident-management/schedules/escalation-policies-and-schedules#connect-a-schedule-to-a-service-via-escalation-policy
+        - text: and then
+        - link "add that escalation policy to your Team":
+          - /url: /account-admin/teams#create-a-team
+        - text: .
+      - paragraph:
+        - text: You also have the option to associate a schedule with a Team when you
+        - emphasis: create
+        - text: "the schedule, but not while editing it. This accommodates the following use case:"
+      - paragraph:
+        - text: With
+        - link "Advanced Permissions":
+          - /url: /account-admin/advanced-permissions
+        - text: ", some users are only allowed to edit their Team's objects, such as schedules, services, and escalation policies. If one of these users wants to create a new schedule and put it inside their Team's escalation policy, they can only do so if that schedule is assigned to their team."
+      - heading "Schedules List#" [level=2]:
+        - link "Schedules List#":
+          - /url: "#schedules-list"
+      - paragraph:
+        - text: The schedules list provides an overview of every schedule, where you can see at a glance who is currently on call, what escalation policy the schedule uses, and upcoming shifts. You can filter all schedules by date range, Teams, and users, and easily search and compare schedules. The schedules list can be found in the web app under
+        - strong: Schedules
+        - strong: Schedules
+        - text: .
+      - heading "Parameters#" [level=3]:
+        - link "Parameters#":
+          - /url: "#parameters"
+      - heading "Date#" [level=4]:
+        - link "Date#":
+          - /url: "#date"
+      - paragraph: "To filter all schedules in the list by date, use the following options:"
+      - list:
+        - listitem:
+          - text: Click the
+          - strong: Time Period
+          - text: "dropdown to select one of the following:"
+          - strong: 1 Day
+          - text: ","
+          - strong: 4 Days
+          - text: ","
+          - strong: 1 Week
+          - text: ","
+          - strong: 2 Weeks
+          - text: ", or"
+          - strong: 30 Days
+          - text: .
+        - listitem:
+          - text: Click to move back an iteration of the selected time period, or click to move forward. For example, if you selected
+          - strong: 1 Week
+          - text: ", clicking moves you forward by one week."
+        - listitem:
+          - text: Click
+          - strong: Today
+          - text: to view all schedules from today's date.
+      - heading "Teams#" [level=4]:
+        - link "Teams#":
+          - /url: "#teams"
+      - paragraph:
+        - text: To filter by Team, click the
+        - strong: Teams
+        - text: dropdown and select from
+        - strong: All Teams
+        - text: ","
+        - strong: My Teams
+        - text: ", or search and select a specific Team."
+      - heading "User#" [level=4]:
+        - link "User#":
+          - /url: "#user"
+      - paragraph:
+        - text: To filter by user, click the
+        - strong: User
+        - text: dropdown and search for your preferred user. To remove the user filter, click to the right of the user's name.
+      - heading "Search#" [level=3]:
+        - link "Search#":
+          - /url: "#search"
+      - paragraph:
+        - text: To search for a specific schedule, enter the schedule's name in the
+        - strong: Search
+        - text: field and press Enter.
+      - heading "View Details#" [level=3]:
+        - link "View Details#":
+          - /url: "#view-details"
+      - list:
+        - listitem:
+          - strong: Schedules
+          - text: ": Click the schedule's name to view its full details."
+        - listitem:
+          - strong: On Call Now
+          - text: ": The user currently on call will be listed with a"
+          - strong: Now
+          - text: pill to the right of their name. Click the user's name to view their details.
+        - listitem:
+          - strong: Shifts
+          - text: ": Click a shift to view its full details or to"
+          - link "create an override":
+            - /url: /incident-management/schedules/edit-schedules#override-a-specific-schedule-shift
+          - text: .
+        - listitem:
+          - strong: Escalation Policies
+          - text: ": If the schedule has only one escalation policy, click the escalation policy name to view its details. If the schedule has more than one, click"
+          - strong: "[x] Escalation Policies"
+          - text: and select the escalation policy you would like to view from the modal.
+        - listitem:
+          - strong: Teams
+          - text: ": If a schedule has only one Team, click the Team name to view its details. If the schedule has more than one, click"
+          - strong: "[x] Teams"
+          - text: and select the Team you would like to view from the modal.
+      - heading "Actions#" [level=3]:
+        - link "Actions#":
+          - /url: "#actions"
+      - paragraph: "You may also take the following actions from this page:"
+      - list:
+        - listitem:
+          - link "Create a New Schedule":
+            - /url: "#create-a-schedule"
+        - listitem:
+          - link "Export a Schedule":
+            - /url: /incident-management/schedules/schedules-in-apps
+        - listitem:
+          - text: "Click to select from the following options:"
+          - list:
+            - listitem:
+              - link "Edit a Schedule":
+                - /url: /incident-management/schedules/edit-schedules
+            - listitem:
+              - link "Duplicate a Schedule":
+                - /url: /incident-management/schedules/edit-schedules#duplicate-a-schedule
+            - listitem:
+              - link "Schedule an Override":
+                - /url: /incident-management/schedules/edit-schedules#create-overrides
+            - listitem:
+              - link "Delete a Schedule":
+                - /url: "#delete-a-schedule"
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Create a Schedule":
+              - /url: "#create-a-schedule"
+          - listitem:
+            - link "Edit a Schedule":
+              - /url: "#edit-a-schedule"
+          - listitem:
+            - link "Delete a Schedule":
+              - /url: "#delete-a-schedule"
+          - listitem:
+            - link "Optional Schedule Components":
+              - /url: "#optional-schedule-components"
+          - listitem:
+            - link "Schedule Layers":
+              - /url: "#schedule-layers"
+          - listitem:
+            - link "Schedule Restrictions":
+              - /url: "#schedule-restrictions"
+          - listitem:
+            - link "Assign a Schedule to a Team via Escalation Policy":
+              - /url: "#assign-a-schedule-to-a-team-via-escalation-policy"
+          - listitem:
+            - link "Schedules List":
+              - /url: "#schedules-list"
+          - listitem:
+            - link "Parameters":
+              - /url: "#parameters"
+          - listitem:
+            - link "Search":
+              - /url: "#search"
+          - listitem:
+            - link "View Details":
+              - /url: "#view-details"
+          - listitem:
+            - link "Actions":
+              - /url: "#actions"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert
