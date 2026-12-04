@@ -17,7 +17,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
           <Logo tone="light" href="/dashboard" />
         </div>
         <p className="px-5 pb-5 text-[11px] font-medium uppercase tracking-[0.16em] text-white/30">
-          Local demo · Phase 1–2
+          Local demo · Phase 1–5
         </p>
 
         <SideNav />

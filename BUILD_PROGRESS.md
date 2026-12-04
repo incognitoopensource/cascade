@@ -1,6 +1,6 @@
 # BUILD PROGRESS — Cascade
 
-Updated: 2026-12-04 · Phase 1–4 complete, Phase 5 not started.
+Updated: 2026-12-04 · Phase 1–5 complete, Phase 6 not started.
 
 ## Phase 1 — Auth, Users & Teams ✅
 
@@ -158,11 +158,53 @@ Evidence: `evidence/phase4/STUDY.md` + two REA captures
   acknowledgement into the plan.
 - Level editing is add/remove only (no inline delay edit yet).
 
-## Phase 5–8 — Not started
+## Phase 5 — Incident lifecycle ✅
 
-Incident lifecycle → notifications → status page → integrations.
+Study: official lifecycle docs (`reopen-incidents`, `edit-incidents`, `required-fields-on-resolve`,
+plus the Phase 2 overview). Evidence: `evidence/phase5/STUDY.md`.
+
+| Item | Status | Notes |
+| --- | --- | --- |
+| Detail page | ✅ | description, timeline, assignment, details sidebar |
+| State machine | ✅ | TRIGGERED→ACKNOWLEDGED→RESOLVED→TRIGGERED; invalid moves rejected |
+| Acknowledge | ✅ | sets acknowledgedAt, claims assignment when unassigned |
+| Resolve | ✅ | sets resolvedAt, resolution time displayed |
+| Reopen | ✅ | restores triggered, clears resolution, increments reopenCount |
+| Assignment | ✅ | workspace members only; timeline entry |
+| Notes | ✅ | open and resolved incidents, timeline bubbles, 2,000 cap |
+| Timeline | ✅ | created/acked/resolved/reopened/assigned/note events |
+| RBAC | ✅ | viewers read-only; server-enforced |
+| Tests | ✅ | 5 new (40 total) |
+| Build + click-through | ✅ | see log |
+
+### Verification log (2026-12-04, final run)
+
+- `npx vitest run` → **40 passed / 10 files**.
+- `npm run build` → **passes**, 11 routes.
+- `node scripts/verify-ui.mjs` → **34/34 checks**, including acknowledge → resolve → reopen →
+  note on a freshly created incident, plus viewer read-only detail.
+- Screenshots: `evidence/phase1/verify-incident-detail.png`.
+
+### Evidence vs. inference (Phase 5)
+
+- SEEN: timeline records status changes and actions; notes work on open and resolved incidents
+  (limits 2,000 notes / 65,535 chars); reopen retains context, notes and history and notifies;
+  required fields on resolve are configurable; assignment/reassignment recorded in timeline.
+- INFERRED: our transition table; ack claims ownership; resolution time = resolved − created;
+  viewer read-only.
+- UNKNOWN: whether every configuration allows resolve-from-triggered (ours does); required-field
+  form; note edit/delete UI; snooze/merge; exact event taxonomy.
+
+### Known limitations
+
+- Incidents are not yet attached to escalation policies (policy preview is standalone).
+- No merge/snooze/required-fields form; notes cannot be edited or deleted yet.
+
+## Phase 6–8 — Not started
+
+Notifications → status page → integrations.
 
 ## Repo
 
-Commits: Phase 1 `e4e3e14`, UI fix `b1866ae`, Phase 2 `f5f0fb8`, Phase 3 `3e6b942`, Phase 4 pending commit.
+Commits: Phase 1 `e4e3e14`, UI fix `b1866ae`, Phase 2 `f5f0fb8`, Phase 3 `3e6b942`, Phase 4 `9fee6b7`, Phase 5 pending commit.
 Run gate before every commit: `npx tsc --noEmit && npx vitest run && npm run build` (+ `node scripts/verify-ui.mjs`).

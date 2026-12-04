@@ -96,17 +96,30 @@ export async function createIncident(userId: string, input: unknown) {
     _max: { number: true },
   });
 
-  return db.incident.create({
-    data: {
-      teamId: data.teamId,
-      number: (last._max.number ?? 0) + 1,
-      title: data.title,
-      description: data.description?.trim() ? data.description.trim() : null,
-      severity: data.severity,
-      urgency: data.urgency,
-      createdById: userId,
-    },
-    include: { team: { select: { name: true, slug: true } } },
+  return db.$transaction(async (tx) => {
+    const incident = await tx.incident.create({
+      data: {
+        teamId: data.teamId,
+        number: (last._max.number ?? 0) + 1,
+        title: data.title,
+        description: data.description?.trim() ? data.description.trim() : null,
+        severity: data.severity,
+        urgency: data.urgency,
+        createdById: userId,
+      },
+      include: { team: { select: { name: true, slug: true } } },
+    });
+
+    await tx.incidentEvent.create({
+      data: {
+        incidentId: incident.id,
+        actorId: userId,
+        type: "CREATED",
+        message: "Incident declared",
+      },
+    });
+
+    return incident;
   });
 }
 

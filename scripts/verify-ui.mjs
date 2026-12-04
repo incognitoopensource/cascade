@@ -133,6 +133,38 @@ try {
     (await page.locator(`text=${uniqueTitle}`).count()) > 0,
   );
 
+  // 4b2. Incident lifecycle
+  await page.click(`a:has-text("${uniqueTitle}")`);
+  await page.waitForURL(/dashboard\/incidents\/[a-z0-9]+/);
+  await page.waitForSelector("h1");
+  check("incident detail shows timeline", (await page.locator("text=Timeline").count()) > 0);
+  check(
+    "detail shows acknowledge/resolve actions",
+    (await page.locator('button:has-text("Acknowledge")').count()) > 0 &&
+      (await page.locator('button:has-text("Resolve")').count()) > 0,
+  );
+
+  await page.click('button:has-text("Acknowledge")');
+  await page.waitForSelector("text=Incident acknowledged.", { timeout: 15000 });
+  check("acknowledge succeeds", (await page.locator("text=Acknowledged").count()) > 0);
+
+  await page.click('button:has-text("Resolve")');
+  await page.waitForSelector("text=Incident resolved.", { timeout: 15000 });
+  check("resolve succeeds and shows resolution time", (await page.locator("text=Resolved in").count()) > 0);
+
+  await page.click('button:has-text("Reopen")');
+  await page.waitForSelector("text=Incident reopened.", { timeout: 15000 });
+  check("reopen returns incident to triggered", (await page.locator("text=Triggered").count()) > 0);
+
+  await page.fill("#note-message", "Verify note: dashboards look stable.");
+  await page.click('button:has-text("Add note")');
+  await page.waitForSelector("text=Note added.", { timeout: 15000 });
+  check(
+    "note appears in the timeline",
+    (await page.locator("text=Verify note: dashboards look stable.").count()) > 0,
+  );
+  await page.screenshot({ path: path.join(outDir, "verify-incident-detail.png") });
+
   // 4c. On-call
   await page.click('a:has-text("On-call")');
   await page.waitForURL("**/dashboard/on-call", { timeout: 15000 });
@@ -219,6 +251,21 @@ try {
   check(
     "viewer has no New policy button",
     (await viewer.locator('button:has-text("New policy")').count()) === 0,
+  );
+
+  // viewer sees a read-only incident
+  await viewer.goto(`${BASE}/dashboard/incidents`, { waitUntil: "load" });
+  await viewer.waitForSelector("h1");
+  await viewer.click('a:has-text("Public API latency above 2s at the edge")');
+  await viewer.waitForURL(/dashboard\/incidents\/[a-z0-9]+/);
+  await viewer.waitForSelector("h1");
+  check(
+    "viewer incident detail has no acknowledge button",
+    (await viewer.locator('button:has-text("Acknowledge")').count()) === 0,
+  );
+  check(
+    "viewer sees read-only incident notice",
+    (await viewer.locator("text=this incident is read-only").count()) > 0,
   );
 
   const anon = await browser.newContext();

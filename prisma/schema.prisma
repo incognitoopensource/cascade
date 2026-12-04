@@ -45,6 +45,8 @@ model User {
   invitesSent   Invite[]        @relation("InvitedBy")
   passwordResets PasswordReset[]
   createdIncidents Incident[]   @relation("CreatedIncidents")
+  assignedIncidents Incident[]  @relation("AssignedIncidents")
+  incidentEvents   IncidentEvent[]
   scheduleMembers  ScheduleMember[]
   overridesTaken   Override[]     @relation("OverrideUser")
   overridesCreated Override[]     @relation("OverrideCreatedBy")
@@ -128,11 +130,17 @@ model Incident {
   urgency     IncidentUrgency  @default(HIGH)
   teamId      String
   createdById String
+  assigneeId  String?
+  acknowledgedAt DateTime?
+  resolvedAt  DateTime?
+  reopenCount Int              @default(0)
   createdAt   DateTime         @default(now())
   updatedAt   DateTime         @updatedAt
 
   team      Team @relation(fields: [teamId], references: [id], onDelete: Cascade)
   createdBy User @relation("CreatedIncidents", fields: [createdById], references: [id], onDelete: Cascade)
+  assignee  User? @relation("AssignedIncidents", fields: [assigneeId], references: [id], onDelete: SetNull)
+  events    IncidentEvent[]
 
   @@unique([teamId, number])
   @@index([teamId, status])
@@ -214,4 +222,18 @@ model EscalationRule {
   user     User?            @relation(fields: [userId], references: [id], onDelete: SetNull)
 
   @@unique([policyId, position])
+}
+
+model IncidentEvent {
+  id         String   @id @default(cuid())
+  incidentId String
+  actorId    String?
+  type       String
+  message    String?
+  createdAt  DateTime @default(now())
+
+  incident Incident @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+  actor    User?    @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([incidentId, createdAt])
 }

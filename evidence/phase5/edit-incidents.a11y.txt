@@ -1,0 +1,1167 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Incidents Edit Incidents
+      - heading "Edit Incidents" [level=1]
+      - paragraph: Merge, snooze, add Notes to incidents and more.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/incidents/edit-incidents.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: "When an incident triggers, there are a number of manual actions you may want to take, depending on your workflow or the specifics of the situation:"
+      - list:
+        - listitem:
+          - link "Merge Incidents":
+            - /url: "#merge-incidents"
+        - listitem:
+          - link "Snooze an Incident":
+            - /url: "#snooze-an-incident"
+        - listitem:
+          - link "Edit Incident Title":
+            - /url: "#edit-incident-title"
+        - listitem:
+          - link "Edit Incident Priority":
+            - /url: "#edit-incident-priority"
+        - listitem:
+          - link "Edit Incident Urgency":
+            - /url: "#edit-incident-urgency"
+        - listitem:
+          - link "Reassign an Incident's Service":
+            - /url: "#reassign-an-incidents-service"
+        - listitem:
+          - link "Edit Incident Duration":
+            - /url: "#edit-incident-duration"
+        - listitem:
+          - link "Add a Note to an Incident":
+            - /url: "#add-a-note-to-an-incident"
+      - heading "Merge Incidents#" [level=2]:
+        - link "Merge Incidents#":
+          - /url: "#merge-incidents"
+      - paragraph: Merging multiple incidents into a single incident streamlines the notification and resolution process. Merging incidents also consolidates alert information into a single incident, helping responders identify an issue's root cause and impact.
+      - paragraph: Resolved Incidents
+      - paragraph:
+        - text: The target incident must be
+        - strong: open
+        - text: . You
+        - emphasis: cannot
+        - text: merge incidents into a resolved incident.
+      - paragraph: "There are three places to merge incidents in the web app:"
+      - list:
+        - listitem:
+          - link "On the Incidents Page":
+            - /url: "#on-the-incidents-page"
+        - listitem:
+          - link "On an Incident's Details Page":
+            - /url: "#on-an-incidents-details-page"
+        - listitem:
+          - link "On a Service's Details Page":
+            - /url: "#on-a-services-details-page"
+      - heading "On the Incidents Page#" [level=3]:
+        - link "On the Incidents Page#":
+          - /url: "#on-the-incidents-page"
+      - list:
+        - listitem:
+          - text: On the
+          - strong: Incidents
+          - text: page, select the
+          - strong: checkboxes
+          - text: next to the incidents you want to merge.
+        - listitem:
+          - text: Click
+          - strong: Merge Incidents
+          - text: .
+        - listitem:
+          - text: In the modal, select the incident you want to group the alerts under. In the
+          - strong: Select the incident to merge into
+          - text: field, sort incidents by
+          - strong: Selected Incidents
+          - text: ","
+          - strong: Assigned to me
+          - text: ", or"
+          - strong: Assigned to my team
+          - text: .
+        - listitem:
+          - emphasis: (Optional)
+          - text: Update the
+          - strong: Incident Title
+          - text: if a different title would better describe the issue.
+        - listitem:
+          - text: Click
+          - strong: Merge incidents and [X] Alerts
+          - text: .
+      - figure "Merge Incidents and 2 Alerts":
+        - img "A screenshot of the PagerDuty web app showing a prompt to merge incidents and 2 alerts"
+        - text: Merge Incidents and 2 Alerts
+      - paragraph:
+        - text: The incident dashboard shows the merged incident. Select the incident to view alerts from all merged incidents under the
+        - strong: Alerts
+        - text: section.
+      - figure "Merged incident":
+        - img "A screenshot of the PagerDuty web app showing a merged incident"
+        - text: Merged incident
+      - figure "Merged alerts":
+        - img "A screenshot of the PagerDuty web app showing merged alerts"
+        - text: Merged alerts
+      - heading "On an Incident's Details Page#" [level=3]:
+        - link "On an Incident's Details Page#":
+          - /url: "#on-an-incidents-details-page"
+      - list:
+        - listitem: Select an incident to view its details page.
+        - listitem:
+          - text: Click
+          - strong: More
+          - strong: Merge with Another Incident
+          - text: .
+        - listitem:
+          - text: Enter an
+          - strong: incident number
+          - text: and click
+          - strong: Find Incident
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Merge Incident and [X] Alerts
+          - text: .
+      - figure "Merge incidents on the details page":
+        - img "A screenshot of the PagerDuty web app showing how to merge incidents on the details page"
+        - text: Merge incidents on the details page
+      - heading "On a Service's Details Page#" [level=3]:
+        - link "On a Service's Details Page#":
+          - /url: "#on-a-services-details-page"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: .
+        - listitem: Select the service to view its details page.
+        - listitem:
+          - text: Select the
+          - strong: checkboxes
+          - text: next to the incidents you want to merge.
+        - listitem:
+          - text: Click
+          - strong: Merge Incidents
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Merge Incidents
+          - text: modal, select the radio button of the incident you want to merge into.
+        - listitem:
+          - text: Click
+          - strong: Merge
+          - text: . The remaining selected incidents are resolved after the merge is complete.
+      - figure "Merge incidents on the service details page":
+        - img "Merge incidents on the service details page"
+        - text: Merge incidents on the service details page
+      - list:
+        - listitem:
+          - text: On the Open Incidents screen, tap (iOS) / (Android) in the top right and tap
+          - strong: Select Incidents
+          - text: .
+        - listitem:
+          - text: Select the radio buttons to the left of the incidents you want to merge, then tap
+          - strong: Change (X)
+          - strong: Merge X incidents
+          - text: (iOS)
+          - emphasis: or
+          - strong: Merge
+          - text: (Android).
+        - listitem:
+          - text: Select the
+          - strong: incident
+          - text: you want to merge into. A confirmation dialog appears at the bottom of the screen indicating the incidents have been merged.
+      - paragraph: Alert Maximum
+      - paragraph: An incident cannot have more than 1,000 alerts. You cannot merge incidents if their combined total exceeds 1,000 alerts.
+      - heading "Merge Behavior#" [level=3]:
+        - link "Merge Behavior#":
+          - /url: "#merge-behavior"
+      - list:
+        - listitem:
+          - text: When you merge multiple incidents, alerts are consolidated into the target incident. The other selected incidents are resolved with the resolution reason listed as
+          - strong: Merged
+          - text: ", and reference the target incident."
+      - figure "Merged incidents":
+        - img "A screenshot of the PagerDuty web app showing merged incidents"
+        - text: Merged incidents
+      - list:
+        - listitem:
+          - text: The deduplication key (
+          - strong: Alert Key
+          - text: ) does not change, but moves so that it is under a single incident with other deduplication keys.
+        - listitem: If you are using a bidirectional integration such as the Slack integration, merged incidents appear as resolved and reference the new target incident where all alerts are aggregated.
+      - figure "Merged incident in Slack":
+        - img "A screenshot of the Slack user interface showing a merged incident"
+        - text: Merged incident in Slack
+      - list:
+        - listitem:
+          - text: Responders from source incidents are not merged into the target incident. The target incident's responders are preserved, and all alerts are assigned to them. You can view these users in the
+          - strong: Timeline
+          - text: tab on the incident's details page.
+        - listitem:
+          - text: Subscribers from source incidents are not merged into the target incident. They must be
+          - link "re-added":
+            - /url: /incident-management/services/business-services/subscription#subscribe-to-incidents
+          - text: to the target incident.
+      - heading "Move Alerts to Another Incident#" [level=3]:
+        - link "Move Alerts to Another Incident#":
+          - /url: "#move-alerts-to-another-incident"
+      - paragraph: "If an alert is incorrectly merged, there are two ways to move it to a new or existing incident:"
+      - list:
+        - listitem:
+          - text: Navigate to an incident's details page and scroll to the
+          - strong: Alerts
+          - text: section.
+        - listitem:
+          - text: Select the
+          - strong: checkbox
+          - text: of the alert you want to move.
+        - listitem:
+          - text: In the
+          - strong: Move
+          - text: dropdown, select
+          - strong: Create new incident
+          - text: .
+      - figure "Move alerts on the Incidents page":
+        - img "A screenshot of the PagerDuty web app showing how to move alerts on the Incidents page"
+        - text: Move alerts on the Incidents page
+      - list:
+        - listitem:
+          - paragraph:
+            - emphasis: (Optional)
+            - text: Click
+            - strong: Edit Incident
+            - text: to edit the incident details.
+        - listitem:
+          - paragraph:
+            - text: Click
+            - strong: Create Incident
+            - text: .
+        - listitem:
+          - paragraph: Navigate to an incident's details page.
+        - listitem:
+          - paragraph:
+            - text: In the
+            - strong: Alerts
+            - text: section, click an alert's
+            - strong: Summary
+            - text: to navigate to its details page.
+        - listitem:
+          - paragraph:
+            - text: Click
+            - strong: Move to Another Incident
+            - text: .
+      - figure "Move alert to another incident":
+        - img "A screenshot of the PagerDuty web app showing how to move an alert to another incident"
+        - text: Move alert to another incident
+      - list:
+        - listitem:
+          - text: Enter an
+          - strong: incident number
+          - text: and click
+          - strong: Find Incident
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Move Alert
+          - text: .
+      - heading "Merged Incidents and Webhooks#" [level=3]:
+        - link "Merged Incidents and Webhooks#":
+          - /url: "#merged-incidents-and-webhooks"
+      - paragraph:
+        - text: If you have configured
+        - link "webhooks":
+          - /url: /integrations/webhooks
+        - text: ", merging alerts into another incident sends a webhook for the source incident with a"
+        - code: resolve_reason
+        - text: of
+        - code: merged
+        - text: .
+      - paragraph: Webhooks continue to update the target incident, but all incidents merged into it are marked as resolved.
+      - paragraph: Webhook updates are only sent for services with open incidents. For example, if you merge an incident from Service A into an incident on Service B, updates are sent only on Service B webhooks.
+      - paragraph:
+        - text: For incidents that were resolved when they merged into a target incident, resolve webhooks trigger if configured. These incidents contain a reference to the target incident. In the webhook body, the
+        - code: resolve_reason
+        - text: object provides detailed information about the target incident and indicates that the
+        - code: type
+        - text: is
+        - code: merge_resolve_reason
+        - text: .
+      - heading "Snooze an Incident#" [level=2]:
+        - link "Snooze an Incident#":
+          - /url: "#snooze-an-incident"
+      - paragraph:
+        - text: "Responders can use the snooze feature to prevent an acknowledged incident from escalating while they are working on the issue. You can snooze an incident for the following intervals:"
+        - strong: 1 hour
+        - text: ","
+        - strong: 4 hours
+        - text: ","
+        - strong: 8 hours
+        - text: ","
+        - strong: 24 hours
+        - text: ", or"
+        - strong: Other
+        - text: . If you choose
+        - strong: Other
+        - text: ", the maximum length is 168 hours (one week)."
+      - paragraph:
+        - text: Snooze is only available for acknowledged incidents. If you do not resolve the incident before the snooze timer expires, the incident returns to a triggered state and notifies you again according to your notification rules. If a different user has come on call since the incident was triggered — for example, due to a rotation on a
+        - link "schedule":
+          - /url: /incident-management/schedules/schedule-basics
+        - text: — both users are notified.
+      - paragraph: The incident log captures all snooze actions taken on an incident.
+      - list:
+        - listitem:
+          - strong: Acknowledge
+          - text: the incident.
+          - strong: Snooze
+          - text: replaces the
+          - strong: Acknowledge
+          - text: button.
+        - listitem:
+          - text: Select
+          - strong: Snooze
+          - text: and choose the length of time you want to snooze the incident.
+      - figure "Snooze an incident":
+        - img "A screenshot of the PagerDuty web app showing how to snooze an incident"
+        - text: Snooze an incident
+      - paragraph: Add an Escalation Policy as a Responder
+      - paragraph:
+        - text: If you
+        - link "add responders":
+          - /url: /incident-management/incidents/add-responders#add-responders-to-an-incident
+        - text: to an incident and select an escalation policy, snoozing does not prevent the incident from escalating.
+      - paragraph:
+        - text: If you select
+        - strong: Other
+        - text: ", you can set a custom snooze time, snooze until a time tomorrow, or base your snooze on a service's"
+        - link "support hours":
+          - /url: /incident-management/services/configurable-service-settings#step-one-configure-urgencies-on-a-service
+        - text: .
+      - figure "Snooze an incident":
+        - img "A screenshot of the PagerDuty web app showing snooze duration options"
+        - text: Snooze an incident
+      - list:
+        - listitem:
+          - strong: Acknowledge
+          - text: the incident.
+          - strong: Snooze
+          - text: replaces the
+          - strong: Acknowledge
+          - text: button.
+        - listitem:
+          - text: Select
+          - strong: Snooze
+          - text: "and choose the length of time:"
+          - list:
+            - listitem:
+              - strong: 1 hour
+            - listitem:
+              - strong: 4 hours
+            - listitem:
+              - strong: 24 hours
+            - listitem:
+              - strong: for
+            - listitem:
+              - strong: until
+      - figure "Snooze an incident in the mobile app":
+        - img "A screenshot of the PagerDuty mobile app showing the snooze duration options"
+        - text: Snooze an incident in the mobile app
+      - heading "Reassign a Snoozed Incident#" [level=3]:
+        - link "Reassign a Snoozed Incident#":
+          - /url: "#reassign-a-snoozed-incident"
+      - paragraph:
+        - link "Reassigning":
+          - /url: /incident-management/incidents/reassign-incidents
+        - text: a snoozed incident cancels the snooze timer. The
+        - link "acknowledgement timeout":
+          - /url: /incident-management/services/configurable-service-settings#acknowledgement-timeout
+        - text: resets to the triggering service's default value.
+      - heading "Acknowledge a Snoozed Incident#" [level=3]:
+        - link "Acknowledge a Snoozed Incident#":
+          - /url: "#acknowledge-a-snoozed-incident"
+      - paragraph:
+        - text: If another user acknowledges a snoozed incident, the incident exits the snoozed state and the
+        - link "acknowledgement timeout":
+          - /url: /incident-management/services/configurable-service-settings#acknowledgement-timeout
+        - text: resets.
+      - heading "Auto-Resolution and Snooze#" [level=3]:
+        - link "Auto-Resolution and Snooze#":
+          - /url: "#auto-resolution-and-snooze"
+      - paragraph:
+        - text: You can configure services to automatically resolve an incident after a predetermined period of time — this is called
+        - link "auto-resolution":
+          - /url: /incident-management/services/configurable-service-settings#auto-resolution
+        - text: . If an incident is snoozed past the time when auto-resolution would have resolved it (for example, auto-resolution is set to six hours but the incident is snoozed for 12 hours), the incident remains snoozed and does not automatically resolve. When the incident returns to an acknowledged or triggered state, the auto-resolution timer resets.
+      - heading "Edit Incident Title#" [level=2]:
+        - link "Edit Incident Title#":
+          - /url: "#edit-incident-title"
+      - paragraph: You can change an incident's title as it progresses or as the underlying issue becomes clearer.
+      - list:
+        - listitem:
+          - paragraph:
+            - text: Select an incident's
+            - strong: Title
+            - text: to navigate to its details page.
+        - listitem:
+          - paragraph:
+            - text: Click
+            - strong: Edit
+            - text: to the right of the incident's title.
+        - listitem:
+          - paragraph: Update the title.
+        - listitem:
+          - paragraph:
+            - text: Click
+            - strong: Save
+            - text: .
+        - listitem:
+          - paragraph: Select an incident to navigate to its details page.
+        - listitem:
+          - paragraph:
+            - text: With the
+            - strong: Triage
+            - text: tab selected, tap
+            - strong: Edit Title
+            - text: .
+        - listitem:
+          - paragraph: Enter a new title.
+        - listitem:
+          - paragraph:
+            - text: Tap
+            - strong: Save
+            - text: .
+      - heading "Edit Incident Priority#" [level=2]:
+        - link "Edit Incident Priority#":
+          - /url: "#edit-incident-priority"
+      - paragraph:
+        - text: Incident priority indicates an incident's relative importance (for example, P-1, P-2). You can adjust an incident's priority if its impact grows or shrinks during the course of response. Refer to
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority#prioritize-an-incident
+        - text: for more information.
+      - heading "Edit Incident Urgency#" [level=2]:
+        - link "Edit Incident Urgency#":
+          - /url: "#edit-incident-urgency"
+      - paragraph:
+        - text: If it becomes clear during the course of an incident that the
+        - link "urgency":
+          - /url: /incident-management/services/configurable-service-settings#notification-urgency
+        - text: should change, you can edit it.
+      - list:
+        - listitem:
+          - text: Select an incident's
+          - strong: Title
+          - text: to navigate to its details page.
+        - listitem:
+          - text: Click the
+          - strong: Urgency
+          - text: dropdown and select
+          - strong: High
+          - text: or
+          - strong: Low
+          - text: .
+      - figure "Edit incident urgency":
+        - img "A screenshot of the PagerDuty web app showing how to edit incident urgency"
+        - text: Edit incident urgency
+      - list:
+        - listitem: Select an incident to navigate to its details page.
+        - listitem:
+          - text: With the
+          - strong: Triage
+          - text: tab selected, tap
+          - strong: Change to Low/High Urgency
+          - text: .
+        - listitem:
+          - text: Confirm your selection by tapping
+          - strong: Change Urgency
+          - text: .
+      - paragraph: Editing Urgency on Unacknowledged Incidents
+      - paragraph:
+        - text: If you acknowledge an incident and change its urgency from low to high, it returns to an
+        - link "unacknowledged":
+          - /url: /incident-management/incidents/overview#unacknowledge-an-incident
+        - text: state. Escalation then continues, notifying responders using their high-urgency notification rules.
+      - heading "Reassign an Incident's Service#" [level=2]:
+        - link "Reassign an Incident's Service#":
+          - /url: "#reassign-an-incidents-service"
+      - paragraph: "Every PagerDuty incident has the following:"
+      - list:
+        - listitem:
+          - strong: Main Service
+          - text: ": The technical service the incident is assigned to. You can change an incident's main service by reassigning it to a different service."
+        - listitem:
+          - strong: Impacted Services
+          - text: ": Services included in an incident's alert grouping. You cannot manually change or reassign these services."
+      - figure "An incident's main service and impacted services":
+        - img "A screenshot of the PagerDuty web app showing an incident's main service and impacted services"
+        - text: An incident's main service and impacted services
+      - paragraph: "A service is automatically included as an impacted service when one of the following three actions occurs:"
+      - list:
+        - listitem:
+          - link "Merging incidents":
+            - /url: "#merge-incidents"
+          - text: that were created across multiple services into a single incident.
+        - listitem:
+          - link "Globally grouping alerts":
+            - /url: /ai-automation/aiops/noise-reduction/alert-grouping/global-alert-grouping
+          - text: across multiple services into a single incident.
+        - listitem: Reassigning an incident's service. To ensure alert grouping continues after reassignment across services, the alert group (including the alert key or deduplication key) does not change. The original service remains as an impacted service because alerts from the original service continue feeding into the incident.
+      - paragraph: Service Reassignment
+      - paragraph: "Consider the following when assigning an incident to a different service:"
+      - list:
+        - listitem: Acknowledged incidents return to a triggered state.
+        - listitem: If the new service uses a different escalation policy, the current incident's assignee is removed and replaced with the on-call responder from the new service.
+        - listitem:
+          - link "Incident Roles":
+            - /url: /incident-management/incidents/incident-roles
+          - text: ","
+          - link "Incident Tasks":
+            - /url: /incident-management/incidents/incident-tasks
+          - text: ","
+          - link "Custom Fields":
+            - /url: /incident-management/incidents/custom-fields-on-incidents
+          - text: ", and"
+          - link "Incident Workflows":
+            - /url: /ai-automation/automation/incident-workflows
+          - text: are not altered.
+        - listitem:
+          - text: After reassigning the incident, it continues to participate in
+          - link "Alert Grouping":
+            - /url: /ai-automation/aiops/noise-reduction/alert-grouping
+          - text: based on the originating service's alert grouping settings.
+        - listitem: A record of the reassignment appears in the incident's timeline, including the originating service and the user who made the change.
+      - paragraph:
+        - strong: Incident Details Page
+      - list:
+        - listitem:
+          - text: Navigate to the
+          - strong: Incidents
+          - text: page and click an incident's
+          - strong: title
+          - text: to view its details.
+        - listitem:
+          - text: In the
+          - strong: Main Service
+          - text: field, click .
+      - figure "Edit icon":
+        - img "A screenshot of the PagerDuty web app showing the edit icon next to the main service's name"
+        - text: Edit icon
+      - list:
+        - listitem:
+          - text: In the
+          - strong: Change Service
+          - text: modal, select a service from the dropdown.
+        - listitem:
+          - text: Click
+          - strong: Change Service
+          - text: .
+      - paragraph:
+        - strong: Operations Console
+      - paragraph: Availability
+      - paragraph:
+        - text: The
+        - link "Operations Console":
+          - /url: /ai-automation/aiops/operations-console
+        - text: is available with the
+        - link "PagerDuty AIOps":
+          - /url: /ai-automation/aiops
+        - text: add-on. To sign up for a trial of PagerDuty AIOps features, read
+        - link "PagerDuty AIOps Trials":
+          - /url: /ai-automation/aiops#pagerduty-aiops-trials
+        - text: .
+      - list:
+        - listitem:
+          - paragraph:
+            - text: Navigate to
+            - strong: Console
+            - text: (accounts not on PD Reliability Platform use
+            - strong: AIOps
+            - strong: Operations Console
+            - text: ).
+        - listitem:
+          - paragraph:
+            - text: Click the
+            - strong: Incident Title
+            - text: or
+            - strong: Alert
+            - text: to open the side panel.
+        - listitem:
+          - paragraph:
+            - text: In the
+            - strong: Main Service
+            - text: field, click
+            - strong: Edit
+            - text: to the right of the service's name.
+        - listitem:
+          - paragraph:
+            - text: In the modal, select a
+            - strong: different service
+            - text: from the dropdown.
+        - listitem:
+          - paragraph:
+            - text: Click
+            - strong: Change Service
+            - text: .
+        - listitem:
+          - paragraph:
+            - text: Navigate to
+            - strong: Incidents
+            - text: .
+        - listitem:
+          - paragraph:
+            - text: Tap an
+            - strong: incident
+            - text: to view its details page.
+        - listitem:
+          - paragraph:
+            - text: In the
+            - strong: Triage
+            - text: tab, scroll left in the incident actions carousel and tap
+            - strong: Change Service
+            - text: .
+        - listitem:
+          - paragraph:
+            - text: Tap a
+            - strong: service
+            - text: to select it from the
+            - strong: My Teams
+            - text: or
+            - strong: All
+            - text: tab. A confirmation modal appears.
+        - listitem:
+          - paragraph:
+            - text: Tap
+            - strong: Confirm
+            - text: to reassign the incident to the new service.
+      - paragraph: Prerequisites
+      - list:
+        - listitem:
+          - text: The
+          - link "Service Reassignment":
+            - /url: /integrations/servicenow-integration-guide/advanced-servicenow-configuration/sync-service-reassignment-with-servicenow
+          - text: feature is available with
+          - link "ServiceNow 8.2":
+            - /url: /integrations/servicenow-integration-guide
+          - text: .
+          - link "Upgrade to the latest version":
+            - /url: /integrations/servicenow-integration-guide/servicenow-integration-details#upgrade-to-servicenow-v8
+          - text: to realize the full feature value.
+        - listitem:
+          - text: To configure Service Reassignment, refer to
+          - link "Sync Service Reassignment with ServiceNow":
+            - /url: /integrations/servicenow-integration-guide/advanced-servicenow-configuration/sync-service-reassignment-with-servicenow
+          - text: .
+      - paragraph:
+        - text: With
+        - link "ServiceNow 8.2":
+          - /url: /integrations/servicenow-integration-guide
+        - text: ", the"
+        - link "Service Reassignment":
+          - /url: /integrations/servicenow-integration-guide/advanced-servicenow-configuration/sync-service-reassignment-with-servicenow
+        - text: feature enables bidirectional sync between ServiceNow and PagerDuty when incidents are reassigned to different Configuration Items (CIs) in ServiceNow or to different services in PagerDuty.
+      - paragraph: "To reassign in both systems, refer to the following documentation:"
+      - list:
+        - listitem:
+          - strong: ServiceNow
+          - text: ":"
+          - link "Associate CIs with Incident":
+            - /url: https://www.servicenow.com/docs/bundle/yokohama-it-service-management/page/product/incident-management/task/associate-cis-with-incident.html
+        - listitem:
+          - strong: PagerDuty
+          - text: ":"
+          - link "Reassign an Incident's Service":
+            - /url: /incident-management/incidents/edit-incidents#reassign-an-incidents-service
+      - paragraph: Service Reassignment Unavailability in Certain Integrations
+      - paragraph: Service reassignment is not available for Jira Cloud, Jira Server, or Zendesk integrations. If you reassign a linked PagerDuty incident to a different technical service, the incident remains linked to the issue or ticket, but synchronization rules tied to the original technical service no longer apply.
+      - heading "Edit Incident Duration#" [level=2]:
+        - link "Edit Incident Duration#":
+          - /url: "#edit-incident-duration"
+      - paragraph: Incident Status Requirement and Pricing Plan Availability
+      - paragraph: You can edit an incident's duration only once it is resolved. This feature is not available while an incident is triggered or acknowledged.
+      - paragraph:
+        - text: All pricing plans support editing resolved incident duration. You can view adjusted incident durations in
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - text: reports by adding the
+        - strong: User Defined Response Effort
+        - text: column to your table view. When you edit this value, it replaces the original
+        - strong: Response Effort
+        - text: value and is used for
+        - strong: Total response effort
+        - text: values in the
+        - link "Service Performance":
+          - /url: /incident-management/analytics/insights/service-performance
+        - text: ","
+        - link "Team":
+          - /url: /incident-management/analytics/insights/team
+        - text: ", and"
+        - link "Escalation Policy":
+          - /url: /incident-management/analytics/insights/escalation-policy-insights
+        - text: Insights reports.
+      - paragraph:
+        - text: PagerDuty tracks incident duration to calculate
+        - link "metrics":
+          - /url: /incident-management/analytics/insights
+        - text: such as
+        - strong: Response Effort
+        - text: and
+        - strong: MTTR
+        - text: (Mean Time To Resolve).
+      - paragraph:
+        - text: Sometimes, the actual effort spent on an incident differs from the total time it was open. To provide more accurate metrics in your
+        - link "Intelligent Dashboards":
+          - /url: /incident-management/analytics/dashboard
+        - text: ", you can adjust the incident duration to reflect the actual response effort required."
+      - paragraph: Note
+      - paragraph:
+        - text: The
+        - strong: User Defined Effort
+        - text: metric in the
+        - link "Incident Activity (Incidents List)":
+          - /url: /incident-management/analytics/insights/incident-activity#incidents-list
+        - text: report reflects adjusted incident duration times.
+      - list:
+        - listitem:
+          - text: On a resolved incident's details page, click under
+          - strong: Duration
+          - text: .
+      - figure "Edit incident duration":
+        - img "A screenshot of the PagerDuty web app showing how to edit an incident's duration"
+        - text: Edit incident duration
+      - list:
+        - listitem:
+          - text: In the
+          - strong: Update Incident Times
+          - text: modal, enter the
+          - strong: Actual effort
+          - text: "time in the following format:"
+          - code: xd xh xm
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Update Incident
+          - text: .
+      - figure "Update incident times":
+        - img "A screenshot of the PagerDuty web app showing how to update incident times"
+        - text: Update incident times
+      - paragraph: Edited Incident Durations in Insights Reports
+      - paragraph:
+        - text: The
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - text: feature calculates
+        - strong: Response Effort
+        - text: in the
+        - link "Service Performance":
+          - /url: /incident-management/analytics/insights/service-performance
+        - text: ","
+        - link "Team":
+          - /url: /incident-management/analytics/insights/team
+        - text: ", and"
+        - link "Escalation Policy":
+          - /url: /incident-management/analytics/insights/escalation-policy-insights
+        - text: reports using the edited incident duration, if it exists.
+      - paragraph:
+        - text: The
+        - link "Responder":
+          - /url: /incident-management/analytics/insights/responder
+        - text: report does not use edited incident durations, as response efforts are calculated based on responder activity rather than incident activity.
+      - heading "Add a Note to an Incident#" [level=2]:
+        - link "Add a Note to an Incident#":
+          - /url: "#add-a-note-to-an-incident"
+      - paragraph: Incident notes help responders resolve incidents faster by adding relevant information or links. Notes are useful for teams responding to active incidents and add helpful context for later reference. You can add notes to open and resolved incidents.
+      - paragraph: Incident Note Limitations
+      - text: "The following limitations apply to notes on both open and resolved incidents:"
+      - list:
+        - listitem: An incident can have up to 2,000 notes.
+        - listitem:
+          - text: Incident notes are limited to 65,535 single-byte characters. This typically equates to ~16,000 characters of
+          - link "UTF-8":
+            - /url: https://en.wikipedia.org/wiki/UTF-8
+          - text: encoded text.
+      - list:
+        - listitem:
+          - text: On the
+          - strong: Incidents
+          - text: page, select an incident's
+          - strong: Title
+          - text: to navigate to its details page.
+        - listitem:
+          - text: In the
+          - strong: Notes
+          - text: section on the right-hand side, enter a note in the text field and click
+          - strong: Add Note
+          - text: .
+        - listitem:
+          - text: To edit or delete a note, open the more actions
+          - strong: (…)
+          - text: menu next to the note.
+      - figure "Edit a note in the web app":
+        - img "A screenshot of the PagerDuty web app showing how to add a note to an incident"
+        - text: Edit a note in the web app
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Open Incidents
+          - text: or
+          - strong: Resolved Incidents
+          - text: select an incident to navigate to its details screen.
+        - listitem:
+          - text: On iOS, tap
+          - strong: More
+          - text: at the bottom of the screen and tap
+          - strong: Add Note
+          - text: . On Android, under the
+          - strong: Triage
+          - text: tab, tap
+          - strong: Add Note
+          - text: .
+      - figure "Add a note in the mobile app":
+        - img "A screenshot of the PagerDuty mobile app showing how to add a note to an incident"
+        - text: Add a note in the mobile app
+      - list:
+        - listitem:
+          - text: Enter the text for your note and tap
+          - strong: Post Note
+          - text: .
+      - paragraph:
+        - link "Incident Workflows":
+          - /url: /ai-automation/automation/incident-workflows
+        - text: "allow you to automate your incident response processes. The following workflow actions add incident notes:"
+      - list:
+        - listitem:
+          - link "Add Note to an Incident":
+            - /url: /workflow-actions/pagerduty-incident-management/add-note-to-an-incident
+        - listitem:
+          - link "Prompt to Add a Note to the Incident":
+            - /url: /workflow-actions/slack/prompt-to-add-a-note-to-the-incident
+          - text: (Slack)
+      - paragraph: Availability
+      - paragraph:
+        - text: Adding notes using Event Orchestration is available in
+        - link "Advanced Event Orchestration":
+          - /url: /ai-automation/aiops/event-orchestration/pricing-tiers#advanced-event-orchestration
+        - text: . Contact the
+        - link "Sales team":
+          - /url: https://www.pagerduty.com/contact-us/#contact-sales
+        - text: to change your pricing tier.
+      - paragraph:
+        - text: You can automate adding notes to incidents as part of
+        - link "Event Orchestration":
+          - /url: /ai-automation/aiops/event-orchestration
+        - text: . While
+        - link "configuring a Global or Service Orchestration Rule":
+          - /url: /ai-automation/aiops/event-orchestration#configure-a-global-or-service-orchestration-rule
+        - text: ", select the"
+        - strong: Incident Data
+        - text: tab and enter your desired text in the
+        - strong: Add incident note
+        - text: section.
+      - figure "Add a note using Event Orchestration":
+        - img "A screenshot of the PagerDuty web app showing how to add a note to an incident using Event Orchestration"
+        - text: Add a note using Event Orchestration
+      - paragraph:
+        - text: Notes added by Event Orchestration appear on an incident's details page under the
+        - strong: Notes
+        - text: section, with
+        - strong: An Orchestration Event Rule
+        - text: listed as the note's author.
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Merge Incidents":
+              - /url: "#merge-incidents"
+          - listitem:
+            - link "On the Incidents Page":
+              - /url: "#on-the-incidents-page"
+          - listitem:
+            - link "On an Incident's Details Page":
+              - /url: "#on-an-incidents-details-page"
+          - listitem:
+            - link "On a Service's Details Page":
+              - /url: "#on-a-services-details-page"
+          - listitem:
+            - link "Merge Behavior":
+              - /url: "#merge-behavior"
+          - listitem:
+            - link "Move Alerts to Another Incident":
+              - /url: "#move-alerts-to-another-incident"
+          - listitem:
+            - link "Merged Incidents and Webhooks":
+              - /url: "#merged-incidents-and-webhooks"
+          - listitem:
+            - link "Snooze an Incident":
+              - /url: "#snooze-an-incident"
+          - listitem:
+            - link "Reassign a Snoozed Incident":
+              - /url: "#reassign-a-snoozed-incident"
+          - listitem:
+            - link "Acknowledge a Snoozed Incident":
+              - /url: "#acknowledge-a-snoozed-incident"
+          - listitem:
+            - link "Auto-Resolution and Snooze":
+              - /url: "#auto-resolution-and-snooze"
+          - listitem:
+            - link "Edit Incident Title":
+              - /url: "#edit-incident-title"
+          - listitem:
+            - link "Edit Incident Priority":
+              - /url: "#edit-incident-priority"
+          - listitem:
+            - link "Edit Incident Urgency":
+              - /url: "#edit-incident-urgency"
+          - listitem:
+            - link "Reassign an Incident's Service":
+              - /url: "#reassign-an-incidents-service"
+          - listitem:
+            - link "Edit Incident Duration":
+              - /url: "#edit-incident-duration"
+          - listitem:
+            - link "Add a Note to an Incident":
+              - /url: "#add-a-note-to-an-incident"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

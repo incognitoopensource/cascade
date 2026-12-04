@@ -3,8 +3,8 @@
 **Calm command for messy incidents.** A PagerDuty-style incident management demo that runs
 entirely on your machine — no cloud accounts, no API keys, no external services.
 
-> Phase 1–4: local auth/users/teams, the incident feed, on-call schedules **and** escalation
-> policies. Notifications, status page and integrations arrive in later phases (see `BUILD_PROGRESS.md`).
+> Phase 1–5: local auth/users/teams, the incident feed, on-call schedules, escalation policies
+> **and** the incident lifecycle. Notifications, status page and integrations arrive later (see `BUILD_PROGRESS.md`).
 
 ## Why it is safe to run
 
@@ -37,7 +37,7 @@ Open http://localhost:3000 and sign in:
 
 Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam first).
 
-## What works (Phase 1–4)
+## What works (Phase 1–5)
 
 - Sign up (3-step wizard: account → workspace → review), sign in (email-first, two steps), sign out
 - Local password reset: generates a one-hour link that is shown in the UI
@@ -78,6 +78,16 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - Viewer role is read-only; server enforces every edit
 - Two seeded policies (one non-repeating, one repeating once)
 
+### Incident lifecycle (Phase 5)
+
+- Detail page per incident (`/dashboard/incidents/<id>`) with description, timeline and assignment
+- State machine: Triggered → Acknowledged → Resolved → Reopened (invalid moves rejected server-side)
+- Acknowledge claims ownership (assigns the responder when unassigned); Resolve records `resolvedAt`
+- Reopen restores Triggered, clears resolution, counts reopens
+- Assign to any workspace member; activity recorded in the timeline
+- Notes on open and resolved incidents; per-incident note count
+- Resolution time shown ("Resolved in 1h 12m"); Viewer role read-only
+
 ## Roles
 
 | Capability | Admin | Member | Responder | Viewer |
@@ -111,6 +121,7 @@ npm run db:reset   # wipe + reseed
 - `tests/incidents.test.ts` — listing scope, severity/status filters, search, creation numbering, viewer denial
 - `tests/oncall.test.ts` — schedule creation + zone conversion, rotation math/wrap, time-zone handling, override precedence, invalid input
 - `tests/escalation.test.ts` — policy/level ordering, next target after delay, max attempts, acknowledgement stop, invalid config
+- `tests/lifecycle.test.ts` — acknowledge, resolve + resolution time, reopen, assign, invalid transitions
 - `tests/http.test.ts` — Supertest: signup over HTTP sets an HttpOnly cookie
 
 Click-through verification: `npm run verify:ui` (drives the real UI with the Chromium bundled by REA).
@@ -125,9 +136,9 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 | --- | --- |
 | ![On-call](evidence/phase1/verify-oncall.png) | ![Schedule](evidence/phase1/verify-schedule.png) |
 
-| Escalation policies | Policy builder |
+| Incident detail | Escalation policies |
 | --- | --- |
-| ![Escalations](evidence/phase1/verify-escalations.png) | ![Policy](evidence/phase1/verify-escalation-detail.png) |
+| ![Incident detail](evidence/phase1/verify-incident-detail.png) | ![Escalations](evidence/phase1/verify-escalations.png) |
 
 | Viewer workspace (read-only) |
 | --- |
@@ -136,6 +147,7 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 ## Evidence
 
 - `evidence/phase1/` — REA captures of the public PagerDuty auth pages, `STUDY.md`.
+- `evidence/phase5/` — REA captures of reopen/edit/required-fields docs, `STUDY.md`.
 - `evidence/phase4/` — REA captures of the official escalation-policy docs, `STUDY.md`.
 - `evidence/phase3/` — REA captures of the official schedule docs (basics, examples,
   shift-based, my on-call shifts, edit schedules), `STUDY.md`.

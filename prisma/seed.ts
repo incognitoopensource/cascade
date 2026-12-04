@@ -285,6 +285,55 @@ async function main() {
     });
   }
 
+  const existingEvents = await db.incidentEvent.count();
+  if (existingEvents === 0) {
+    const incidentRows = await db.incident.findMany({ orderBy: { createdAt: "asc" } });
+    for (const incident of incidentRows) {
+      const owner =
+        incident.teamId === platform.id ? users["ada@cascade.dev"] : users["jonas@cascade.dev"];
+      await db.incidentEvent.create({
+        data: {
+          incidentId: incident.id,
+          actorId: incident.createdById,
+          type: "CREATED",
+          message: "Incident declared",
+          createdAt: incident.createdAt,
+        },
+      });
+
+      if (incident.status === "ACKNOWLEDGED" || incident.status === "RESOLVED") {
+        const ackAt = new Date(Math.min(incident.createdAt.getTime() + 10 * 60 * 1000, Date.now() - 60 * 1000));
+        await db.incident.update({
+          where: { id: incident.id },
+          data: { assigneeId: owner, acknowledgedAt: ackAt },
+        });
+        await db.incidentEvent.create({
+          data: {
+            incidentId: incident.id,
+            actorId: owner,
+            type: "ACKNOWLEDGED",
+            message: "Incident acknowledged",
+            createdAt: ackAt,
+          },
+        });
+      }
+
+      if (incident.status === "RESOLVED") {
+        const resolveAt = new Date(Math.min(incident.createdAt.getTime() + 90 * 60 * 1000, Date.now() - 30 * 1000));
+        await db.incident.update({ where: { id: incident.id }, data: { resolvedAt: resolveAt } });
+        await db.incidentEvent.create({
+          data: {
+            incidentId: incident.id,
+            actorId: owner,
+            type: "RESOLVED",
+            message: "Incident resolved",
+            createdAt: resolveAt,
+          },
+        });
+      }
+    }
+  }
+
   const existingPolicies = await db.escalationPolicy.count();
   if (existingPolicies === 0) {
     const platformSchedule = await db.schedule.findFirst({

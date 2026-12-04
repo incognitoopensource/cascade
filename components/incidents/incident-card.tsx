@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Avatar } from "@/components/ui/avatar";
 import { formatRelative } from "@/lib/format";
 import {
@@ -13,6 +14,7 @@ export function IncidentCard({
   incident,
 }: {
   incident: {
+    id: string;
     number: number;
     title: string;
     description: string | null;
@@ -42,7 +44,11 @@ export function IncidentCard({
         </div>
       </div>
 
-      <h3 className="mt-2.5 text-[15px] font-semibold leading-snug text-ink-900">{incident.title}</h3>
+      <h3 className="mt-2.5 text-[15px] font-semibold leading-snug text-ink-900">
+        <Link href={`/dashboard/incidents/${incident.id}`} className="hover:text-brand-600">
+          {incident.title}
+        </Link>
+      </h3>
       {incident.description ? (
         <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-relaxed text-ink-600/80">
           {incident.description}

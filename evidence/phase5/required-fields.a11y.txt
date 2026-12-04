@@ -1,0 +1,379 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Incidents Required Fields on Resolve
+      - heading "Required Fields on Resolve" [level=1]
+      - paragraph: Customize incident resolution forms to capture critical incident data, ensure consistency, and streamline post-incident analysis.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/incidents/required-fields-on-resolve.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: The Required Fields on Resolve feature allows you to tailor the incident resolution experience to your team's needs. By configuring which fields appear, adding custom options, and setting required fields, you can ensure every incident captures the most relevant and structured information. This streamlines the resolution process and guarantees consistent data collection for post-incident analysis and reporting.
+      - paragraph: "The Required Fields on Resolve feature includes:"
+      - list:
+        - listitem:
+          - text: Customized fields in the order you specify on the
+          - link "Incident Resolution Form":
+            - /url: "#configure-an-incident-resolution-form"
+        - listitem:
+          - text: Clearly marked required fields (
+          - strong: Enterprise for Incident Management plan only
+          - text: )
+        - listitem: Optional fields for additional context
+        - listitem: The standard resolution notes field
+      - paragraph: Required User Permissions
+      - paragraph: Global Admins and Account Owners can configure Incident Resolution Forms.
+      - paragraph: Supported Interfaces
+      - paragraph: "Required fields on resolution are supported in the web app, Slack, and mobile app only. They are not supported in the following cases, where the Incident Resolution Form does not appear and incidents resolve without required details being captured:"
+      - list:
+        - listitem: Resolving incidents via SMS or voice notifications.
+        - listitem: Manually resolving an incident's alerts from the Alerts section of the incident's details page. This resolves the underlying incident automatically, and you will not be prompted for required fields or a resolution note.
+      - heading "Configure an Incident Resolution Form#" [level=2]:
+        - link "Configure an Incident Resolution Form#":
+          - /url: "#configure-an-incident-resolution-form"
+      - paragraph: Prerequisites
+      - paragraph:
+        - text: You must first
+        - link "configure Incident Types":
+          - /url: /incident-management/incidents/incident-types#configure-incident-types
+        - text: with
+        - link "Custom Fields":
+          - /url: /incident-management/incidents/custom-fields-on-incidents#configure-custom-fields
+        - text: before configuring an Incident Resolution Form.
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: Incidents
+        - strong: Incident Types
+        - text: instead of
+        - strong: Configuration
+        - strong: Incident Response
+        - strong: Incident Types
+        - text: in the steps in this article.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Configuration
+          - strong: Incident Response
+          - strong: Incident Types
+          - text: .
+        - listitem:
+          - text: Select the
+          - strong: Forms
+          - text: tab.
+        - listitem:
+          - text: Click
+          - strong: Add Field
+          - text: to add fields to the resolve form.
+        - listitem:
+          - text: "Select the field(s) you want to add. Available fields include:"
+          - list:
+            - listitem: Fields specific to your incident type (for example, Root Cause, Customer Impact)
+            - listitem: Inherited fields from base types (for example, Environment URL)
+            - listitem: System fields (for example, Priority)
+        - listitem:
+          - emphasis: (Optional, Enterprise for Incident Management plans only)
+          - text: Select the
+          - strong: Required
+          - text: checkbox to make the field(s) required to resolve the incident.
+        - listitem:
+          - text: Click
+          - strong: Add Fields
+          - text: to confirm your selection.
+      - heading "Edit Field Order#" [level=2]:
+        - link "Edit Field Order#":
+          - /url: "#edit-field-order"
+      - paragraph: You can edit the order in which fields appear on your Incident Resolution Form.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Configuration
+          - strong: Incident Response
+          - strong: Incident Types
+          - text: .
+        - listitem:
+          - text: Select the
+          - strong: Forms
+          - text: tab.
+        - listitem: Click to the right of the field you want to move.
+        - listitem:
+          - text: Select
+          - strong: Move Up
+          - text: or
+          - strong: Move Down
+          - text: to arrange fields in your preferred order.
+      - paragraph: Tip
+      - paragraph: Position the most important fields at the top of the form.
+      - heading "Test Incident Resolution Form User Experience#" [level=2]:
+        - link "Test Incident Resolution Form User Experience#":
+          - /url: "#test-incident-resolution-form-user-experience"
+      - paragraph: "To preview the form:"
+      - list:
+        - listitem: Navigate to an open incident.
+        - listitem:
+          - text: Click
+          - strong: Resolve
+          - text: to preview how the form appears to end users.
+        - listitem: Verify that required fields are properly marked and that the field order meets your needs.
+      - paragraph: Notes
+      - list:
+        - listitem: Field visibility and requirements are configured in the PagerDuty web app. Keep those definitions up to date to ensure consistent behavior on mobile.
+        - listitem: The mobile experience mirrors the web app configuration.
+        - listitem: Any field marked with a red asterisk is required before an incident can be resolved.
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Configure an Incident Resolution Form":
+              - /url: "#configure-an-incident-resolution-form"
+          - listitem:
+            - link "Edit Field Order":
+              - /url: "#edit-field-order"
+          - listitem:
+            - link "Test Incident Resolution Form User Experience":
+              - /url: "#test-incident-resolution-form-user-experience"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert
