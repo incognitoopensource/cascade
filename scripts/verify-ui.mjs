@@ -9,6 +9,7 @@ import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
 const { chromium } = require("/opt/homebrew/lib/node_modules/rea-agents/node_modules/playwright-core");
 import fs from "node:fs";
+import { createHmac } from "node:crypto";
 import path from "node:path";
 
 const EXEC =
@@ -228,6 +229,48 @@ try {
     (await page.locator("li").filter({ hasText: "Enabled" }).count()) === 4,
   );
 
+  // 4f. Integrations
+  await page.click('a:has-text("Integrations")');
+  await page.waitForURL("**/dashboard/integrations", { timeout: 15000 });
+  await page.waitForSelector("h1");
+  check("integrations page lists seeded hook", (await page.locator("text=Monitoring webhook").count()) > 0);
+  await page.screenshot({ path: path.join(outDir, "verify-integrations.png") });
+
+  await page.click('a:has-text("Monitoring webhook")');
+  await page.waitForURL(/dashboard\/integrations\/[a-z0-9]+/);
+  await page.waitForSelector("h1");
+  const integrationId = page.url().split("/").pop();
+  check("integration shows its signed endpoint", (await page.locator("text=Webhook endpoint").count()) > 0);
+
+  // Real HTTP delivery with an HMAC signature (seed secret is known to the demo)
+  const httpBody = JSON.stringify({ title: "Verify HTTP alert", severity: "warning" });
+  const httpSig = createHmac("sha256", "cascade-demo-secret-monitoring").update(httpBody).digest("hex");
+  const httpResponse = await fetch(`${BASE}/api/integrations/${integrationId}`, {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-cascade-signature": `v1=${httpSig}` },
+    body: httpBody,
+  });
+  check("signed webhook returns 202", httpResponse.status === 202, `got ${httpResponse.status}`);
+
+  const badResponse = await fetch(`${BASE}/api/integrations/${integrationId}`, {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-cascade-signature": "v1=deadbeef" },
+    body: httpBody,
+  });
+  check("bad signature is rejected with 401", badResponse.status === 401, `got ${badResponse.status}`);
+
+  // In-UI signed test alert
+  await page.reload({ waitUntil: "load" });
+  await page.waitForSelector("h1");
+  check(
+    "event log shows accepted delivery",
+    (await page.locator("text=Verify HTTP alert").count()) > 0,
+  );
+  await page.click('button:has-text("Send signed alert")');
+  await page.waitForSelector("text=Signed alert accepted", { timeout: 15000 });
+  check("UI test alert maps to an incident", (await page.locator("text=Mapped to incident").count()) > 0);
+  await page.screenshot({ path: path.join(outDir, "verify-integration-detail.png") });
+
   // 5. Sign out
   await page.click('button:has-text("Sign out")');
   await page.waitForURL("**/login", { timeout: 10000 });
@@ -293,6 +336,14 @@ try {
   check(
     "viewer sees read-only incident notice",
     (await viewer.locator("text=this incident is read-only").count()) > 0,
+  );
+
+  // viewer cannot create integrations
+  await viewer.goto(`${BASE}/dashboard/integrations`, { waitUntil: "load" });
+  await viewer.waitForSelector("h1");
+  check(
+    "viewer has no New integration button",
+    (await viewer.locator('button:has-text("New integration")').count()) === 0,
   );
 
   const anon = await browser.newContext();

@@ -1,0 +1,367 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: API Reference
+    - list:
+      - listitem:
+        - link "Interactive API Reference":
+          - /url: /developer/api/reference
+      - listitem:
+        - link "API Concepts":
+          - /url: /developer/api-concepts
+      - listitem:
+        - link "API Changelog":
+          - /url: /developer/api-changelog
+      - listitem:
+        - link "Common Event Format (PD-CEF)":
+          - /url: /developer/api/pd-cef
+    - paragraph: Overview
+    - list:
+      - listitem:
+        - link "Introduction":
+          - /url: /developer/introduction
+    - paragraph: Tools & Libraries
+    - list:
+      - listitem:
+        - link "API Client Libraries":
+          - /url: /developer/api-client-libraries
+      - listitem:
+        - link "API Tools & Code Samples":
+          - /url: /developer/api-tools-and-code-samples
+      - listitem:
+        - link "PagerDuty On-Prem Agent":
+          - /url: /developer/on-premise-agents
+      - listitem:
+        - link "Retrieving Incident Details":
+          - /url: /developer/retrieve-incident-details
+    - paragraph: Build Apps & Integrations
+    - list:
+      - listitem:
+        - link "App Overview":
+          - /url: /developer/app-overview
+      - listitem:
+        - link "Private Apps":
+          - /url: /developer/private-apps
+      - listitem:
+        - link "Developer Account":
+          - /url: /developer/developer-account-faq
+      - listitem:
+        - link "Register an App":
+          - /url: /developer/register-an-app
+      - listitem:
+        - link "Events Integration Functionality":
+          - /url: /developer/events-integration-functionality
+      - listitem:
+        - link "OAuth Functionality":
+          - /url: /developer/oauth-functionality
+      - listitem:
+        - link "PagerDuty OpenID ID Token":
+          - /url: /developer/pagerduty-openid-token
+      - listitem:
+        - link "Publish an App":
+          - /url: /developer/publish-an-app
+      - listitem:
+        - link "Third-Party Tools":
+          - /url: /developer/build
+    - paragraph: REST API
+    - list:
+      - listitem:
+        - link "REST API Overview":
+          - /url: /developer/rest-api-overview
+      - listitem:
+        - link "Authentication":
+          - /url: /developer/authentication
+      - listitem:
+        - link "Versioning":
+          - /url: /developer/versioning
+      - listitem:
+        - link "Rate Limits":
+          - /url: /developer/rest-api-rate-limits
+      - listitem:
+        - link "Endpoints":
+          - /url: /developer/endpoints
+      - listitem:
+        - link "Types":
+          - /url: /developer/types
+      - listitem:
+        - link "Filtering":
+          - /url: /developer/filtering
+      - listitem:
+        - link "Sorting":
+          - /url: /developer/sorting
+      - listitem:
+        - link "Pagination":
+          - /url: /developer/pagination
+      - listitem:
+        - link "Resource Schemas":
+          - /url: /developer/resource-schemas
+      - listitem:
+        - link "Resource References":
+          - /url: /developer/resource-references
+      - listitem:
+        - link "Wrapped Entities":
+          - /url: /developer/wrapped-entities
+      - listitem:
+        - link "Includes":
+          - /url: /developer/includes
+      - listitem:
+        - link "Errors":
+          - /url: /developer/errors
+      - listitem:
+        - link "Incident Creation API":
+          - /url: /developer/incident-creation-api
+      - listitem:
+        - link "Global Event Rules API":
+          - /url: /developer/global-event-rules-api
+      - listitem:
+        - link "Audit Records API":
+          - /url: /developer/audit-records-api
+      - listitem:
+        - link "PagerDuty Condition Language (PCL)":
+          - /url: /developer/pcl-overview
+      - listitem:
+        - link "REST API IPs":
+          - /url: /developer/rest-api-ips
+      - listitem:
+        - link "Alert Grouping Settings API":
+          - /url: /developer/alert-grouping-settings-api-faq
+      - listitem:
+        - 'link "Schedules API: v2 → v3 Upgrade Guide"':
+          - /url: /developer/schedules-v2-to-v3-upgrade
+    - paragraph: Events API v2
+    - list:
+      - listitem:
+        - link "Events API v2 Overview":
+          - /url: /developer/events-api-v2-overview
+      - listitem:
+        - link "Sending an Alert Event":
+          - /url: /developer/send-alert-event
+      - listitem:
+        - link "Sending a Change Event":
+          - /url: /developer/send-change-event
+      - listitem:
+        - link "Custom Change Event Transformer":
+          - /url: /developer/custom-change-event-transformer
+      - listitem:
+        - link "Rate Limits":
+          - /url: /developer/events-api-rate-limits
+    - paragraph: Events API v1
+    - list:
+      - listitem:
+        - link "Events API v1 Overview":
+          - /url: /developer/events-api-v1-overview
+      - listitem:
+        - link "Send a v1 Event":
+          - /url: /developer/send-v1-event
+      - listitem:
+        - link "Custom Event Transformer":
+          - /url: /developer/custom-event-transformer
+    - paragraph: Webhooks
+    - list:
+      - listitem:
+        - link "Webhooks Overview":
+          - /url: /developer/webhooks-overview
+      - listitem:
+        - link "Behaviour":
+          - /url: /developer/webhook-behavior
+      - listitem:
+        - link "Mutual TLS":
+          - /url: /developer/mutual-tls
+      - listitem:
+        - link "Verifying Signatures":
+          - /url: /developer/verifying-webhook-signatures
+      - listitem:
+        - link "Public Certificates":
+          - /url: /developer/webhook-tls-certificates
+      - listitem:
+        - link "Overview - V2 Webhooks":
+          - /url: /developer/webhooks-v2-overview
+      - listitem:
+        - link "Overview - V1 Webhooks":
+          - /url: /developer/webhooks-v1-overview
+      - listitem:
+        - link "Webhook IPs":
+          - /url: /developer/webhook-ips
+      - listitem:
+        - link "Early Access Webhook Events":
+          - /url: /developer/early-access-webhooks
+    - paragraph: Legal
+    - list:
+      - listitem:
+        - link "Sample Code Disclaimer":
+          - /url: /developer/sample-code-disclaimer
+      - listitem:
+        - link "PagerDuty Developer Agreement":
+          - /url: /developer/pagerduty-developer-agreement
+    - paragraph: Best Practice Guides
+    - list:
+      - listitem:
+        - link "Open Source Projects":
+          - /url: /developer/open-source
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Developer
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Developer":
+          - /url: /developer
+        - text: Verifying Signatures
+      - heading "Verifying Signatures" [level=1]
+      - paragraph: Explains how to validate the HMAC-SHA256 X-PagerDuty-Signature header PagerDuty attaches to each v3 webhook payload delivery.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /developer/verifying-webhook-signatures.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: PagerDuty's
+        - link "v3 webhooks":
+          - /url: /developer/webhooks-overview
+        - text: are sent with a signature the destination server can use to verify that the event came from the PagerDuty platform and not a third party or malicious system. It is
+        - emphasis: strongly recommended
+        - text: that webhook consumers verify these signatures before processing each event.
+      - heading "Obtaining the Secret#" [level=2]:
+        - link "Obtaining the Secret#":
+          - /url: "#obtaining-the-secret"
+      - paragraph:
+        - text: When a webhook subscription is created, a strong unique secret is generated and provided in the response. This secret is used to sign webhook payloads sent as part of this subscription. The signature is then delivered along with each payload under the
+        - code: X-PagerDuty-Signature
+        - text: header.
+      - heading "The Signature#" [level=2]:
+        - link "The Signature#":
+          - /url: "#the-signature"
+      - paragraph:
+        - text: The
+        - code: X-PagerDuty-Signature
+        - text: header included with each webhook event delivery contains one or more signatures. Multiple signatures may be present to allow for a zero-downtime secret rotation.
+      - paragraph:
+        - text: The current signature version is
+        - code: v1
+        - text: and is computed as an
+        - link "HMAC":
+          - /url: https://en.wikipedia.org/wiki/HMAC
+        - text: of the payload body using a
+        - link "SHA-256":
+          - /url: https://en.wikipedia.org/wiki/SHA-2
+        - text: "hash function. This is performed for each signing secret and the results are concatenated using comma separation. An example signature is shown below:"
+      - code: "X-PagerDuty-Signature: v1=f03de6f61df6e454f3620c4d6aca17ad072d3f8bbb2760eac3b2ad391b5e8073, v1=130dcacb53a94d983a37cf2acba98e805a1c37185309ba56fdcccbcf00d6dd8b"
+      - paragraph: (Note that the actual header value is sent as a single string without any new lines.)
+      - heading "Verifying the Signature#" [level=2]:
+        - link "Verifying the Signature#":
+          - /url: "#verifying-the-signature"
+      - paragraph: A pseudo-algorithm to verify the signature of a webhook delivery is described below.
+      - paragraph:
+        - strong: Step 1
+        - text: ":"
+        - emphasis: Extract the signature(s) from the request
+      - list:
+        - listitem:
+          - text: Extract the signature string from the
+          - code: X-PagerDuty-Signature
+          - text: header on the request.
+        - listitem:
+          - text: Split the signatures which are separated by the
+          - code: ","
+          - text: character.
+        - listitem:
+          - text: Select only signatures which are version
+          - code: v1
+          - text: and remove the
+          - code: v1=
+          - text: prefix.
+      - paragraph:
+        - strong: Step 2
+        - text: ":"
+        - emphasis: Compute the expected valid signature
+      - paragraph: "Using the received JSON payload (entire request body):"
+      - list:
+        - listitem: Compute the SHA-256 HMAC using the shared secret as the key.
+        - listitem:
+          - text: Take the
+          - link "Base16":
+            - /url: https://en.wikipedia.org/wiki/Hexadecimal
+          - text: encoding of the result to obtain a value we can compare.
+      - paragraph:
+        - strong: Step 3
+        - text: ":"
+        - emphasis: Compare the signatures
+      - paragraph: Compare the expected signature obtained in Step 2 with the provided signatures from Step 1.
+      - paragraph: If at least one of the signatures matches, the webhook should be considered a trusted and authentic request from PagerDuty that can be processed by the server.
+      - blockquote:
+        - paragraph: "Note: When comparing signatures, be sure to use a constant-time string comparison to protect against timing attacks."
+      - blockquote:
+        - paragraph: Verifying PagerDuty webhook signatures requires the unaltered raw body of the request sent to you. Ensure that any frameworks or middleware you are using have not manipulated or formatted the request body.
+      - blockquote:
+        - paragraph: PagerDuty webhook payloads support unicode characters. If your implementation is converting the request body from string to bytes [or vice-versa], ensure that you are using the proper UTF-8 character encoding.
+      - heading "Examples of webhooks signing#" [level=2]:
+        - link "Examples of webhooks signing#":
+          - /url: "#examples-of-webhooks-signing"
+      - paragraph:
+        - strong: Python
+      - code: "import hmac import hashlib class PagerDutyVerifier: def __init__(self, key, version): self.key = key self.version = version def verify(self, payload, signatures): comparisons = [] byte_key = self.key.encode(\"ASCII\") signature = hmac.new(byte_key, payload.encode(), hashlib.sha256).hexdigest() signatureWithVersion = self.version + \"=\" + signature signatureList = signatures.split(\",\") for _signature in signatureList: comparisons.append(hmac.compare_digest(signatureWithVersion, _signature)) return any(comparisons) pagerdutyVerifier = PagerDutyVerifier(key, version) pagerdutyVerifier.verify(payload, signatures)"
+      - paragraph:
+        - strong: JavaScript
+      - code: "const crypto = require('crypto') module.exports = class PagerDutyVerifier { constructor(key, version) { this.key = key this.version = version } verify(payload, signatures) { var signature = crypto .createHmac('sha256', key) .update(payload) .digest('hex') var signatureWithVersion = version + \"=\" + signature var signatureList = signatures.split(\",\") if (signatureList.indexOf(signatureWithVersion) > -1 ) { return true } else { return false } } } var PagerDutyVerifier = require('./pagerduty_verifier.js') var verifier = new PagerDutyVerifier(key, version) verifier.verify(payload, signatures)"
+      - paragraph:
+        - strong: Go
+      - paragraph:
+        - text: Our go example can be found in our open-source
+        - link "go-pagerduty client library":
+          - /url: https://github.com/PagerDuty/go-pagerduty/blob/master/webhookv3/webhookv3.go
+        - text: which also comes with a
+        - link "sample webhook server":
+          - /url: https://github.com/PagerDuty/go-pagerduty/blob/master/examples/webhooks/webhook_server.go
+        - text: to test signature verification.
+      - heading "Developer Agreement" [level=2]
+      - paragraph:
+        - text: Your access to and use of the PagerDuty Developer Services is governed by the
+        - link "PagerDuty Developer Agreement":
+          - /url: /developer/pagerduty-developer-agreement
+        - text: .
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Obtaining the Secret":
+              - /url: "#obtaining-the-secret"
+          - listitem:
+            - link "The Signature":
+              - /url: "#the-signature"
+          - listitem:
+            - link "Verifying the Signature":
+              - /url: "#verifying-the-signature"
+          - listitem:
+            - link "Examples of webhooks signing":
+              - /url: "#examples-of-webhooks-signing"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

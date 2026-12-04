@@ -2,6 +2,7 @@ import { z } from "zod";
 import { ROLES } from "./roles";
 import { SEVERITIES, URGENCIES } from "./incident-meta";
 import { ROTATIONS } from "./schedule-meta";
+import { INTEGRATION_KINDS } from "./integration-meta";
 import { isValidTimeZone } from "./tz";
 import { ValidationError } from "./errors";
 
@@ -141,4 +142,10 @@ export const addRuleSchema = z.object({
     .min(0, "Delay cannot be negative.")
     .max(1440, "Delay must be 1440 minutes or fewer."),
   target: z.string().min(1, "Choose a target."),
+});
+
+export const createIntegrationSchema = z.object({
+  teamId: z.string().min(1, "Choose a workspace."),
+  name: z.string().trim().min(2, "Name must be at least 2 characters.").max(80, "Name is too long."),
+  kind: z.enum(INTEGRATION_KINDS),
 });

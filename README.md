@@ -3,8 +3,9 @@
 **Calm command for messy incidents.** A PagerDuty-style incident management demo that runs
 entirely on your machine — no cloud accounts, no API keys, no external services.
 
-> Phase 1–7: auth/users/teams, incident feed, on-call schedules, escalation policies, lifecycle,
-> local notifications **and** a public status page. Integrations arrive in Phase 8 (see `BUILD_PROGRESS.md`).
+> **All 8 phases complete.** Auth/users/teams, incident feed, on-call schedules, escalation
+> policies, incident lifecycle, local notifications, a public status page and inbound integrations —
+> all local, all in SQLite.
 
 ## Why it is safe to run
 
@@ -37,7 +38,7 @@ Open http://localhost:3000 and sign in:
 
 Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam first).
 
-## What works (Phase 1–7)
+## What works (all phases)
 
 - Sign up (3-step wizard: account → workspace → review), sign in (email-first, two steps), sign out
 - Local password reset: generates a one-hour link that is shown in the UI
@@ -106,6 +107,17 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - Local subscriptions (all services or one service), deduplicated, stored in SQLite
 - No branding customisation, Slack/webhook subscriptions or emails (local demo)
 
+### Integrations (Phase 8)
+
+- Webhook integrations get a **secret** and a signed endpoint: `POST /api/integrations/<id>`
+- HMAC-SHA256 **raw-body signature verification** (`X-Cascade-Signature: v1=<hex>`), constant-time,
+  multi-signature support
+- JSON alert parsing with severity mapping (critical/error/warning/info → SEV-1…SEV-5)
+- Accepted alerts become incidents in the integration's workspace; rejected ones are logged
+- Email integration mock: paste a subject/body and it is parsed into an incident
+- Event log with accepted/rejected reasons, integration health (healthy/failing/idle), test-send
+  forms, copyable endpoint + secret and a curl example
+
 ## Roles
 
 | Capability | Admin | Member | Responder | Viewer |
@@ -142,6 +154,7 @@ npm run db:reset   # wipe + reseed
 - `tests/lifecycle.test.ts` — acknowledge, resolve + resolution time, reopen, assign, invalid transitions
 - `tests/notifications.test.ts` — creation/delivery, retry backoff + failure, status/inbox/read, preferences, mock send
 - `tests/status.test.ts` — uptime math, state derivation, per-service timeline, subscriptions, session-free data
+- `tests/integrations.test.ts` — signed webhook + incident mapping, bad signatures, parsing, health, invalid payload/viewer denial
 - `tests/http.test.ts` — Supertest: signup over HTTP sets an HttpOnly cookie
 
 Click-through verification: `npm run verify:ui` (drives the real UI with the Chromium bundled by REA).
@@ -155,6 +168,10 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 | On-call schedules | Schedule detail |
 | --- | --- |
 | ![On-call](evidence/phase1/verify-oncall.png) | ![Schedule](evidence/phase1/verify-schedule.png) |
+
+| Integrations | Webhook detail |
+| --- | --- |
+| ![Integrations](evidence/phase1/verify-integrations.png) | ![Webhook](evidence/phase1/verify-integration-detail.png) |
 
 | Public status page |
 | --- |
@@ -175,6 +192,7 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 ## Evidence
 
 - `evidence/phase1/` — REA captures of the public PagerDuty auth pages, `STUDY.md`.
+- `evidence/phase8/` — REA captures of webhook docs (overview, signatures, behavior), `STUDY.md`.
 - `evidence/phase7/` — REA captures of status-page docs (overview, external page), `STUDY.md`.
 - `evidence/phase6/` — REA captures of notification docs (content/behavior, rules, troubleshooting), `STUDY.md`.
 - `evidence/phase5/` — REA captures of reopen/edit/required-fields docs, `STUDY.md`.

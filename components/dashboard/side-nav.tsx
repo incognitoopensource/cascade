@@ -9,11 +9,19 @@ const links = [
   { href: "/dashboard/on-call", label: "On-call" },
   { href: "/dashboard/escalations", label: "Escalation policies" },
   { href: "/dashboard/notifications", label: "Notifications" },
+  { href: "/dashboard/integrations", label: "Integrations" },
 ];
 
-const future = [{ label: "Integrations", phase: "Phase 8" }];
+const future: Array<{ label: string; phase: string }> = [];
 
 function NavIcon({ name }: { name: string }) {
+  if (name === "Integrations") {
+    return (
+      <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+        <path d="M9 7V4M15 7V4M7 7h10v5a5 5 0 01-10 0V7zM12 17v3" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    );
+  }
   if (name === "Notifications") {
     return (
       <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
@@ -83,9 +91,11 @@ export function SideNav() {
         );
       })}
 
-      <p className="px-3 pb-1 pt-6 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/25">
-        Coming next
-      </p>
+      {future.length > 0 ? (
+        <p className="px-3 pb-1 pt-6 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/25">
+          Coming next
+        </p>
+      ) : null}
       {future.map((item) => (
         <div
           key={item.label}

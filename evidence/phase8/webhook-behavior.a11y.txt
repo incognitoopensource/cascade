@@ -1,0 +1,534 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: API Reference
+    - list:
+      - listitem:
+        - link "Interactive API Reference":
+          - /url: /developer/api/reference
+      - listitem:
+        - link "API Concepts":
+          - /url: /developer/api-concepts
+      - listitem:
+        - link "API Changelog":
+          - /url: /developer/api-changelog
+      - listitem:
+        - link "Common Event Format (PD-CEF)":
+          - /url: /developer/api/pd-cef
+    - paragraph: Overview
+    - list:
+      - listitem:
+        - link "Introduction":
+          - /url: /developer/introduction
+    - paragraph: Tools & Libraries
+    - list:
+      - listitem:
+        - link "API Client Libraries":
+          - /url: /developer/api-client-libraries
+      - listitem:
+        - link "API Tools & Code Samples":
+          - /url: /developer/api-tools-and-code-samples
+      - listitem:
+        - link "PagerDuty On-Prem Agent":
+          - /url: /developer/on-premise-agents
+      - listitem:
+        - link "Retrieving Incident Details":
+          - /url: /developer/retrieve-incident-details
+    - paragraph: Build Apps & Integrations
+    - list:
+      - listitem:
+        - link "App Overview":
+          - /url: /developer/app-overview
+      - listitem:
+        - link "Private Apps":
+          - /url: /developer/private-apps
+      - listitem:
+        - link "Developer Account":
+          - /url: /developer/developer-account-faq
+      - listitem:
+        - link "Register an App":
+          - /url: /developer/register-an-app
+      - listitem:
+        - link "Events Integration Functionality":
+          - /url: /developer/events-integration-functionality
+      - listitem:
+        - link "OAuth Functionality":
+          - /url: /developer/oauth-functionality
+      - listitem:
+        - link "PagerDuty OpenID ID Token":
+          - /url: /developer/pagerduty-openid-token
+      - listitem:
+        - link "Publish an App":
+          - /url: /developer/publish-an-app
+      - listitem:
+        - link "Third-Party Tools":
+          - /url: /developer/build
+    - paragraph: REST API
+    - list:
+      - listitem:
+        - link "REST API Overview":
+          - /url: /developer/rest-api-overview
+      - listitem:
+        - link "Authentication":
+          - /url: /developer/authentication
+      - listitem:
+        - link "Versioning":
+          - /url: /developer/versioning
+      - listitem:
+        - link "Rate Limits":
+          - /url: /developer/rest-api-rate-limits
+      - listitem:
+        - link "Endpoints":
+          - /url: /developer/endpoints
+      - listitem:
+        - link "Types":
+          - /url: /developer/types
+      - listitem:
+        - link "Filtering":
+          - /url: /developer/filtering
+      - listitem:
+        - link "Sorting":
+          - /url: /developer/sorting
+      - listitem:
+        - link "Pagination":
+          - /url: /developer/pagination
+      - listitem:
+        - link "Resource Schemas":
+          - /url: /developer/resource-schemas
+      - listitem:
+        - link "Resource References":
+          - /url: /developer/resource-references
+      - listitem:
+        - link "Wrapped Entities":
+          - /url: /developer/wrapped-entities
+      - listitem:
+        - link "Includes":
+          - /url: /developer/includes
+      - listitem:
+        - link "Errors":
+          - /url: /developer/errors
+      - listitem:
+        - link "Incident Creation API":
+          - /url: /developer/incident-creation-api
+      - listitem:
+        - link "Global Event Rules API":
+          - /url: /developer/global-event-rules-api
+      - listitem:
+        - link "Audit Records API":
+          - /url: /developer/audit-records-api
+      - listitem:
+        - link "PagerDuty Condition Language (PCL)":
+          - /url: /developer/pcl-overview
+      - listitem:
+        - link "REST API IPs":
+          - /url: /developer/rest-api-ips
+      - listitem:
+        - link "Alert Grouping Settings API":
+          - /url: /developer/alert-grouping-settings-api-faq
+      - listitem:
+        - 'link "Schedules API: v2 → v3 Upgrade Guide"':
+          - /url: /developer/schedules-v2-to-v3-upgrade
+    - paragraph: Events API v2
+    - list:
+      - listitem:
+        - link "Events API v2 Overview":
+          - /url: /developer/events-api-v2-overview
+      - listitem:
+        - link "Sending an Alert Event":
+          - /url: /developer/send-alert-event
+      - listitem:
+        - link "Sending a Change Event":
+          - /url: /developer/send-change-event
+      - listitem:
+        - link "Custom Change Event Transformer":
+          - /url: /developer/custom-change-event-transformer
+      - listitem:
+        - link "Rate Limits":
+          - /url: /developer/events-api-rate-limits
+    - paragraph: Events API v1
+    - list:
+      - listitem:
+        - link "Events API v1 Overview":
+          - /url: /developer/events-api-v1-overview
+      - listitem:
+        - link "Send a v1 Event":
+          - /url: /developer/send-v1-event
+      - listitem:
+        - link "Custom Event Transformer":
+          - /url: /developer/custom-event-transformer
+    - paragraph: Webhooks
+    - list:
+      - listitem:
+        - link "Webhooks Overview":
+          - /url: /developer/webhooks-overview
+      - listitem:
+        - link "Behaviour":
+          - /url: /developer/webhook-behavior
+      - listitem:
+        - link "Mutual TLS":
+          - /url: /developer/mutual-tls
+      - listitem:
+        - link "Verifying Signatures":
+          - /url: /developer/verifying-webhook-signatures
+      - listitem:
+        - link "Public Certificates":
+          - /url: /developer/webhook-tls-certificates
+      - listitem:
+        - link "Overview - V2 Webhooks":
+          - /url: /developer/webhooks-v2-overview
+      - listitem:
+        - link "Overview - V1 Webhooks":
+          - /url: /developer/webhooks-v1-overview
+      - listitem:
+        - link "Webhook IPs":
+          - /url: /developer/webhook-ips
+      - listitem:
+        - link "Early Access Webhook Events":
+          - /url: /developer/early-access-webhooks
+    - paragraph: Legal
+    - list:
+      - listitem:
+        - link "Sample Code Disclaimer":
+          - /url: /developer/sample-code-disclaimer
+      - listitem:
+        - link "PagerDuty Developer Agreement":
+          - /url: /developer/pagerduty-developer-agreement
+    - paragraph: Best Practice Guides
+    - list:
+      - listitem:
+        - link "Open Source Projects":
+          - /url: /developer/open-source
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Developer
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Developer":
+          - /url: /developer
+        - text: Behaviour
+      - heading "Behaviour" [level=1]
+      - paragraph: Documents webhook delivery ports, response timeout windows, and the retry behavior PagerDuty uses for temporary failures.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /developer/webhook-behavior.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - blockquote:
+        - heading "Note#" [level=2]:
+          - link "Note#":
+            - /url: "#note"
+        - paragraph: Webhook behavior described on this page may change in the future. If you encounter unexpected behavior, please check this page for documentation updates.
+      - heading "Setting Up Webhooks#" [level=2]:
+        - link "Setting Up Webhooks#":
+          - /url: "#setting-up-webhooks"
+      - paragraph:
+        - link "See our Knowledge Base article":
+          - /url: /integrations/webhooks
+        - text: for information on setting up webhooks on your account. This article contains technical documentation on our webhook delivery behavior.
+      - heading "Ports and Connections#" [level=2]:
+        - link "Ports and Connections#":
+          - /url: "#ports-and-connections"
+      - paragraph: Webhooks can be sent to any publicly accessible web server, on any port, with or without encryption.
+      - heading "Webhook Ports#" [level=3]:
+        - link "Webhook Ports#":
+          - /url: "#webhook-ports"
+      - paragraph:
+        - text: If you specify
+        - code: http://
+        - text: in your Endpoint URL, we will initiate a standard HTTP connection on port 80. Likewise, entering
+        - code: https://
+        - text: means we will attempt to make a secure connection on port 443. To override the default port, add a colon (:) after the host address with the desired port number.
+      - paragraph:
+        - strong: "Example:"
+        - code: https://app.acmemonitoring.com:8443/pagerduty.php
+      - heading "Error Handling and Retries#" [level=2]:
+        - link "Error Handling and Retries#":
+          - /url: "#error-handling-and-retries"
+      - heading "Timeouts#" [level=3]:
+        - link "Timeouts#":
+          - /url: "#timeouts"
+      - paragraph: PagerDuty expects a 2xx response within 5 seconds for Generic Webhooks and within 16 seconds for webhooks generated from Custom Incident Actions.
+      - heading "Temporary Errors and Retries#" [level=3]:
+        - link "Temporary Errors and Retries#":
+          - /url: "#temporary-errors-and-retries"
+      - paragraph: "PagerDuty will retry sending a webhook in these cases:"
+      - list:
+        - listitem: No response / timeout
+        - listitem: 5XX (server error) response
+        - listitem: 429 (rate limit error) response
+        - listitem: Connection cannot be established (except for most TLS errors)
+        - listitem: TLS certificate expired errors
+        - listitem: DNS errors / host name cannot be resolved
+      - paragraph: Webhooks will be periodically retried for up to 48 hours. While attempting to retry a failing webhook, subsequent webhooks for this extension or subscription and resource ID will be queued for delivery. After 48 hours, the delivery will be considered a failure and the webhook will be dropped.
+      - heading "OAuth Authentication Retries#" [level=3]:
+        - link "OAuth Authentication Retries#":
+          - /url: "#oauth-authentication-retries"
+      - paragraph: "For webhooks using OAuth client authentication, additional retry behavior applies:"
+      - list:
+        - listitem:
+          - strong: Invalid OAuth Client
+          - text: ": If the OAuth client is deleted or invalid, the delivery is treated as a temporary error and retried normally"
+        - listitem:
+          - strong: 401 Unauthorized Response
+          - text: ": When a webhook receives a 401 response, PagerDuty automatically attempts to refresh the OAuth token and immediately retries the delivery"
+        - listitem:
+          - strong: Token Refresh Success
+          - text: ": If token refresh succeeds, the webhook is retried within the same delivery attempt"
+        - listitem:
+          - strong: Token Refresh Failure
+          - text: ": If token refresh fails (OAuth server unavailable, network issues), this is treated as a temporary error and follows normal retry timing"
+        - listitem:
+          - strong: Second 401 After Refresh
+          - text: ": If a webhook receives another 401 response after a successful token refresh, this is treated as a permanent error and the webhook is dropped without further retries"
+      - heading "Permanent Errors#" [level=3]:
+        - link "Permanent Errors#":
+          - /url: "#permanent-errors"
+      - paragraph:
+        - text: PagerDuty will drop a webhook
+        - emphasis: without
+        - text: "a retry in these non-transient cases:"
+      - list:
+        - listitem: 4XX response from the server (except for 429)
+        - listitem: TLS errors when establishing a connection (except for expired certificates)
+        - listitem: 401 response after successful OAuth token refresh (OAuth webhooks only)
+      - heading "Temporary Disablement#" [level=2]:
+        - link "Temporary Disablement#":
+          - /url: "#temporary-disablement"
+      - paragraph: After 3 consecutive webhooks are dropped due to delivery failure, whether from permanent errors or temporary errors that exhausted their retries, the extension or subscription will be disabled for 24 hours and any other webhooks in its queue will be dropped. While an extension or subscription is disabled, no new webhooks will be enqueued for delivery. These webhooks will be dropped.
+      - heading "Re-enable An Extension or Subscription#" [level=3]:
+        - link "Re-enable An Extension or Subscription#":
+          - /url: "#re-enable-an-extension-or-subscription"
+      - paragraph: When an extension is disabled, it will appear this way on a Service’s integrations tab (under Extensions) or on the Configuration > Extensions page in the PagerDuty web app and can be manually re-enabled there.
+      - paragraph:
+        - img "Screenshot of interface for Re-enabling webhook extensions in the PagerDuty web interface"
+      - paragraph: When a subscription is disabled, it will be tagged as "Needs Attention" on the webhooks dashboard. It can be easily re-enabled by clicking the "Enable" button on the subscription's settings page, or via the "Enable a webhook subscription" REST API endpoint.
+      - paragraph:
+        - img "Screenshot of interface for Re-enabling webhook subscriptions in the PagerDuty web interface"
+      - heading "Security#" [level=2]:
+        - link "Security#":
+          - /url: "#security"
+      - paragraph: PagerDuty supports multiple methods for securing your webhooks.
+      - heading "Mutual TLS Authentication (Recommended)#" [level=3]:
+        - link "Mutual TLS Authentication (Recommended)#":
+          - /url: "#mutual-tls-authentication-recommended"
+      - paragraph: We send a client TLS certificate with webhooks on request. You can use this to verify that the webhook was sent from PagerDuty. If you specify an HTTPS endpoint, we will also verify your server certificate before sending webhooks to that endpoint.
+      - paragraph:
+        - link "Learn how to secure PagerDuty's webhooks using TLS":
+          - /url: /developer/mutual-tls
+      - heading "OAuth Authentication#" [level=3]:
+        - link "OAuth Authentication#":
+          - /url: "#oauth-authentication"
+      - paragraph: PagerDuty supports OAuth 2.0 client credentials flow for webhook authentication. You can create OAuth clients and associate them with webhook subscriptions to automatically include OAuth bearer tokens in webhook requests.
+      - heading "Webhook Signature Validation#" [level=3]:
+        - link "Webhook Signature Validation#":
+          - /url: "#webhook-signature-validation"
+      - paragraph:
+        - text: PagerDuty's
+        - link "v3 webhooks":
+          - /url: /developer/webhooks-overview
+        - text: are sent with a signature the destination server can use to verify that the event came from the PagerDuty platform and not a third party or malicious system. It is
+        - emphasis: strongly recommended
+        - text: that webhook consumers verify these signatures before processing each event.
+      - paragraph:
+        - link "Learn how to verify a PagerDuty webhook signature":
+          - /url: /developer/verifying-webhook-signatures
+      - heading "IP Safelists#" [level=3]:
+        - link "IP Safelists#":
+          - /url: "#ip-safelists"
+      - paragraph:
+        - text: You can configure your network or server to only accept inbound connections from certain IP addresses. See our
+        - link "Webhook IPs page":
+          - /url: /developer/webhook-ips
+        - text: for information on obtaining the list of IPs webhooks may come from. (Previously called IP whitelisting,
+        - link "see why we changed the name here.":
+          - /url: https://twitter.com/secnerdette/status/898314208097427457
+        - text: )
+      - heading "Basic Authentication#" [level=3]:
+        - link "Basic Authentication#":
+          - /url: "#basic-authentication"
+      - paragraph:
+        - text: If your web server uses basic authentication, you can add the username and password to the URL before the host address. Special characters such as @ in the username or password should be percent-encoded. We recommend sending these requests over
+        - code: HTTPS
+        - text: to protect credentials in the URL.
+      - paragraph:
+        - strong: "Examples:"
+        - code: https://username:password@app.acmemonitoring.com
+        - code: https://username:long%20password@example.com
+      - heading "Ordering#" [level=2]:
+        - link "Ordering#":
+          - /url: "#ordering"
+      - paragraph: PagerDuty sends webhooks for a given extension and incident combination in the order that they were generated.
+      - heading "At-Least-Once Delivery#" [level=2]:
+        - link "At-Least-Once Delivery#":
+          - /url: "#at-least-once-delivery"
+      - paragraph: When a webhook endpoint is behaving as specified in this documentation, PagerDuty delivers webhooks at least once. This means that duplicate webhooks may be delivered to the target endpoint in certain circumstances.
+      - paragraph:
+        - text: Customers wishing to de-duplicate webhooks may do so by using the
+        - code: X-Webhook-Id
+        - text: header provided with each webhook request. The value of this header is unique to the webhook but is repeated for each delivery attempt, so it may be used to ignore subsequent delivery attempts after an initial success.
+      - heading "Batching#" [level=2]:
+        - link "Batching#":
+          - /url: "#batching"
+      - paragraph:
+        - text: PagerDuty does not currently send batches that contain more than one webhook. V1 and V2 webhook payloads contain a
+        - code: messages
+        - text: array, however, each event should only contain a single webhook event.
+        - link "V3 webhook payloads":
+          - /url: /developer/webhooks-overview
+        - text: will only ever contain a single webhook event by design.
+      - heading "Processing Webhooks#" [level=2]:
+        - link "Processing Webhooks#":
+          - /url: "#processing-webhooks"
+      - paragraph: "We recommend these best practices when processing webhooks:"
+      - list:
+        - listitem:
+          - text: Return a
+          - code: 202 Accepted
+          - text: once you receive a payload and then process the batch of webhooks. Asynchronous processing will help prevent the connection from timing out.
+        - listitem: Catch and handle errors when processing a webhook. This will isolate problems with a specific webhook and allow you to continue processing the rest of the batch.
+      - heading "Size Limit#" [level=2]:
+        - link "Size Limit#":
+          - /url: "#size-limit"
+      - paragraph: Webhook size is affected by a number of factors, including the size of the incoming event, the number of responders on an incident, the number of log entries for an incident, etc. PagerDuty guarantees delivery and ordering of webhooks up to 55 KB (56320 bytes) in size.
+      - paragraph:
+        - text: In the very rare case that a generated webhook is larger than 55 KB, PagerDuty will attempt to omit event details in the webhook to decrease its size. The fields affected by this omission are present on the first
+        - code: log_entry
+        - text: in the
+        - code: channel
+        - text: "object:"
+        - code: details
+        - text: ","
+        - code: cef_details.details
+        - text: ", and"
+        - code: body
+        - text: . The
+        - code: body
+        - text: field is only present on events received by email, and the
+        - code: cef_details.details
+        - text: field is only present on
+        - link "PD-CEF":
+          - /url: /developer/api/pd-cef
+        - text: events.
+      - paragraph:
+        - text: When event details are omitted, this field is replaced with a message noting the omission. In addition,
+        - code: channel
+        - text: fields
+        - code: details_omitted
+        - text: ","
+        - code: cef_details.details_omitted
+        - text: ", and"
+        - code: body_omitted
+        - text: will be updated, as appropriate, from
+        - code: "false"
+        - text: to
+        - code: "true"
+        - text: to indicate which fields have been changed.
+      - paragraph: In the extremely rare case that omitting event details does not bring the webhook under 55 KB, but the webhook is still less than 256 KB, it will be delivered on a best-effort basis. This means that the webhook may not be delivered, or it may be delivered out of order.
+      - paragraph: All webhooks with a final size greater than 256 KB are always dropped.
+      - heading "Developer Agreement" [level=2]
+      - paragraph:
+        - text: Your access to and use of the PagerDuty Developer Services is governed by the
+        - link "PagerDuty Developer Agreement":
+          - /url: /developer/pagerduty-developer-agreement
+        - text: .
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Note":
+              - /url: "#note"
+          - listitem:
+            - link "Setting Up Webhooks":
+              - /url: "#setting-up-webhooks"
+          - listitem:
+            - link "Ports and Connections":
+              - /url: "#ports-and-connections"
+          - listitem:
+            - link "Webhook Ports":
+              - /url: "#webhook-ports"
+          - listitem:
+            - link "Error Handling and Retries":
+              - /url: "#error-handling-and-retries"
+          - listitem:
+            - link "Timeouts":
+              - /url: "#timeouts"
+          - listitem:
+            - link "Temporary Errors and Retries":
+              - /url: "#temporary-errors-and-retries"
+          - listitem:
+            - link "OAuth Authentication Retries":
+              - /url: "#oauth-authentication-retries"
+          - listitem:
+            - link "Permanent Errors":
+              - /url: "#permanent-errors"
+          - listitem:
+            - link "Temporary Disablement":
+              - /url: "#temporary-disablement"
+          - listitem:
+            - link "Re-enable An Extension or Subscription":
+              - /url: "#re-enable-an-extension-or-subscription"
+          - listitem:
+            - link "Security":
+              - /url: "#security"
+          - listitem:
+            - link "Mutual TLS Authentication (Recommended)":
+              - /url: "#mutual-tls-authentication-recommended"
+          - listitem:
+            - link "OAuth Authentication":
+              - /url: "#oauth-authentication"
+          - listitem:
+            - link "Webhook Signature Validation":
+              - /url: "#webhook-signature-validation"
+          - listitem:
+            - link "IP Safelists":
+              - /url: "#ip-safelists"
+          - listitem:
+            - link "Basic Authentication":
+              - /url: "#basic-authentication"
+          - listitem:
+            - link "Ordering":
+              - /url: "#ordering"
+          - listitem:
+            - link "At-Least-Once Delivery":
+              - /url: "#at-least-once-delivery"
+          - listitem:
+            - link "Batching":
+              - /url: "#batching"
+          - listitem:
+            - link "Processing Webhooks":
+              - /url: "#processing-webhooks"
+          - listitem:
+            - link "Size Limit":
+              - /url: "#size-limit"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

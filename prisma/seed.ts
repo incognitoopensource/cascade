@@ -402,6 +402,29 @@ async function main() {
     }
   }
 
+  const existingIntegrations = await db.integration.count();
+  if (existingIntegrations === 0) {
+    await db.integration.create({
+      data: {
+        teamId: platform.id,
+        name: "Monitoring webhook",
+        kind: "WEBHOOK",
+        secret: "cascade-demo-secret-monitoring",
+        createdById: users["ada@cascade.dev"],
+      },
+    });
+
+    await db.integration.create({
+      data: {
+        teamId: payments.id,
+        name: "Alert email",
+        kind: "EMAIL",
+        secret: "cascade-demo-secret-email",
+        createdById: users["jonas@cascade.dev"],
+      },
+    });
+  }
+
   const existingServices = await db.service.count();
   if (existingServices === 0) {
     const platformServices = [

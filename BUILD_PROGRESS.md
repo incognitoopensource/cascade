@@ -1,6 +1,6 @@
 # BUILD PROGRESS — Cascade
 
-Updated: 2026-12-04 · Phase 1–7 complete, Phase 8 not started.
+Updated: 2026-12-04 · All 8 phases complete.
 
 ## Phase 1 — Auth, Users & Teams ✅
 
@@ -283,6 +283,62 @@ Evidence: `evidence/phase7/STUDY.md`.
 
 - No separate status-page incident type or impact selection; no custom branding, Slack/webhook
   subscriptions, subscriber console or emails.
+
+## Phase 8 — Integrations ✅
+
+Study: official developer docs (`webhooks-overview`, `verifying-webhook-signatures`,
+`webhook-behavior`). Evidence: `evidence/phase8/STUDY.md`.
+
+| Item | Status | Notes |
+| --- | --- | --- |
+| Webhook integrations | ✅ | secret + endpoint `/api/integrations/<id>` |
+| Signature verification | ✅ | HMAC-SHA256 of raw body, `v1=` support, constant-time |
+| Alert parsing | ✅ | title/summary + severity/urgency mapping, validation |
+| Alert → incident | ✅ | created in the integration's workspace |
+| Email mock | ✅ | subject/body → incident |
+| Event log | ✅ | accepted / rejected with reasons, payload, incident link |
+| Health | ✅ | healthy / failing / idle |
+| RBAC | ✅ | viewers read-only; server-enforced |
+| Tests | ✅ | 5 new (55 total) |
+| Build + click-through | ✅ | see log |
+
+### Verification log (2026-12-04, final run)
+
+- `npx vitest run` → **55 passed / 13 files**.
+- `npm run build` → **passes**.
+- `node scripts/verify-ui.mjs` → **51/51 checks**, including:
+  - signed HTTP webhook returns **202**, bad signature returns **401**
+  - accepted event appears in the log; UI test alert maps to an incident
+  - viewer has no "New integration" button
+  - anonymous status page, subscriptions and all prior phases still green
+- Screenshots: `evidence/phase1/verify-integrations.png`,
+  `verify-integration-detail.png`.
+
+### Evidence vs. inference (Phase 8)
+
+- SEEN: webhook subscriptions deliver signed events; `X-PagerDuty-Signature` uses HMAC-SHA256 of
+  the raw body, comma-separated `v1=` signatures, constant-time comparison, raw-body requirement;
+  retries on timeout/5xx/429 up to 48h; 2xx expected within 5s.
+- INFERRED: inbound alert payload schema and severity mapping; alert→incident mapping; health
+  model; email parsing mock (official email-integration page was not found).
+- UNKNOWN: exact inbound payload contract, email parsing rules, retry backoff schedule, signing
+  secret rotation flow, rate limits/IP allowlists.
+
+### Known limitations
+
+- No delivery retries outbound (we are the receiver); no per-integration rate limiting.
+- Email parsing is a local mock (subject/body only).
+- Signature rotation not implemented; create a new integration to rotate.
+
+---
+
+## Project complete
+
+All eight phases built, tested and committed. Final gate: `npx tsc --noEmit`,
+`npx vitest run`, `npm run build`, `node scripts/verify-ui.mjs` — all green.
+
+Commits: `e4e3e14` (P1), `b1866ae` (UI fix), `f5f0fb8` (P2), `3e6b942` (P3), `9fee6b7` (P4),
+`1426167` (P5), `98d51f8` (P6), `4134d5f` (P7), Phase 8 pending commit.
 
 ## Phase 8 — Not started
 

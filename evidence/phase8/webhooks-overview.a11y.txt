@@ -1,0 +1,872 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: API Reference
+    - list:
+      - listitem:
+        - link "Interactive API Reference":
+          - /url: /developer/api/reference
+      - listitem:
+        - link "API Concepts":
+          - /url: /developer/api-concepts
+      - listitem:
+        - link "API Changelog":
+          - /url: /developer/api-changelog
+      - listitem:
+        - link "Common Event Format (PD-CEF)":
+          - /url: /developer/api/pd-cef
+    - paragraph: Overview
+    - list:
+      - listitem:
+        - link "Introduction":
+          - /url: /developer/introduction
+    - paragraph: Tools & Libraries
+    - list:
+      - listitem:
+        - link "API Client Libraries":
+          - /url: /developer/api-client-libraries
+      - listitem:
+        - link "API Tools & Code Samples":
+          - /url: /developer/api-tools-and-code-samples
+      - listitem:
+        - link "PagerDuty On-Prem Agent":
+          - /url: /developer/on-premise-agents
+      - listitem:
+        - link "Retrieving Incident Details":
+          - /url: /developer/retrieve-incident-details
+    - paragraph: Build Apps & Integrations
+    - list:
+      - listitem:
+        - link "App Overview":
+          - /url: /developer/app-overview
+      - listitem:
+        - link "Private Apps":
+          - /url: /developer/private-apps
+      - listitem:
+        - link "Developer Account":
+          - /url: /developer/developer-account-faq
+      - listitem:
+        - link "Register an App":
+          - /url: /developer/register-an-app
+      - listitem:
+        - link "Events Integration Functionality":
+          - /url: /developer/events-integration-functionality
+      - listitem:
+        - link "OAuth Functionality":
+          - /url: /developer/oauth-functionality
+      - listitem:
+        - link "PagerDuty OpenID ID Token":
+          - /url: /developer/pagerduty-openid-token
+      - listitem:
+        - link "Publish an App":
+          - /url: /developer/publish-an-app
+      - listitem:
+        - link "Third-Party Tools":
+          - /url: /developer/build
+    - paragraph: REST API
+    - list:
+      - listitem:
+        - link "REST API Overview":
+          - /url: /developer/rest-api-overview
+      - listitem:
+        - link "Authentication":
+          - /url: /developer/authentication
+      - listitem:
+        - link "Versioning":
+          - /url: /developer/versioning
+      - listitem:
+        - link "Rate Limits":
+          - /url: /developer/rest-api-rate-limits
+      - listitem:
+        - link "Endpoints":
+          - /url: /developer/endpoints
+      - listitem:
+        - link "Types":
+          - /url: /developer/types
+      - listitem:
+        - link "Filtering":
+          - /url: /developer/filtering
+      - listitem:
+        - link "Sorting":
+          - /url: /developer/sorting
+      - listitem:
+        - link "Pagination":
+          - /url: /developer/pagination
+      - listitem:
+        - link "Resource Schemas":
+          - /url: /developer/resource-schemas
+      - listitem:
+        - link "Resource References":
+          - /url: /developer/resource-references
+      - listitem:
+        - link "Wrapped Entities":
+          - /url: /developer/wrapped-entities
+      - listitem:
+        - link "Includes":
+          - /url: /developer/includes
+      - listitem:
+        - link "Errors":
+          - /url: /developer/errors
+      - listitem:
+        - link "Incident Creation API":
+          - /url: /developer/incident-creation-api
+      - listitem:
+        - link "Global Event Rules API":
+          - /url: /developer/global-event-rules-api
+      - listitem:
+        - link "Audit Records API":
+          - /url: /developer/audit-records-api
+      - listitem:
+        - link "PagerDuty Condition Language (PCL)":
+          - /url: /developer/pcl-overview
+      - listitem:
+        - link "REST API IPs":
+          - /url: /developer/rest-api-ips
+      - listitem:
+        - link "Alert Grouping Settings API":
+          - /url: /developer/alert-grouping-settings-api-faq
+      - listitem:
+        - 'link "Schedules API: v2 → v3 Upgrade Guide"':
+          - /url: /developer/schedules-v2-to-v3-upgrade
+    - paragraph: Events API v2
+    - list:
+      - listitem:
+        - link "Events API v2 Overview":
+          - /url: /developer/events-api-v2-overview
+      - listitem:
+        - link "Sending an Alert Event":
+          - /url: /developer/send-alert-event
+      - listitem:
+        - link "Sending a Change Event":
+          - /url: /developer/send-change-event
+      - listitem:
+        - link "Custom Change Event Transformer":
+          - /url: /developer/custom-change-event-transformer
+      - listitem:
+        - link "Rate Limits":
+          - /url: /developer/events-api-rate-limits
+    - paragraph: Events API v1
+    - list:
+      - listitem:
+        - link "Events API v1 Overview":
+          - /url: /developer/events-api-v1-overview
+      - listitem:
+        - link "Send a v1 Event":
+          - /url: /developer/send-v1-event
+      - listitem:
+        - link "Custom Event Transformer":
+          - /url: /developer/custom-event-transformer
+    - paragraph: Webhooks
+    - list:
+      - listitem:
+        - link "Webhooks Overview":
+          - /url: /developer/webhooks-overview
+      - listitem:
+        - link "Behaviour":
+          - /url: /developer/webhook-behavior
+      - listitem:
+        - link "Mutual TLS":
+          - /url: /developer/mutual-tls
+      - listitem:
+        - link "Verifying Signatures":
+          - /url: /developer/verifying-webhook-signatures
+      - listitem:
+        - link "Public Certificates":
+          - /url: /developer/webhook-tls-certificates
+      - listitem:
+        - link "Overview - V2 Webhooks":
+          - /url: /developer/webhooks-v2-overview
+      - listitem:
+        - link "Overview - V1 Webhooks":
+          - /url: /developer/webhooks-v1-overview
+      - listitem:
+        - link "Webhook IPs":
+          - /url: /developer/webhook-ips
+      - listitem:
+        - link "Early Access Webhook Events":
+          - /url: /developer/early-access-webhooks
+    - paragraph: Legal
+    - list:
+      - listitem:
+        - link "Sample Code Disclaimer":
+          - /url: /developer/sample-code-disclaimer
+      - listitem:
+        - link "PagerDuty Developer Agreement":
+          - /url: /developer/pagerduty-developer-agreement
+    - paragraph: Best Practice Guides
+    - list:
+      - listitem:
+        - link "Open Source Projects":
+          - /url: /developer/open-source
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Developer
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Developer":
+          - /url: /developer
+        - text: Webhooks Overview
+      - heading "Webhooks Overview" [level=1]
+      - paragraph: Introduces v3 webhook subscriptions, covering event type selection, delivery filtering, and the HTTP delivery method setup.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /developer/webhooks-overview.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: Our latest version of Webhooks is V3.
+      - paragraph: V3 webhooks provide the foundation for the future of PagerDuty webhooks. When compared with previous versions, they provide additional event types to signal changes to incident priorities and incident responders. They also provide additional filtering capabilities.
+      - paragraph:
+        - text: To get started with v3 webhooks, create a
+        - emphasis: webhook subscription
+        - text: using the
+        - link "Webhook Subscriptions API":
+          - /url: /developer/api/reference/rest/webhooks/create-webhook-subscription
+        - text: .
+      - blockquote:
+        - heading "Migrate to V3 Webhook Subscriptions#" [level=2]:
+          - link "Migrate to V3 Webhook Subscriptions#":
+            - /url: "#migrate-to-v3-webhook-subscriptions"
+        - paragraph:
+          - text: If you are currently using
+          - link "V1/V2 webhook extensions":
+            - /url: /integrations/webhooks
+          - text: and need to migrate them to V3 webhook subscriptions, please follow our
+          - link "migration guide":
+            - /url: /integrations/webhooks#migration-guide
+          - text: or use our
+          - link "migration script":
+            - /url: https://github.com/PagerDuty/public-support-scripts/tree/master/migrate_webhooks_to_v3
+          - text: (provided as is).
+        - paragraph: An end-of-life date for V2 webhooks has not been set. However, end-of-support for V2 webhooks began on October 31, 2022. This means existing integrations based on V2 webhooks will continue to work, however PagerDuty cannot accept any new feature requests or implement bug fixes.
+        - paragraph:
+          - text: V1 webhook extensions became unsupported on November 13, 2021 and lost functionality on October 31, 2022. Please see
+          - link "Webhook V1 Alternatives":
+            - /url: /integrations/webhooks
+          - text: for a list of affected integrations and alternative solutions.
+      - heading "Webhook Subscriptions#" [level=2]:
+        - link "Webhook Subscriptions#":
+          - /url: "#webhook-subscriptions"
+      - paragraph:
+        - text: V3 webhooks are configured by creating a
+        - emphasis: webhook subscription
+        - text: "which contains three main components:"
+      - list:
+        - listitem:
+          - text: The set of
+          - emphasis:
+            - link "outbound event types":
+              - /url: "#event-types"
+          - text: that are of interest
+        - listitem:
+          - text: A
+          - emphasis: filter
+          - text: or scope of the events to be delivered
+        - listitem:
+          - text: The
+          - emphasis: delivery method
+          - text: that should be used to send the matching events as a
+          - link "webhook":
+            - /url: "#webhook-payload"
+      - paragraph:
+        - strong: Sample Create Webhook Subscription Request
+      - code: "{ \"webhook_subscription\": { \"delivery_method\": { \"type\": \"http_delivery_method\", \"url\": \"https://example.com/receive_a_pagerduty_webhook\", \"custom_headers\": [ { \"name\": \"your-header-name\", \"value\": \"your-header-value\" } ] }, \"description\": \"Sends PagerDuty v3 webhook events somewhere interesting.\", \"events\": [ \"incident.acknowledged\", \"incident.annotated\", \"incident.delegated\", \"incident.escalated\", \"incident.priority_updated\", \"incident.reassigned\", \"incident.reopened\", \"incident.resolved\", \"incident.responder.added\", \"incident.responder.replied\", \"incident.status_update_published\", \"incident.triggered\", \"incident.unacknowledged\" ], \"filter\": { \"id\": \"P393ZNQ\", \"type\": \"service_reference\" }, \"type\": \"webhook_subscription\" } }"
+      - heading "Custom Headers#" [level=3]:
+        - link "Custom Headers#":
+          - /url: "#custom-headers"
+      - paragraph:
+        - text: The
+        - code: custom_headers
+        - text: of a webhook subscription define any optional headers that will be passed along with the payload to the destination URL. The header values are redacted in GET requests, but are not redacted on the webhook when delivered to the webhook's endpoint. All header names must be unique within a webhook subscription.
+      - heading "Events#" [level=3]:
+        - link "Events#":
+          - /url: "#events"
+      - paragraph:
+        - text: The
+        - code: events
+        - text: of a webhook subscription define which
+        - link "event types":
+          - /url: "#event-types"
+        - text: will produce webhooks for the subscription. A subset of all event types may be provided if the destination is only interested in a limited set of events.
+      - heading "Filter#" [level=3]:
+        - link "Filter#":
+          - /url: "#filter"
+      - paragraph:
+        - text: The
+        - code: filter
+        - text: "of a webhook subscription determines which events will match and produce a webhook. There are currently three types of filters that can be applied to v3 webhooks:"
+        - code: service_reference
+        - text: ","
+        - code: team_reference
+        - text: and
+        - code: account_reference
+        - text: .
+      - paragraph: "In the case of incident events, the different filter types will only produce webhooks for the incidents that are associated with the filter object. For example: a webhook subscription with a service filter would produce webhooks for all incidents belonging to the specified service."
+      - heading "More Details#" [level=3]:
+        - link "More Details#":
+          - /url: "#more-details"
+      - paragraph:
+        - text: Please see the full
+        - link "Webhook Subscriptions API Reference":
+          - /url: /developer/api/reference/rest/webhooks/create-webhook-subscription
+        - text: for more details.
+      - heading "Webhook Payload#" [level=2]:
+        - link "Webhook Payload#":
+          - /url: "#webhook-payload"
+      - paragraph:
+        - text: V3 webhook payloads are based around the concept of
+        - link "outbound events":
+          - /url: "#event-types"
+        - text: . V3 webhooks provide a mechanism to deliver these events to your server or application.
+      - paragraph:
+        - text: Each webhook payload contains a single event object. This event object contains high-level information common to all outbound events. The inner
+        - code: event.data
+        - text: payload differs based on the
+        - code: event.event_type
+        - text: and contains detailed information about the change that occurred.
+      - table:
+        - rowgroup:
+          - row "Field Name Type Description":
+            - columnheader "Field Name"
+            - columnheader "Type"
+            - columnheader "Description"
+        - rowgroup:
+          - row "event Object The event that triggered the webhook.":
+            - cell "event":
+              - code: event
+            - cell "Object"
+            - cell "The event that triggered the webhook."
+          - row "event.id String The unique id of the event.":
+            - cell "event.id":
+              - code: event.id
+            - cell "String"
+            - cell "The unique id of the event."
+          - row "event.event_type String The type of the event. This usually provides a description of what happened (e.g. incident.priority_updated).":
+            - cell "event.event_type":
+              - code: event.event_type
+            - cell "String"
+            - cell "The type of the event. This usually provides a description of what happened (e.g. incident.priority_updated).":
+              - text: The type of the event. This usually provides a description of what happened (e.g.
+              - code: incident.priority_updated
+              - text: ).
+          - row "event.resource_type String The root resource type (leftmost part of the event_type) this event is about (currently incident, service or scribe). It can be different from the more specific data.type in the event payload.":
+            - cell "event.resource_type":
+              - code: event.resource_type
+            - cell "String"
+            - cell "The root resource type (leftmost part of the event_type) this event is about (currently incident, service or scribe). It can be different from the more specific data.type in the event payload.":
+              - text: The root resource type (leftmost part of the
+              - code: event_type
+              - text: ) this event is about (currently
+              - code: incident
+              - text: ","
+              - code: service
+              - text: or
+              - code: scribe
+              - text: ). It can be different from the more specific
+              - code: data.type
+              - text: in the event payload.
+          - row "event.occurred_at DateTime An ISO 8601 datetime indicating when the event occurred.":
+            - cell "event.occurred_at":
+              - code: event.occurred_at
+            - cell "DateTime"
+            - cell "An ISO 8601 datetime indicating when the event occurred."
+          - row "event.agent a Resource Reference or null Indicates who or what initiated the event. A null value might indicate an event triggered via automation rather than a specific person.":
+            - cell "event.agent":
+              - code: event.agent
+            - cell "a Resource Reference or null":
+              - text: a
+              - link "Resource Reference":
+                - /url: /developer/resource-references
+              - text: or
+              - code: "null"
+            - cell "Indicates who or what initiated the event. A null value might indicate an event triggered via automation rather than a specific person.":
+              - text: Indicates who or what initiated the event. A
+              - code: "null"
+              - text: value might indicate an event triggered via automation rather than a specific person.
+          - row "event.client Object or null Information about where the event was triggered.":
+            - cell "event.client":
+              - code: event.client
+            - cell "Object or null":
+              - text: Object or
+              - code: "null"
+            - cell "Information about where the event was triggered."
+          - row "event.data Object Data specific to the event_type that occurred.":
+            - cell "event.data":
+              - code: event.data
+            - cell "Object"
+            - cell "Data specific to the event_type that occurred.":
+              - text: Data specific to the
+              - code: event_type
+              - text: that occurred.
+      - paragraph:
+        - text: An example webhook payload for an
+        - code: incident.priority_updated
+        - text: event is shown below.
+      - code: "{ \"event\": { \"id\": \"5ac64822-4adc-4fda-ade0-410becf0de4f\", \"event_type\": \"incident.priority_updated\", \"resource_type\": \"incident\", \"occurred_at\": \"2020-10-02T18:45:22.169Z\", \"agent\": { \"html_url\": \"https://acme.pagerduty.com/users/PLH1HKV\", \"id\": \"PLH1HKV\", \"self\": \"https://api.pagerduty.com/users/PLH1HKV\", \"summary\": \"Tenex Engineer\", \"type\": \"user_reference\" }, \"client\": { \"name\": \"PagerDuty\" }, \"data\": { \"id\": \"PGR0VU2\", \"type\": \"incident\", \"self\": \"https://api.pagerduty.com/incidents/PGR0VU2\", \"html_url\": \"https://acme.pagerduty.com/incidents/PGR0VU2\", \"number\": 2, \"status\": \"triggered\", \"incident_key\": \"d3640fbd41094207a1c11e58e46b1662\", \"created_at\": \"2020-04-09T15:16:27Z\", \"reopened_at\": \"2020-10-02T18:45:22Z\", \"title\": \"A little bump in the road\", \"service\": { \"html_url\": \"https://acme.pagerduty.com/services/PF9KMXH\", \"id\": \"PF9KMXH\", \"self\": \"https://api.pagerduty.com/services/PF9KMXH\", \"summary\": \"API Service\", \"type\": \"service_reference\" }, \"assignees\": [ { \"html_url\": \"https://acme.pagerduty.com/users/PTUXL6G\", \"id\": \"PTUXL6G\", \"self\": \"https://api.pagerduty.com/users/PTUXL6G\", \"summary\": \"User 123\", \"type\": \"user_reference\" } ], \"escalation_policy\": { \"html_url\": \"https://acme.pagerduty.com/escalation_policies/PUS0KTE\", \"id\": \"PUS0KTE\", \"self\": \"https://api.pagerduty.com/escalation_policies/PUS0KTE\", \"summary\": \"Default\", \"type\": \"escalation_policy_reference\" }, \"teams\": [ { \"html_url\": \"https://acme.pagerduty.com/teams/PFCVPS0\", \"id\": \"PFCVPS0\", \"self\": \"https://api.pagerduty.com/teams/PFCVPS0\", \"summary\": \"Engineering\", \"type\": \"team_reference\" } ], \"priority\": { \"html_url\": \"https://acme.pagerduty.com/account/incident_priorities\", \"id\": \"PSO75BM\", \"self\": \"https://api.pagerduty.com/priorities/PSO75BM\", \"summary\": \"P1\", \"type\": \"priority_reference\" }, \"urgency\": \"high\", \"conference_bridge\": { \"conference_number\": \"+1 1234123412,,987654321#\", \"conference_url\": \"https://example.com\" }, \"resolve_reason\": null } } }"
+      - paragraph:
+        - text: An example webhook payload for a
+        - code: service.updated
+        - text: event is shown below.
+      - code: "{ \"event\": { \"id\": \"01BRB6ZP4M6T8ZG4X6BP63ZB9O\", \"event_type\": \"service.updated\", \"resource_type\": \"service\", \"occurred_at\": \"2021-03-02T13:35:11.682Z\", \"agent\": null, \"client\": null, \"data\": { \"html_url\": \"https://acme.pagerduty.com/services/PF9KMXH\", \"id\": \"PF9KMXH\", \"self\": \"https://api.pagerduty.com/services/PF9KMXH\", \"summary\": \"testing service updates\", \"alert_creation\": \"create_alerts_and_incidents\", \"teams\": [ { \"html_url\": \"https://acme.pagerduty.com/teams/PFCVPS0\", \"id\": \"PFCVPS0\", \"self\": \"https://api.pagerduty.com/teams/PFCVPS0\", \"summary\": \"Engineering\", \"type\": \"team_reference\" } ], \"type\": \"service\" } } }"
+      - heading "Event Types#" [level=2]:
+        - link "Event Types#":
+          - /url: "#event-types"
+      - paragraph:
+        - text: Outbound events are created when PagerDuty resources change in interesting ways. Each outbound event is usually associated with some other PagerDuty resource. For example, the
+        - code: incident.priority_updated
+        - text: event is generated whenever the priority of an incident is changed. The following event types are available to v3 webhooks. Additional event types may be added to this list over time.
+      - region "Scrollable table":
+        - table:
+          - rowgroup:
+            - row "Event Type data.type Description Scoped OAuth requires":
+              - columnheader "Event Type"
+              - columnheader "data.type":
+                - code: data.type
+              - columnheader "Description"
+              - columnheader "Scoped OAuth requires"
+          - rowgroup:
+            - row "incident.acknowledged incident Sent when an incident is acknowledged. incidents.read":
+              - cell "incident.acknowledged"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when an incident is acknowledged."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.annotated incident_note Sent when a note is added to an incident. incidents.read":
+              - cell "incident.annotated"
+              - cell "incident_note":
+                - code: incident_note
+              - cell "Sent when a note is added to an incident."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.conference_bridge.updated incident_conference_bridge Sent when an incident's conference bridge number and/or conference bridge url is updated. incidents.read":
+              - cell "incident.conference_bridge.updated"
+              - cell "incident_conference_bridge":
+                - code: incident_conference_bridge
+              - cell "Sent when an incident's conference bridge number and/or conference bridge url is updated."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.custom_field_values.updated incident_field_values Sent when an incident's custom fields values are updated. incidents.read":
+              - cell "incident.custom_field_values.updated"
+              - cell "incident_field_values":
+                - code: incident_field_values
+              - cell "Sent when an incident's custom fields values are updated."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.delegated incident Sent when an incident has been reassigned to another escalation policy. incidents.read":
+              - cell "incident.delegated"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when an incident has been reassigned to another escalation policy."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.escalated incident Sent when an incident has been escalated to another user in the same escalation level. incidents.read":
+              - cell "incident.escalated"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when an incident has been escalated to another user in the same escalation level."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.incident_type.changed incident Sent when an incident has changed it’s incident type. incidents.read":
+              - cell "incident.incident_type.changed"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when an incident has changed it’s incident type."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.priority_updated incident Sent when the priority of an incident has changed. incidents.read":
+              - cell "incident.priority_updated"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when the priority of an incident has changed."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.reassigned incident Sent when an incident has been reassigned to another user. incidents.read":
+              - cell "incident.reassigned"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when an incident has been reassigned to another user."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.reopened incident Sent when an incident is reopened. incidents.read":
+              - cell "incident.reopened"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when an incident is reopened."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.resolved incident Sent when an incident is resolved. incidents.read":
+              - cell "incident.resolved"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when an incident is resolved."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.responder.added incident_responder Sent when a responder has been added to an incident. incidents.read":
+              - cell "incident.responder.added"
+              - cell "incident_responder":
+                - code: incident_responder
+              - cell "Sent when a responder has been added to an incident."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.responder.replied incident_responder Sent when a responder replies to a request. incidents.read":
+              - cell "incident.responder.replied"
+              - cell "incident_responder":
+                - code: incident_responder
+              - cell "Sent when a responder replies to a request."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.role.assigned incident_role_assignment Sent when an incident role is assigned or unassigned. incidents.read":
+              - cell "incident.role.assigned"
+              - cell "incident_role_assignment":
+                - code: incident_role_assignment
+              - cell "Sent when an incident role is assigned or unassigned."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.service_updated incident Sent when the service of an incident has changed. incidents.read":
+              - cell "incident.service_updated"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when the service of an incident has changed."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.status_update_published incident_status_update Sent when a status update is added to an incident. incidents.read":
+              - cell "incident.status_update_published"
+              - cell "incident_status_update":
+                - code: incident_status_update
+              - cell "Sent when a status update is added to an incident."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.task.completed incident_task Sent when an incident task is completed. incidents.read":
+              - cell "incident.task.completed"
+              - cell "incident_task":
+                - code: incident_task
+              - cell "Sent when an incident task is completed."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.task.created incident_task Sent when an incident task is created. incidents.read":
+              - cell "incident.task.created"
+              - cell "incident_task":
+                - code: incident_task
+              - cell "Sent when an incident task is created."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.task.updated incident_task Sent when an incident task is updated. incidents.read":
+              - cell "incident.task.updated"
+              - cell "incident_task":
+                - code: incident_task
+              - cell "Sent when an incident task is updated."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.triggered incident Sent when an incident is newly created/triggered. incidents.read":
+              - cell "incident.triggered"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when an incident is newly created/triggered."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.unacknowledged incident Sent when an incident is unacknowledged. incidents.read":
+              - cell "incident.unacknowledged"
+              - cell "incident":
+                - code: incident
+              - cell "Sent when an incident is unacknowledged."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.action_invocation.created incident_action_invocation Sent when an incident action invocation is created. incidents.read":
+              - cell "incident.action_invocation.created"
+              - cell "incident_action_invocation":
+                - code: incident_action_invocation
+              - cell "Sent when an incident action invocation is created."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.action_invocation.terminated incident_action_invocation Sent when an incident action invocation is terminated. incidents.read":
+              - cell "incident.action_invocation.terminated"
+              - cell "incident_action_invocation":
+                - code: incident_action_invocation
+              - cell "Sent when an incident action invocation is terminated."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.action_invocation.updated incident_action_invocation Sent when an incident action invocation is updated. incidents.read":
+              - cell "incident.action_invocation.updated"
+              - cell "incident_action_invocation":
+                - code: incident_action_invocation
+              - cell "Sent when an incident action invocation is updated."
+              - cell "incidents.read":
+                - code: incidents.read
+            - row "incident.workflow.started incident_workflow_instance Sent when an incident workflow starts. incident_workflows.read":
+              - cell "incident.workflow.started"
+              - cell "incident_workflow_instance":
+                - code: incident_workflow_instance
+              - cell "Sent when an incident workflow starts."
+              - cell "incident_workflows.read":
+                - code: incident_workflows.read
+            - row "incident.workflow.completed incident_workflow_instance Sent when an incident workflow completes. incident_workflows.read":
+              - cell "incident.workflow.completed"
+              - cell "incident_workflow_instance":
+                - code: incident_workflow_instance
+              - cell "Sent when an incident workflow completes."
+              - cell "incident_workflows.read":
+                - code: incident_workflows.read
+            - row "scribe.summary.created scribe_summary Sent when Scribe Agent generates (or fails to generate) a meeting summary. Available only for account_reference webhooks. pd_advance.write":
+              - cell "scribe.summary.created"
+              - cell "scribe_summary":
+                - code: scribe_summary
+              - cell "Sent when Scribe Agent generates (or fails to generate) a meeting summary. Available only for account_reference webhooks.":
+                - text: Sent when Scribe Agent generates (or fails to generate) a meeting summary. Available only for
+                - code: account_reference
+                - text: webhooks.
+              - cell "pd_advance.write":
+                - code: pd_advance.write
+            - row "service.created service Sent when a service is created. services.read":
+              - cell "service.created"
+              - cell "service":
+                - code: service
+              - cell "Sent when a service is created."
+              - cell "services.read":
+                - code: services.read
+            - row "service.custom_field_values.updated service_field_values Sent when an service's custom fields values are updated. services.read":
+              - cell "service.custom_field_values.updated"
+              - cell "service_field_values":
+                - code: service_field_values
+              - cell "Sent when an service's custom fields values are updated."
+              - cell "services.read":
+                - code: services.read
+            - row "service.deleted service Sent when a service is deleted. services.read":
+              - cell "service.deleted"
+              - cell "service":
+                - code: service
+              - cell "Sent when a service is deleted."
+              - cell "services.read":
+                - code: services.read
+            - row "service.updated service Sent when a service is updated. services.read":
+              - cell "service.updated"
+              - cell "service":
+                - code: service
+              - cell "Sent when a service is updated."
+              - cell "services.read":
+                - code: services.read
+      - heading "Event Data Types#" [level=2]:
+        - link "Event Data Types#":
+          - /url: "#event-data-types"
+      - paragraph:
+        - text: Depending on the
+        - code: event.event_type
+        - text: ", of the webhook payload, the"
+        - code: event.data
+        - text: field will contain one of the objects described in this section.
+      - heading "incident#" [level=3]:
+        - link "incident#":
+          - /url: "#incident"
+      - code: "{ \"id\": \"PGR0VU2\", \"type\": \"incident\", \"self\": \"https://api.pagerduty.com/incidents/PGR0VU2\", \"html_url\": \"https://acme.pagerduty.com/incidents/PGR0VU2\", \"number\": 2, \"status\": \"triggered\", \"incident_key\": \"d3640fbd41094207a1c11e58e46b1662\", \"created_at\": \"2020-04-09T15:16:27Z\", \"reopened_at\": \"2020-10-02T18:45:22Z\", \"title\": \"A little bump in the road\", \"incident_type\": { \"name\": \"major\" }, \"service\": { \"html_url\": \"https://acme.pagerduty.com/services/PF9KMXH\", \"id\": \"PF9KMXH\", \"self\": \"https://api.pagerduty.com/services/PF9KMXH\", \"summary\": \"API Service\", \"type\": \"service_reference\" }, \"assignees\": [ { \"html_url\": \"https://acme.pagerduty.com/users/PTUXL6G\", \"id\": \"PTUXL6G\", \"self\": \"https://api.pagerduty.com/users/PTUXL6G\", \"summary\": \"User 123\", \"type\": \"user_reference\" } ], \"escalation_policy\": { \"html_url\": \"https://acme.pagerduty.com/escalation_policies/PUS0KTE\", \"id\": \"PUS0KTE\", \"self\": \"https://api.pagerduty.com/escalation_policies/PUS0KTE\", \"summary\": \"Default\", \"type\": \"escalation_policy_reference\" }, \"teams\": [ { \"html_url\": \"https://acme.pagerduty.com/teams/PFCVPS0\", \"id\": \"PFCVPS0\", \"self\": \"https://api.pagerduty.com/teams/PFCVPS0\", \"summary\": \"Engineering\", \"type\": \"team_reference\" } ], \"priority\": { \"html_url\": \"https://acme.pagerduty.com/account/incident_priorities\", \"id\": \"PSO75BM\", \"self\": \"https://api.pagerduty.com/priorities/PSO75BM\", \"summary\": \"P1\", \"type\": \"priority_reference\" }, \"urgency\": \"high\", \"conference_bridge\": { \"conference_number\": \"+1 1234123412,,987654321#\", \"conference_url\": \"https://example.com\" }, \"resolve_reason\": null }"
+      - heading "incident_conference_bridge#" [level=3]:
+        - link "incident_conference_bridge#":
+          - /url: "#incident_conference_bridge"
+      - code: "{ \"incident\": { \"html_url\": \"https://acme.pagerduty.com/incidents/PGR0VU2\", \"id\": \"PGR0VU2\", \"self\": \"https://api.pagerduty.com/incidents/PGR0VU2\", \"summary\": \"Major incident - customer shopping cart screen\", \"type\": \"incident_reference\" }, \"conference_numbers\": [ { \"label\": \"\", \"number\": \"+1-555-555-5555\" } ], \"conference_url\": \"https://example.com\", \"type\": \"incident_conference_bridge\" }"
+      - heading "incident_field_values#" [level=3]:
+        - link "incident_field_values#":
+          - /url: "#incident_field_values"
+      - code: "{ \"incident\": { \"html_url\": \"https://acme.pagerduty.com/incidents/PBAZLIU\", \"id\": \"PBAZLIU\", \"self\": \"https://api.pagerduty.com/incidents/PBAZLIU\", \"summary\": null, \"type\": \"incident_reference\" }, \"custom_fields\": [ { \"data_type\": \"string\", \"field_type\": \"single_value\", \"id\": \"PICFVXX\", \"name\": \"environment\", \"namespace\": \"incidents\", \"type\": \"field_value\", \"value\": \"production\" }, { \"data_type\": \"string\", \"field_type\": \"single_value\", \"id\": \"PF3UUI7\", \"name\": \"region\", \"namespace\": \"incidents\", \"type\": \"field_value\", \"value\": \"US\" } ], \"changed_custom_fields\": [ { \"data_type\": \"string\", \"field_type\": \"single_value\", \"id\": \"PICFVXX\", \"name\": \"environment\", \"namespace\": \"incidents\", \"type\": \"field_value\", \"value\": \"staging\" } ], \"type\": \"incident_field_values\" }"
+      - heading "incident_note#" [level=3]:
+        - link "incident_note#":
+          - /url: "#incident_note"
+      - code: "{ \"incident\": { \"html_url\": \"https://acme.pagerduty.com/incidents/PGR0VU2\", \"id\": \"PGR0VU2\", \"self\": \"https://api.pagerduty.com/incidents/PGR0VU2\", \"summary\": \"A little bump in the road\", \"type\": \"incident_reference\" }, \"id\": \"P2LA89X\", \"content\": \"I sure am glad we are using PagerDuty!\", \"trimmed\": false, \"type\": \"incident_note\" }"
+      - heading "incident_role_assignment#" [level=3]:
+        - link "incident_role_assignment#":
+          - /url: "#incident_role_assignment"
+      - code: "{ \"type\": \"incident_role_assignment\", \"incident_role_assignments\": [ { \"assignee\": { \"html_url\": \"https://acme.pagerduty.com/users/P75B6QD\", \"id\": \"P75B6QD\", \"self\": \"https://api.pagerduty.com/users/P75B6QD\", \"summary\": \"User 1810194\", \"type\": \"user_reference\" }, \"id\": \"af64b84c-137e-40c6-875c-5dd30a2afaaa\", \"incident\": { \"html_url\": \"https://acme.pagerduty.com/incidents/PBAZLIU\", \"id\": \"PBAZLIU\", \"self\": \"https://api.pagerduty.com/incidents/PBAZLIU\", \"summary\": null, \"type\": \"incident_reference\" }, \"old_assignee\": null, \"role\": { \"id\": \"P8PQO4R\", \"summary\": \"Role Display Name\", \"type\": \"role_reference\" }, \"status\": \"active\", \"type\": \"role_assignment_reference\" } ] }"
+      - heading "incident_status_update#" [level=3]:
+        - link "incident_status_update#":
+          - /url: "#incident_status_update"
+      - code: "{ \"incident\": { \"html_url\": \"https://acme.pagerduty.com/incidents/PGR0VU2\", \"id\": \"PGR0VU2\", \"self\": \"https://api.pagerduty.com/incidents/PGR0VU2\", \"summary\": \"A little bump in the road\", \"type\": \"incident_reference\" }, \"id\": \"P2LA89X\", \"message\": \"A fix for this incident is being developed\", \"trimmed\": false, \"type\": \"incident_status_update\" }"
+      - heading "incident_responder#" [level=3]:
+        - link "incident_responder#":
+          - /url: "#incident_responder"
+      - code: "{ \"incident\": { \"html_url\": \"https://acme.pagerduty.com/incidents/PGR0VU2\", \"id\": \"PGR0VU2\", \"self\": \"https://api.pagerduty.com/incidents/PGR0VU2\", \"summary\": \"A little bump in the road\", \"type\": \"incident_reference\" }, \"user\": { \"html_url\": \"https://acme.pagerduty.com/users/PVMGSML\", \"id\": \"PVMGSML\", \"self\": \"https://api.pagerduty.com/users/PVMGSML\", \"summary\": \"Maeve\", \"type\": \"user_reference\" }, \"escalation_policy\": { \"html_url\": \"https://acme.pagerduty.com/escalation_policies/PJFWPEP\", \"id\": \"PJFWPEP\", \"self\": \"https://api.pagerduty.com/escalation_policies/PJFWPEP\", \"summary\": \"The Policy\", \"type\": \"escalation_policy_reference\" }, \"message\": \"Please help me make the tests pass\", \"state\": \"pending\", \"type\": \"incident_responder\" }"
+      - heading "incident_task#" [level=3]:
+        - link "incident_task#":
+          - /url: "#incident_task"
+      - code: "{ \"name\": \"A thing that needs to be done\", \"description\": \"A description of the task\", \"id\": \"PGR0VU2\", \"summary\": \"A thing that needs to be done\", \"type\": \"incident_task\", \"status\": \"todo\", \"assignees\": [ { \"html_url\": \"https://acme.pagerduty.com/users/PIV35G6\", \"id\": \"PIV35G6\", \"self\": \"https://api.pagerduty.com/users/PIV35G6\", \"summary\": \"User 661768438\", \"type\": \"user_reference\" } ], \"incident\": { \"html_url\": \"https://acme.pagerduty.com/incidents/Q0SDD3HB6SGFTI\", \"id\": \"Q0SDD3HB6SGFTI\", \"self\": \"https://api.pagerduty.com/incidents/Q0SDD3HB6SGFTI\", \"summary\": null, \"type\": \"incident_reference\" } }"
+      - heading "incident_workflow_instance#" [level=3]:
+        - link "incident_workflow_instance#":
+          - /url: "#incident_workflow_instance"
+      - code: "{ \"id\": \"P3SNKQS\", \"type\": \"incident_workflow_instance\", \"summary\": \"A Workflow Instance Name\", \"incident_workflow\": { \"html_url\": \"https://acme.pagerduty.com/incident-workflows/workflows/PSFEVL7\", \"id\": \"PSFEVL7\", \"self\": \"https://api.pagerduty.com/incident_workflows/PSFEVL7\", \"summary\": \"A Workflow Name\", \"type\": \"incident_workflow_reference\" }, \"workflow_trigger\": { \"html_url\": null, \"id\": \"4ad696eb-bb48-422a-8bd0-6efad6befa29\", \"self\": \"https://api.pagerduty.com/incident_workflows/triggers/4ad696eb-bb48-422a-8bd0-6efad6befa29\", \"summary\": \"Trigger Name\", \"type\": \"workflow_trigger_reference\" }, \"incident\": { \"html_url\": \"https://acme.pagerduty.com/incidents/PBAZLIU\", \"id\": \"PBAZLIU\", \"self\": \"https://api.pagerduty.com/incidents/PBAZLIU\", \"summary\": \"A little bump in the road\", \"type\": \"incident_reference\" }, \"service\": { \"html_url\": \"https://acme.pagerduty.com/services/PF9KMXH\", \"id\": \"PF9KMXH\", \"self\": \"https://api.pagerduty.com/services/PF9KMXH\", \"summary\": \"A service\", \"type\": \"service_reference\" } }"
+      - heading "service#" [level=3]:
+        - link "service#":
+          - /url: "#service"
+      - code: "{ \"html_url\": \"https://acme.pagerduty.com/services/PF9KMXH\", \"id\": \"PF9KMXH\", \"self\": \"https://api.pagerduty.com/services/PF9KMXH\", \"summary\": \"testing service updates\", \"alert_creation\": \"create_alerts_and_incidents\", \"teams\": [ { \"html_url\": \"https://acme.pagerduty.com/teams/PFCVPS0\", \"id\": \"PFCVPS0\", \"self\": \"https://api.pagerduty.com/teams/PFCVPS0\", \"summary\": \"Engineering\", \"type\": \"team_reference\" } ], \"type\": \"service\" }"
+      - heading "service_field_values#" [level=3]:
+        - link "service_field_values#":
+          - /url: "#service_field_values"
+      - code: "{ \"service\": { \"html_url\": \"https://acme.pd-staging.com/services/PY0TW31\", \"id\": \"PY0TW31\", \"self\": \"https://api.pd-staging.com/services/PY0TW31\", \"summary\": null, \"type\": \"service_reference\" }, \"custom_fields\": [ { \"data_type\": \"string\", \"field_type\": \"multi_value\", \"id\": \"P0CU101\", \"name\": \"string_multi_example_1\", \"type\": \"field_value\", \"value\": [\"1\", \"2\"] }, { \"data_type\": \"string\", \"field_type\": \"single_value\", \"id\": \"P7DNIMB\", \"name\": \"example_field\", \"type\": \"field_value\", \"value\": \"Some new value\" } ], \"changed_custom_fields\": [ { \"data_type\": \"string\", \"field_type\": \"single_value\", \"id\": \"P7DNIMB\", \"name\": \"example_field\", \"type\": \"field_value\", \"value\": \"Some old value\" } ], \"type\": \"service_field_values\" }"
+      - heading "incident_action_invocation#" [level=3]:
+        - link "incident_action_invocation#":
+          - /url: "#incident_action_invocation"
+      - code: "{ \"id\": \"01CELD6T9C2JS745I7CAK0LRRF\", \"self\": \"https://api.pagerduty.com/automation/invocations/01CELD6T9C2JS745I7CAK0LRRF\", \"html_url\": \"https://acme.pagerduty.com/rundeck-actions/actions/01CDYN0IRV4VG991K5FR73YNTW/invocations/01CELD6T9C2JS745I7CAK0LRRF/report\", \"incident\": { \"html_url\": \"https://acme.pagerduty.com/incidents/PBAZLIU\", \"id\": \"PBAZLIU\", \"self\": \"https://api.pagerduty.com/incidents/PBAZLIU\", \"summary\": \"An Incident\", \"type\": \"incident_reference\" }, \"action\": { \"html_url\": \"https://acme.pagerduty.com/rundeck-actions/actions/01CDYN0IRV4VG991K5FR73YNTW\", \"id\": \"01CDYN0IRV4VG991K5FR73YNTW\", \"self\": \"https://api.pagerduty.com/automation/actions/01CDYN0IRV4VG991K5FR73YNTW\", \"summary\": \"A Helpful Action\", \"type\": \"action_reference\" }, \"state\": \"created\", \"type\": \"incident_action_invocation\" }"
+      - heading "scribe_summary#" [level=3]:
+        - link "scribe_summary#":
+          - /url: "#scribe_summary"
+      - paragraph:
+        - text: The sample payload below demonstrates the schema when a summary is successfully generated. On a summary-generation failure, Scribe Agent still emits a
+        - code: scribe_summary
+        - text: event, but with a different event
+        - code: data
+        - text: "shape:"
+        - code: meeting_summary
+        - text: /
+        - code: key_points
+        - text: /
+        - code: next_steps
+        - text: /
+        - code: is_truncated
+        - text: all set to
+        - code: "null"
+        - text: ", and an"
+        - code: error
+        - text: string instead.
+      - code: "{ \"type\": \"scribe_summary\", \"scribe_id\": \"60d4739b-4d24-436a-b514-dcbf2f4d90db\", \"incident\": { \"id\": \"PBAZLIU\", \"type\": \"incident_reference\", \"self\": \"https://api.pagerduty.com/incidents/PBAZLIU\", \"html_url\": \"https://acme.pagerduty.com/incidents/PBAZLIU\", \"summary\": null }, \"meeting\": { \"id\": \"meeting-123\", \"type\": \"zoom\" }, \"meeting_summary\": \"The team discussed the ongoing incident and agreed on next steps.\", \"key_points\": \"Root cause identified. Fix is being deployed.\", \"next_steps\": \"Monitor error rates for the next hour.\", \"is_truncated\": false, \"meeting_participants\": [ { \"name\": \"Software Engineer\", \"email\": \"sw.engineer@example.com\" } ], \"error\": null }"
+      - heading "Early Access Events#" [level=2]:
+        - link "Early Access Events#":
+          - /url: "#early-access-events"
+      - paragraph: In addition to the events detailed on this page, we may occasionally have Early Access events. These are subject to change at any moment, without notice.
+      - heading "Deprecated Versions#" [level=2]:
+        - link "Deprecated Versions#":
+          - /url: "#deprecated-versions"
+      - heading "V1 Webhooks Reached End Of Life#" [level=3]:
+        - link "V1 Webhooks Reached End Of Life#":
+          - /url: "#v1-webhooks-reached-end-of-life"
+      - list:
+        - listitem: V1 reached End-Of-Support (EOS) in November 2021.
+        - listitem: V1 reached End-Of-Life (EOL) in October 2022.
+      - heading "V2 Webhooks Reached End Of Support#" [level=3]:
+        - link "V2 Webhooks Reached End Of Support#":
+          - /url: "#v2-webhooks-reached-end-of-support"
+      - list:
+        - listitem: V2 reached End-Of-Support (EOS) in October 2022.
+        - listitem: Please see the note at the top of this document for up-to-date V2 End-Of-Life information.
+      - blockquote:
+        - heading "What is EOS & EOL?#" [level=2]:
+          - link "What is EOS & EOL?#":
+            - /url: "#what-is-eos--eol"
+        - paragraph: EOS means PagerDuty will not support any additional bug fixes or entertain new feature requests.
+        - paragraph: EOL means PagerDuty will end the functionality and it won't be available for anyone to use.
+      - heading "Developer Agreement" [level=2]
+      - paragraph:
+        - text: Your access to and use of the PagerDuty Developer Services is governed by the
+        - link "PagerDuty Developer Agreement":
+          - /url: /developer/pagerduty-developer-agreement
+        - text: .
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Migrate to V3 Webhook Subscriptions":
+              - /url: "#migrate-to-v3-webhook-subscriptions"
+          - listitem:
+            - link "Webhook Subscriptions":
+              - /url: "#webhook-subscriptions"
+          - listitem:
+            - link "Custom Headers":
+              - /url: "#custom-headers"
+          - listitem:
+            - link "Events":
+              - /url: "#events"
+          - listitem:
+            - link "Filter":
+              - /url: "#filter"
+          - listitem:
+            - link "More Details":
+              - /url: "#more-details"
+          - listitem:
+            - link "Webhook Payload":
+              - /url: "#webhook-payload"
+          - listitem:
+            - link "Event Types":
+              - /url: "#event-types"
+          - listitem:
+            - link "Event Data Types":
+              - /url: "#event-data-types"
+          - listitem:
+            - link "incident":
+              - /url: "#incident"
+          - listitem:
+            - link "incident_conference_bridge":
+              - /url: "#incident_conference_bridge"
+          - listitem:
+            - link "incident_field_values":
+              - /url: "#incident_field_values"
+          - listitem:
+            - link "incident_note":
+              - /url: "#incident_note"
+          - listitem:
+            - link "incident_role_assignment":
+              - /url: "#incident_role_assignment"
+          - listitem:
+            - link "incident_status_update":
+              - /url: "#incident_status_update"
+          - listitem:
+            - link "incident_responder":
+              - /url: "#incident_responder"
+          - listitem:
+            - link "incident_task":
+              - /url: "#incident_task"
+          - listitem:
+            - link "incident_workflow_instance":
+              - /url: "#incident_workflow_instance"
+          - listitem:
+            - link "service":
+              - /url: "#service"
+          - listitem:
+            - link "service_field_values":
+              - /url: "#service_field_values"
+          - listitem:
+            - link "incident_action_invocation":
+              - /url: "#incident_action_invocation"
+          - listitem:
+            - link "scribe_summary":
+              - /url: "#scribe_summary"
+          - listitem:
+            - link "Early Access Events":
+              - /url: "#early-access-events"
+          - listitem:
+            - link "Deprecated Versions":
+              - /url: "#deprecated-versions"
+          - listitem:
+            - link "V1 Webhooks Reached End Of Life":
+              - /url: "#v1-webhooks-reached-end-of-life"
+          - listitem:
+            - link "V2 Webhooks Reached End Of Support":
+              - /url: "#v2-webhooks-reached-end-of-support"
+          - listitem:
+            - link "What is EOS & EOL?":
+              - /url: "#what-is-eos--eol"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert
