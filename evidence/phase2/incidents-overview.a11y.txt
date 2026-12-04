@@ -1,0 +1,567 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Incidents Incidents Overview
+      - heading "Incidents Overview" [level=1]
+      - paragraph: Trigger, acknowledge, and resolve incidents created by service integrations.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/incidents/overview.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: An incident represents a problem or an issue that needs to be addressed and resolved. Incidents trigger on services, and a service's escalation policy prompts notifications to on-call responders to remediate the issue.
+      - paragraph:
+        - text: To find, filter, and take action on the incident list page, see
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+        - text: .
+      - heading "Incident Statuses#" [level=2]:
+        - link "Incident Statuses#":
+          - /url: "#incident-statuses"
+      - list:
+        - listitem:
+          - strong: Triggered
+          - text: ": An active"
+          - link "service":
+            - /url: /incident-management/services/services-and-integrations
+          - text: (i.e., someone is on call and the service is not disabled or in maintenance mode) triggers an incident when it receives an event. The incident escalates in accordance with the service's
+          - link "escalation policy":
+            - /url: /incident-management/schedules/escalation-policies
+          - text: . By default, PagerDuty sends
+          - link "notifications":
+            - /url: /incident-management/notifications/notification-content-and-behavior
+          - text: when an incident is triggered, but not when it is acknowledged or resolved. Users can create their own
+          - link "notification rules":
+            - /url: /account-admin/user-profile/notification-rules
+          - text: — or use
+          - link "webhooks":
+            - /url: /developer/webhooks-overview
+          - text: — to receive notifications when an incident is acknowledged or resolved.
+        - listitem:
+          - strong: Acknowledged
+          - text: ": An acknowledged incident that is being worked on, but is not yet resolved. The user who acknowledges an incident claims ownership of the issue and halts the escalation process. While an incident is acknowledged, notifications are not sent until the"
+          - link "acknowledgement timeout":
+            - /url: /incident-management/services/configurable-service-settings#acknowledgement-timeout
+          - text: is reached. If the acknowledgement timeout is reached, the incident returns to the triggered status, and the escalation process resumes.
+        - listitem:
+          - strong: Resolved
+          - text: ": A acknowledged incident has been fixed. Once an incident is resolved, no additional notifications are sent. You can"
+          - link "reopen it":
+            - /url: /incident-management/incidents/reopen-incidents
+          - text: if further work is needed.
+      - heading "Priority, Urgency, and Severity#" [level=2]:
+        - link "Priority, Urgency, and Severity#":
+          - /url: "#priority-urgency-and-severity"
+      - list:
+        - listitem:
+          - strong: Priority
+          - text: is tied to
+          - strong:
+            - emphasis: incidents
+          - text: ", and it specifies the order in which incidents must be addressed (e.g., P1, Sev-1). Refer to"
+          - link "Incident Priority":
+            - /url: /incident-management/incidents/incident-priority
+          - text: for more information.
+        - listitem:
+          - strong: Urgency
+          - text: is tied to
+          - strong:
+            - emphasis: incidents
+          - text: and determines how are notified when an incident is assigned to you (high or low). Refer to
+          - link "Notification Urgency":
+            - /url: /incident-management/services/configurable-service-settings#notification-urgency
+          - text: for more information.
+        - listitem:
+          - strong: Severity
+          - text: is tied to
+          - strong:
+            - emphasis: alerts
+          - text: and describes the impact on a specific service or piece of infrastructure (e.g., critical, warning, error). Refer to
+          - link "Event/Alert Severity Levels":
+            - /url: /incident-management/incidents/dynamic-notifications#eventalert-severity-levels
+          - text: for more information.
+      - paragraph: How Do I Page Someone?
+      - paragraph:
+        - text: Paging is the result of an incident triggering on a service and escalating through that service's
+        - link "escalation policy":
+          - /url: /incident-management/schedules/escalation-policies
+        - text: . Whoever is on call on that policy — a user, team, or a schedule — is notified, or "paged."
+      - paragraph:
+        - text: To page someone,
+        - link "trigger or declare an incident":
+          - /url: "#triggerdeclare-an-incident"
+        - text: on the relevant service. To control who gets paged, add the appropriate users or schedules to the service's
+        - link "escalation policy":
+          - /url: /incident-management/schedules/escalation-policies
+        - text: . To pull a specific person into an incident that is already open,
+        - link "add them as a responder":
+          - /url: /incident-management/incidents/add-responders
+        - text: .
+      - heading "Incident Lifecycle#" [level=2]:
+        - link "Incident Lifecycle#":
+          - /url: "#incident-lifecycle"
+      - heading "1. Received through Services#" [level=3]:
+        - link "1. Received through Services#":
+          - /url: "#1-received-through-services"
+      - paragraph:
+        - text: PagerDuty receives events from monitoring systems via
+        - link "integrations":
+          - /url: /integrations
+        - text: . An event creates an alert and an associated incident in PagerDuty.
+      - paragraph: Note
+      - paragraph:
+        - text: Use
+        - link "Suppress alert":
+          - /url: /ai-automation/aiops/event-orchestration#incident-data
+        - text: to collect data without triggering an incident or notifying responders.
+      - heading "2. Assignment via Escalation Policies and Schedules#" [level=3]:
+        - link "2. Assignment via Escalation Policies and Schedules#":
+          - /url: "#2-assignment-via-escalation-policies-and-schedules"
+      - paragraph:
+        - text: Unlike an alert or a suppressed event, an incident must be assigned to a user. The escalation policy determines to whom an incident is assigned. An escalation policy has one or more levels and can target either a schedule or a user. An incident escalates through the layers of an escalation policy until it reaches someone on call who is notified and assigned the incident. If the user fails to acknowledge the incident before the
+        - link "escalation timeout":
+          - /url: /incident-management/schedules/escalation-policies#escalation-timeout
+        - text: ", the incident escalates to the next escalation level."
+      - paragraph:
+        - text: Incidents are only created when an escalation policy has an on-call user. In other words, if there is no one to assign an incident to when an event is sent to PagerDuty (due to a
+        - link "coverage gap on a schedule":
+          - /url: /incident-management/schedules/schedule-basics#schedule-restrictions
+        - text: ", for example), no incident is created."
+      - heading "3. Notifications via Push, Phone, Slack, Email, or SMS#" [level=3]:
+        - link "3. Notifications via Push, Phone, Slack, Email, or SMS#":
+          - /url: "#3-notifications-via-push-phone-slack-email-or-sms"
+      - paragraph:
+        - text: Each user configures notification rules in their
+        - link "user profile":
+          - /url: /account-admin/user-profile
+        - text: . PagerDuty contacts users according to their
+        - link "notification rules":
+          - /url: /account-admin/user-profile/notification-rules
+        - text: until the incident is acknowledged, resolved, or escalated, either manually or due to escalation timeout.
+      - heading "4. Acknowledging and Resolving#" [level=3]:
+        - link "4. Acknowledging and Resolving#":
+          - /url: "#4-acknowledging-and-resolving"
+      - paragraph:
+        - text: Notifications allow responders to acknowledge that they are working on an incident or that it has been resolved. Depending on a their permissions, users who are not currently assigned to an incident can acknowledge or resolve it on the
+        - strong: Incidents
+        - text: dashboard in the web app.
+      - paragraph: Resolving an incident closes the incident, while acknowledging only halts escalation. If the incident is not resolved before the service's acknowledgement timeout expires, it retriggers and continues to escalate.
+      - paragraph: Note
+      - paragraph:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - text: cannot be acknowledged; they can only be triggered or resolved. If all alerts in an incident are resolved, the incident gets resolved. Similarly, when an incident is resolved, all associated alerts are also resolved.
+      - heading "Incident Timeline#" [level=2]:
+        - link "Incident Timeline#":
+          - /url: "#incident-timeline"
+      - paragraph:
+        - text: Each incident has a
+        - strong: Timeline
+        - text: tab in the incident details page, showing timestamps of each
+        - link "incident status":
+          - /url: /incident-management/incidents/overview#incident-statuses
+        - text: along with all other actions taken and notifications sent from the incident.
+      - figure "Incident timeline":
+        - img "Incident timeline"
+        - text: Incident timeline
+      - paragraph: You can filter the incident timeline by specific events and actions, making it easier to track particular types of updates or changes and review patterns throughout the incident.
+      - figure "Incident timeline filter":
+        - img "Incident timeline filter"
+        - text: Incident timeline filter
+      - heading "Trigger/Declare an Incident#" [level=2]:
+        - link "Trigger/Declare an Incident#":
+          - /url: "#triggerdeclare-an-incident"
+      - paragraph: Note on Terminology
+      - paragraph:
+        - text: Throughout PagerDuty documentation, you may see incidents referred to as being
+        - strong: triggered
+        - text: or
+        - strong: declared
+        - text: ". While both terms describe the creation of a new incident in PagerDuty, their usage reflects different contexts:"
+      - list:
+        - listitem: Triggered refers to incidents created automatically via integrations, monitoring tools, or event-driven workflows.
+        - listitem: Declared refers to incidents created manually by users through the PagerDuty interface or API.
+      - paragraph:
+        - strong: Important
+        - text: ": Regardless of how an incident is created, its initial status is always"
+        - strong: Triggered
+        - text: .
+      - paragraph: "There are multiple ways to trigger PagerDuty incidents depending on your use case:"
+      - button "Expand all"
+      - button "Trigger an Incident via Integration"
+      - button "Declare an Incident via Web App"
+      - button "Declare an Incident via Mobile App"
+      - button "Trigger an Incident via API"
+      - button "Declare an Incident via Email Integration"
+      - button "Declare an Incident via Slack"
+      - paragraph: Incident Trigger Limitations
+      - list:
+        - listitem:
+          - text: An incident stops accepting new trigger events after receiving 100 events with the same deduplication key. After receiving 100 triggers, the
+          - strong: Alerts Log
+          - text: stops showing more events. If you want to send more events, you must first resolve the incident.
+        - listitem: For an incident to trigger, at least one person must be on-call per the service's escalation policy. If no one is on-call an incident will not trigger.
+      - paragraph: High Open Incident Volume
+      - paragraph:
+        - text: For services with over 100K open incidents, the
+        - link "auto-resolve feature":
+          - /url: /incident-management/services/configurable-service-settings#auto-resolution
+        - text: will automatically be enabled. With this feature enabled, all new incidents for that particular service are auto-resolved after 24 hours, and no further notifications will be sent for those incidents.
+      - paragraph:
+        - text: You cannot disable this feature for the service in question unless the service's open incident count is reduced to under 100K. To reduce the open incident count, use the
+        - link "update an incident API":
+          - /url: /developer/api/reference/rest/incidents/update-incident
+        - text: to bulk resolve incidents. Additionally, you can use the
+        - link "mass_update_incidents.py":
+          - /url: https://github.com/PagerDuty/public-support-scripts/blob/master/mass_update_incidents/mass_update_incidents.py
+        - text: script to automate and bulk resolve incidents.
+      - heading "Acknowledge an Incident#" [level=2]:
+        - link "Acknowledge an Incident#":
+          - /url: "#acknowledge-an-incident"
+      - paragraph: "There are multiple ways to acknowledge PagerDuty incidents depending on your use case:"
+      - button "Expand all"
+      - button "Acknowledge an Incident via Web App"
+      - button "Acknowledge an Incident via Mobile"
+      - button "Acknowledge an Incident via API"
+      - button "Acknowledge an Incident via Slack"
+      - paragraph: Incident Acknowledgement Limitations
+      - paragraph:
+        - text: Each incident is limited to 100 acknowledgements. However, the limit for
+        - link "added responders":
+          - /url: /incident-management/incidents/add-responders#add-responders-to-an-incident
+        - text: is 1000. So, if many responders need to be involved in an incident, this may be a better approach.
+      - heading "Unacknowledge an Incident#" [level=3]:
+        - link "Unacknowledge an Incident#":
+          - /url: "#unacknowledge-an-incident"
+      - paragraph:
+        - text: If you accidentally acknowledge an incident, you can undo it by clicking the
+        - strong: More...
+        - text: button in the incident details page and selecting
+        - strong: Unacknowledge Incident
+        - text: .
+      - paragraph:
+        - text: Unacknowledging an incident returns it to a
+        - strong: Triggered
+        - text: state and causes notifications to be sent again. The escalation process also resumes.
+      - heading "Resolve an Incident#" [level=2]:
+        - link "Resolve an Incident#":
+          - /url: "#resolve-an-incident"
+      - paragraph: "There are multiple ways to resolve PagerDuty incidents depending on your use case:"
+      - button "Expand all"
+      - button "Resolve an Incident via Web App"
+      - button "Resolve an Incident via Mobile"
+      - button "Resolve an Incident via API"
+      - button "Resolve an Incident via Slack"
+      - heading "Redact an Incident#" [level=2]:
+        - link "Redact an Incident#":
+          - /url: "#redact-an-incident"
+      - paragraph: Required User Permissions
+      - paragraph: This action is only available to the Account Owner. Redaction cannot be undone, not even by PagerDuty Support.
+      - paragraph:
+        - text: If an incident contains sensitive information, the
+        - strong: Account Owner
+        - text: can permanently delete the incident's details by selecting
+        - strong: More...
+        - text: and clicking the
+        - strong: Redact Incident
+        - text: button.
+      - paragraph: After confirming that you want to redact an incident's name and details, the page reflects who redacted the data and when it was redacted.
+      - paragraph: Incident Redaction and Analytics
+      - paragraph:
+        - text: Redacting deletes the incident description and incident key, but does not affect
+        - link "Analytics metrics":
+          - /url: /incident-management/analytics/insights
+        - text: associated with the incident.
+      - heading "FAQ#" [level=2]:
+        - link "FAQ#":
+          - /url: "#faq"
+      - button "Why was an incident number skipped?"
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Incident Statuses":
+              - /url: "#incident-statuses"
+          - listitem:
+            - link "Priority, Urgency, and Severity":
+              - /url: "#priority-urgency-and-severity"
+          - listitem:
+            - link "Incident Lifecycle":
+              - /url: "#incident-lifecycle"
+          - listitem:
+            - link "1. Received through Services":
+              - /url: "#1-received-through-services"
+          - listitem:
+            - link "2. Assignment via Escalation Policies and Schedules":
+              - /url: "#2-assignment-via-escalation-policies-and-schedules"
+          - listitem:
+            - link "3. Notifications via Push, Phone, Slack, Email, or SMS":
+              - /url: "#3-notifications-via-push-phone-slack-email-or-sms"
+          - listitem:
+            - link "4. Acknowledging and Resolving":
+              - /url: "#4-acknowledging-and-resolving"
+          - listitem:
+            - link "Incident Timeline":
+              - /url: "#incident-timeline"
+          - listitem:
+            - link "Trigger/Declare an Incident":
+              - /url: "#triggerdeclare-an-incident"
+          - listitem:
+            - link "Acknowledge an Incident":
+              - /url: "#acknowledge-an-incident"
+          - listitem:
+            - link "Unacknowledge an Incident":
+              - /url: "#unacknowledge-an-incident"
+          - listitem:
+            - link "Resolve an Incident":
+              - /url: "#resolve-an-incident"
+          - listitem:
+            - link "Redact an Incident":
+              - /url: "#redact-an-incident"
+          - listitem:
+            - link "FAQ":
+              - /url: "#faq"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

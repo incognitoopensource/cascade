@@ -1,0 +1,674 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Incidents Navigate the Incidents Page
+      - heading "Navigate the Incidents Page" [level=1]
+      - paragraph: A walkthrough of the features on the PagerDuty Incidents page
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/incidents/navigate-incidents-page.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: The Incidents page is the main screen that appears when you first log in to your PagerDuty account. You can navigate to this page from other screens by clicking
+        - strong: Incidents
+        - text: in the menu. If your account has the Ops Cloud landing page, the Incidents page keeps the
+        - strong: Classic | Dashboard
+        - text: toggle, so you can switch between the two.
+      - paragraph: Accounts Not Yet on the New Incidents Page
+      - paragraph:
+        - text: The new Incidents page is rolling out gradually. If your account doesn't have it yet, you'll see the previous page, which is described in
+        - link "Previous Incidents Page":
+          - /url: "#previous-incidents-page"
+        - text: .
+      - paragraph:
+        - img "The Incidents page, with the Classic and Dashboard toggle, a New Incident button, the Incidents and Recent Activity tabs, assignment buttons, time range and status filters, and the incident list"
+        - emphasis: The Incidents page
+      - heading "Find and Filter Incidents#" [level=2]:
+        - link "Find and Filter Incidents#":
+          - /url: "#find-and-filter-incidents"
+      - paragraph:
+        - text: The incident list shows each incident's number in its own
+        - strong: "#"
+        - text: column, along with its
+        - strong: Status
+        - text: ","
+        - strong: Priority
+        - text: ","
+        - strong: Urgency
+        - text: ","
+        - strong: Type
+        - text: ","
+        - strong: Title
+        - text: ","
+        - strong: Created
+        - text: time, number of
+        - strong: Alerts
+        - text: ","
+        - strong: Service
+        - text: and the user it is
+        - strong: Assigned to
+        - text: . The total number of incidents is shown next to the page controls. To change how many incidents appear on each page, use the
+        - strong: per page
+        - text: dropdown.
+      - list:
+        - listitem:
+          - text: To view incidents assigned to you, click
+          - strong: Assigned to me
+          - text: .
+        - listitem:
+          - text: To view incidents on your
+          - link "Teams":
+            - /url: /account-admin/teams
+          - text: ", click"
+          - strong: My teams
+          - text: .
+        - listitem:
+          - text: To view all incidents in PagerDuty, click
+          - strong: All
+          - text: .
+        - listitem:
+          - text: To change the time range, use the dropdown next to these buttons, for example
+          - strong: Created in the last 30 days
+          - text: .
+        - listitem:
+          - text: To filter by status, use the status filter. Your selected statuses appear as chips, which you can remove. You can select more than one status. The filter defaults to
+          - strong: Triggered
+          - text: and
+          - strong: Acknowledged
+          - text: .
+        - listitem:
+          - text: To filter by
+          - strong: Main Service
+          - text: ","
+          - strong: User
+          - text: ","
+          - strong: Team
+          - text: or
+          - strong: Urgency
+          - text: ","
+          - link "add filters":
+            - /url: "#add-filters"
+          - text: .
+        - listitem:
+          - text: To go straight to an incident, enter its number in
+          - strong: Jump to incident number
+          - text: .
+        - listitem:
+          - text: To sort the list by urgency, click the
+          - strong: Urgency
+          - text: column heading.
+      - paragraph: Bookmarks to Status Tabs
+      - paragraph: If you bookmarked a status tab on the previous Incidents page, the bookmark opens the new page with the matching status filter.
+      - paragraph:
+        - text: You can configure
+        - link "Notification Urgency":
+          - /url: /incident-management/services/configurable-service-settings#notification-urgency
+        - text: to notify you based on your
+        - link "notification rules":
+          - /url: /account-admin/user-profile/notification-rules
+        - text: .
+      - heading "Add Filters#" [level=3]:
+        - link "Add Filters#":
+          - /url: "#add-filters"
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Edit filters
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: + Add
+          - text: ", and select the filters you want:"
+          - strong: Main Service
+          - text: ","
+          - strong: User
+          - text: ","
+          - strong: Team
+          - text: or
+          - strong: Urgency
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Apply Filters
+          - text: . Each filter you add appears as a chip that you can remove.
+      - heading "Take Action on Incidents#" [level=2]:
+        - link "Take Action on Incidents#":
+          - /url: "#take-action-on-incidents"
+      - paragraph:
+        - text: To create an incident, click
+        - strong: New Incident
+        - text: in the page header.
+      - paragraph: "To act on existing incidents, select the checkbox next to one or more incidents. The bulk action bar appears with these actions:"
+      - list:
+        - listitem:
+          - strong: Acknowledge
+          - text: ","
+          - strong: Resolve
+          - text: and
+          - strong: Reassign
+          - text: ":"
+          - link "Acknowledge":
+            - /url: /incident-management/incidents/overview#acknowledge-an-incident
+          - text: ","
+          - link "resolve":
+            - /url: /incident-management/incidents/overview#resolve-an-incident
+          - text: or
+          - link "reassign":
+            - /url: /incident-management/incidents/reassign-incidents
+          - text: the selected incidents.
+        - listitem:
+          - strong: Responders
+          - text: ":"
+          - link "Add responders":
+            - /url: /incident-management/incidents/add-responders
+          - text: to every selected incident.
+        - listitem:
+          - strong: Run
+          - text: ": Search for and start an"
+          - link "incident workflow":
+            - /url: /ai-automation/automation/incident-workflows
+          - text: or
+          - link "custom incident action":
+            - /url: /integrations/custom-incident-actions
+          - text: without leaving the list.
+          - strong: Run
+          - text: works on one incident at a time, so select a single incident.
+        - listitem:
+          - strong: Merge
+          - text: ":"
+          - link "Merge":
+            - /url: /incident-management/incidents/edit-incidents#merge-incidents
+          - text: the selected incidents. Pick the destination incident and preview the result before you merge.
+        - listitem:
+          - strong: Snooze
+          - text: ":"
+          - link "Snooze":
+            - /url: /incident-management/incidents/edit-incidents#snooze-an-incident
+          - text: the selected incidents. Choose a preset or set a custom time.
+        - listitem:
+          - strong: Priority
+          - text: ": Set the"
+          - link "priority":
+            - /url: /incident-management/incidents/incident-priority
+          - text: of every selected incident.
+        - listitem:
+          - strong: Note
+          - text: ":"
+          - link "Add the same note":
+            - /url: /incident-management/incidents/edit-incidents#add-a-note-to-an-incident
+          - text: to every selected incident. In the same step, you can change their status to
+          - strong: Acknowledged
+          - text: or
+          - strong: Resolved
+          - text: . If a note fails to save, you can try again.
+      - heading "Respond to Responder Requests#" [level=2]:
+        - link "Respond to Responder Requests#":
+          - /url: "#respond-to-responder-requests"
+      - paragraph:
+        - text: When someone requests you as a
+        - link "responder":
+          - /url: /incident-management/incidents/add-responders
+        - text: ", the request appears at the top of the page. Click"
+        - strong: Accept
+        - text: or
+        - strong: Decline
+        - text: . You can add an optional message to the person who made the request. Requests you have already joined or declined no longer appear above the incident list.
+      - heading "Review Recent Activity#" [level=2]:
+        - link "Review Recent Activity#":
+          - /url: "#review-recent-activity"
+      - paragraph:
+        - text: Click the
+        - strong: Recent Activity
+        - text: tab to see recent activity on incidents, such as when an incident is triggered or resolved and when a note is added. Each row shows the
+        - strong: Service
+        - text: ", the incident"
+        - strong: Title
+        - text: ", the"
+        - strong: Time
+        - text: and the
+        - strong: Activity
+        - text: . Click an incident title to view its details, a service name to open the service, or a user's name to view their profile.
+      - paragraph:
+        - img "The Recent Activity tab, listing the service, incident title, time and activity for recent incident activity"
+        - emphasis: The Recent Activity tab
+      - paragraph:
+        - text: To narrow the list, use the
+        - strong: Assigned to me
+        - text: ","
+        - strong: My teams
+        - text: and
+        - strong: All
+        - text: buttons and the time range dropdown.
+      - heading "If the Incident List Doesn't Load#" [level=2]:
+        - link "If the Incident List Doesn't Load#":
+          - /url: "#if-the-incident-list-doesnt-load"
+      - paragraph:
+        - text: Click
+        - strong: Try again
+        - text: to reload the list.
+      - heading "Changes from the Previous Page#" [level=2]:
+        - link "Changes from the Previous Page#":
+          - /url: "#changes-from-the-previous-page"
+      - paragraph: "If you used the previous Incidents page, these things have changed:"
+      - list:
+        - listitem: Status tabs are now a multi-select status filter.
+        - listitem:
+          - text: The
+          - strong: All Teams
+          - text: dropdown and the setup banner are gone. Use
+          - strong: My teams
+          - text: and the
+          - strong: Team
+          - text: filter instead.
+        - listitem:
+          - text: The
+          - strong: Show Details
+          - text: expander is gone.
+          - strong: Responders
+          - text: and
+          - strong: Merge
+          - text: are in the bulk action bar.
+        - listitem:
+          - text: The count panels, the on-call widgets, and the
+          - strong: Next Steps
+          - text: and
+          - strong: Optimize Your Account
+          - text: widgets no longer appear on the Incidents page.
+        - listitem:
+          - text: The activity section below the table is now the
+          - strong: Recent Activity
+          - text: tab.
+      - heading "Previous Incidents Page#" [level=2]:
+        - link "Previous Incidents Page#":
+          - /url: "#previous-incidents-page"
+      - paragraph: If your account doesn't have the new Incidents page yet, you'll see this version.
+      - figure "The Incidents page":
+        - img "A screenshot of the PagerDuty web app showing Incidents on all Teams"
+        - text: The Incidents page
+      - heading "Incidents on All Teams#" [level=3]:
+        - link "Incidents on All Teams#":
+          - /url: "#incidents-on-all-teams"
+      - paragraph:
+        - text: The top of the dashboard shows any open incidents currently active in the account.
+        - strong: Your open incidents
+        - text: shows triggered and acknowledged incidents assigned to you.
+        - strong: All open incidents
+        - text: shows all triggered or acknowledged incidents in the account. Triggered incident counts appear in red, acknowledged incident counts appear in orange, and counts with no open incidents appear in blue.
+      - figure "Incidents on all Teams":
+        - img "A screenshot of the PagerDuty web app showing incidents on all Teams"
+        - text: Incidents on all Teams
+      - paragraph: "Below this module, you can view and act on incidents assigned to you or across the account:"
+      - list:
+        - listitem:
+          - text: To view incidents assigned to you, click
+          - strong: Assigned to me
+          - text: .
+        - listitem:
+          - text: To view all incidents in PagerDuty, click
+          - strong: All
+          - text: .
+        - listitem:
+          - text: To filter incidents by status, select
+          - strong: Open
+          - text: ","
+          - strong: Triggered
+          - text: ","
+          - strong: Acknowledged
+          - text: ","
+          - strong: Resolved
+          - text: ", or"
+          - strong: Any Status
+          - text: .
+        - listitem:
+          - text: To take action on an incident, select the
+          - strong: checkbox
+          - text: to the left of the incident, then click
+          - strong: Acknowledge
+          - text: ","
+          - strong: Reassign
+          - text: ","
+          - strong: Resolve
+          - text: ","
+          - strong: Snooze
+          - text: ", or"
+          - strong: Merge Incidents
+          - text: .
+      - heading "High and Low Urgency Incidents#" [level=3]:
+        - link "High and Low Urgency Incidents#":
+          - /url: "#high-and-low-urgency-incidents"
+      - paragraph:
+        - text: You can configure
+        - link "Notification Urgency":
+          - /url: /incident-management/services/configurable-service-settings#notification-urgency
+        - text: to notify you based on your
+        - link "notification rules":
+          - /url: /account-admin/user-profile/notification-rules
+        - text: .
+      - paragraph:
+        - text: In the PagerDuty incident dashboard, incident urgency is indicated in the
+        - strong: Urgency
+        - text: column. High-urgency incidents appear at the top, followed by low-urgency incidents.
+      - figure "High and low-urgency incidents":
+        - img "A screenshot of the PagerDuty web app showing high and low-urgency incidents"
+        - text: High and low-urgency incidents
+      - paragraph: Incidents maintain this urgency-based order even after acknowledgment — the high-urgency incident remains at the top of the table, followed by the low-urgency incident.
+      - figure "Acknowledged incidents":
+        - img "A screenshot of the PagerDuty web app showing Acknowledged incidents ordered with a high-urgency incident taking precedence over a low-urgency incident"
+        - text: Acknowledged incidents
+      - heading "Activity Over the Last 7 Days#" [level=3]:
+        - link "Activity Over the Last 7 Days#":
+          - /url: "#activity-over-the-last-7-days"
+      - paragraph:
+        - text: The
+        - strong: Activity over last 7 days
+        - text: section shows all incidents within the last week. Click an incident
+        - strong: Title
+        - text: to view the incident details and incident log. Click a
+        - strong: service name
+        - text: to access the service directly. Click a
+        - strong: user's name
+        - text: to view their user profile.
+      - figure "Activity over last 7 days":
+        - img "A screenshot of the PagerDuty web app showing Activity over last 7 days"
+        - text: Activity over last 7 days
+      - heading "On-Call Widgets#" [level=3]:
+        - link "On-Call Widgets#":
+          - /url: "#on-call-widgets"
+      - list:
+        - listitem:
+          - text: The
+          - strong:
+            - link "My On-Call Shifts":
+              - /url: /incident-management/schedules/my-on-call-shifts#my-on-call-shifts-widget
+          - text: widget displays shifts you are currently on call for with dates and times, a list of escalation policies you are on call for, and upcoming shifts with dates and times.
+        - listitem:
+          - text: The
+          - strong: On Call Now
+          - text: widget displays specific escalation policies and which users are on call at each escalation level.
+      - figure "On-call widgets":
+        - img "A screenshot of the PagerDuty web app showing on-call widgets"
+        - text: On-call widgets
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Find and Filter Incidents":
+              - /url: "#find-and-filter-incidents"
+          - listitem:
+            - link "Add Filters":
+              - /url: "#add-filters"
+          - listitem:
+            - link "Take Action on Incidents":
+              - /url: "#take-action-on-incidents"
+          - listitem:
+            - link "Respond to Responder Requests":
+              - /url: "#respond-to-responder-requests"
+          - listitem:
+            - link "Review Recent Activity":
+              - /url: "#review-recent-activity"
+          - listitem:
+            - link "If the Incident List Doesn't Load":
+              - /url: "#if-the-incident-list-doesnt-load"
+          - listitem:
+            - link "Changes from the Previous Page":
+              - /url: "#changes-from-the-previous-page"
+          - listitem:
+            - link "Previous Incidents Page":
+              - /url: "#previous-incidents-page"
+          - listitem:
+            - link "Incidents on All Teams":
+              - /url: "#incidents-on-all-teams"
+          - listitem:
+            - link "High and Low Urgency Incidents":
+              - /url: "#high-and-low-urgency-incidents"
+          - listitem:
+            - link "Activity Over the Last 7 Days":
+              - /url: "#activity-over-the-last-7-days"
+          - listitem:
+            - link "On-Call Widgets":
+              - /url: "#on-call-widgets"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

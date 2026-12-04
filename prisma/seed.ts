@@ -79,8 +79,152 @@ async function main() {
     },
   });
 
+  const incidentSeeds: Array<{
+    team: typeof platform;
+    title: string;
+    description: string;
+    severity: "SEV1" | "SEV2" | "SEV3" | "SEV4" | "SEV5";
+    status: "TRIGGERED" | "ACKNOWLEDGED" | "RESOLVED";
+    urgency: "HIGH" | "LOW";
+    hoursAgo: number;
+    by: string;
+  }> = [
+    {
+      team: platform,
+      title: "Public API latency above 2s at the edge",
+      description: "p99 latency crossed 2.1s for five minutes on the public edge; error budget burn is accelerating.",
+      severity: "SEV1",
+      status: "TRIGGERED",
+      urgency: "HIGH",
+      hoursAgo: 0.4,
+      by: "ada@cascade.dev",
+    },
+    {
+      team: platform,
+      title: "Auth service token refresh failures",
+      description: "Refresh endpoint returning 500s for roughly 4% of calls after the last deploy.",
+      severity: "SEV2",
+      status: "ACKNOWLEDGED",
+      urgency: "HIGH",
+      hoursAgo: 1.8,
+      by: "miguel@cascade.dev",
+    },
+    {
+      team: platform,
+      title: "CDN cache hit-ratio drop in eu-west",
+      description: "Hit ratio fell from 94% to 71% after a purging job ran twice.",
+      severity: "SEV2",
+      status: "TRIGGERED",
+      urgency: "HIGH",
+      hoursAgo: 3.5,
+      by: "ada@cascade.dev",
+    },
+    {
+      team: platform,
+      title: "CI queue backlog above 30 minutes",
+      description: "Runner pool saturated; average wait 34 minutes for medium jobs.",
+      severity: "SEV4",
+      status: "TRIGGERED",
+      urgency: "LOW",
+      hoursAgo: 6,
+      by: "ada@cascade.dev",
+    },
+    {
+      team: platform,
+      title: "Terraform plan drift on staging cluster",
+      description: "Manual console change bypassed IaC; drift detected in the nightly plan.",
+      severity: "SEV3",
+      status: "RESOLVED",
+      urgency: "LOW",
+      hoursAgo: 27,
+      by: "miguel@cascade.dev",
+    },
+    {
+      team: platform,
+      title: "Nightly build flake in payments-mock",
+      description: "Intermittent timeout in the mock service harness; retried green.",
+      severity: "SEV5",
+      status: "RESOLVED",
+      urgency: "LOW",
+      hoursAgo: 52,
+      by: "ada@cascade.dev",
+    },
+    {
+      team: payments,
+      title: "Card authorization timeouts at processor",
+      description: "Processor p99 authorization time is 8s; a subset of checkouts is failing.",
+      severity: "SEV1",
+      status: "ACKNOWLEDGED",
+      urgency: "HIGH",
+      hoursAgo: 0.9,
+      by: "jonas@cascade.dev",
+    },
+    {
+      team: payments,
+      title: "Ledger reconciliation mismatch",
+      description: "Daily reconciliation flags a 0.3% mismatch between ledger and processor settlement.",
+      severity: "SEV2",
+      status: "TRIGGERED",
+      urgency: "HIGH",
+      hoursAgo: 2.6,
+      by: "lena@cascade.dev",
+    },
+    {
+      team: payments,
+      title: "Processor webhook retries spiking",
+      description: "Webhook retry volume up 6x after a partner configuration change.",
+      severity: "SEV3",
+      status: "TRIGGERED",
+      urgency: "HIGH",
+      hoursAgo: 5.2,
+      by: "jonas@cascade.dev",
+    },
+    {
+      team: payments,
+      title: "Invoice PDF rendering delays",
+      description: "PDF generation queue peaked at 12 minutes; customer reports only.",
+      severity: "SEV3",
+      status: "RESOLVED",
+      urgency: "LOW",
+      hoursAgo: 30,
+      by: "lena@cascade.dev",
+    },
+    {
+      team: payments,
+      title: "Sandbox API key rotation reminder",
+      description: "Scheduled rotation is due for the sandbox integration keys.",
+      severity: "SEV5",
+      status: "TRIGGERED",
+      urgency: "LOW",
+      hoursAgo: 11,
+      by: "jonas@cascade.dev",
+    },
+  ];
+
+  const existingIncidents = await db.incident.count();
+  if (existingIncidents === 0) {
+    const counters: Record<string, number> = {};
+    for (const seed of incidentSeeds) {
+      const teamKey = seed.team.slug;
+      counters[teamKey] = (counters[teamKey] ?? 0) + 1;
+      await db.incident.create({
+        data: {
+          teamId: seed.team.id,
+          number: counters[teamKey],
+          title: seed.title,
+          description: seed.description,
+          severity: seed.severity,
+          status: seed.status,
+          urgency: seed.urgency,
+          createdById: users[seed.by],
+          createdAt: new Date(Date.now() - seed.hoursAgo * 60 * 60 * 1000),
+        },
+      });
+    }
+  }
+
   console.log("Seeded Cascade demo data.");
-  console.log(`  Users: ${people.length}, teams: 2 (platform, payments)`);
+  console.log(`  Users: ${people.length}, teams: 2 (platform, payments), incidents seeded`);
   console.log(`  Password for every demo user: ${DEMO_PASSWORD}`);
   console.log("  Pending invite: /invites/" + demoInviteToken + " for sam@cascade.dev");
 }

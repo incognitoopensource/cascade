@@ -4,6 +4,7 @@ import { CreateTeamForm } from "@/components/team/create-team-form";
 import { Avatar } from "@/components/ui/avatar";
 import { currentUser } from "@/lib/session";
 import { listTeamsForUser } from "@/lib/team-service";
+import { incidentCounts } from "@/lib/incident-service";
 import { ROLE_LABELS, roleTone } from "@/lib/roles";
 
 export const metadata = { title: "Overview" };
@@ -12,7 +13,8 @@ export default async function DashboardPage() {
   const user = await currentUser();
   if (!user) redirect("/login");
 
-  const teams = await listTeamsForUser(user.id);
+  const [teams, counts] = await Promise.all([listTeamsForUser(user.id), incidentCounts(user.id)]);
+  const openIncidents = counts.TRIGGERED + counts.ACKNOWLEDGED;
   const roles = teams.map((team) => team.memberships[0]?.role).filter(Boolean);
   const memberTotal = teams.reduce((sum, team) => sum + team._count.memberships, 0);
 
@@ -36,10 +38,15 @@ export default async function DashboardPage() {
         </span>
       </div>
 
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {[
           { label: "Workspaces", value: teams.length, hint: "teams you belong to" },
           { label: "Members across teams", value: memberTotal, hint: "including you" },
+          {
+            label: "Open incidents",
+            value: openIncidents,
+            hint: `${counts.TRIGGERED} triggered · ${counts.ACKNOWLEDGED} acknowledged`,
+          },
           {
             label: "Highest role",
             value: roles.includes("ADMIN")
@@ -57,7 +64,15 @@ export default async function DashboardPage() {
               {stat.label}
             </p>
             <p className="mt-1 text-2xl font-bold tracking-tight text-ink-900">{stat.value}</p>
-            <p className="mt-0.5 text-[12px] text-ink-600/70">{stat.hint}</p>
+            <p className="mt-0.5 text-[12px] text-ink-600/70">
+              {stat.label === "Open incidents" ? (
+                <Link href="/dashboard/incidents" className="font-medium text-brand-600 hover:text-brand-500">
+                  Open the incident feed →
+                </Link>
+              ) : (
+                stat.hint
+              )}
+            </p>
           </div>
         ))}
       </div>

@@ -90,6 +90,49 @@ try {
   const inviteLink = await page.locator('input[readonly]').first().inputValue();
   check("invite link generated", inviteLink.includes("/invites/"));
 
+  // 4b. Incident feed
+  await page.click('a:has-text("Incidents")');
+  await page.waitForURL("**/dashboard/incidents", { timeout: 15000 });
+  await page.waitForSelector("h1");
+  check("incidents page renders", (await page.locator("h1").innerText()).includes("Incidents"));
+  check(
+    "seeded incidents are listed",
+    (await page.locator("text=Public API latency above 2s at the edge").count()) > 0,
+  );
+  await page.screenshot({ path: path.join(outDir, "verify-incidents.png"), fullPage: false });
+
+  // severity filter narrows the feed
+  await page.selectOption("#filter-severity", "SEV1");
+  await page.click('button:has-text("Apply")');
+  await page.waitForURL(/severity=SEV1/);
+  await page.waitForSelector("h1");
+  check(
+    "severity filter shows only SEV-1",
+    (await page.locator("text=Public API latency above 2s at the edge").count()) > 0 &&
+      (await page.locator("text=CDN cache hit-ratio drop").count()) === 0,
+  );
+
+  // search
+  await page.goto(`${BASE}/dashboard/incidents?q=ledger`, { waitUntil: "load" });
+  await page.waitForSelector("h1");
+  check(
+    "search matches description/title",
+    (await page.locator("text=Ledger reconciliation mismatch").count()) > 0,
+  );
+
+  // create an incident
+  await page.goto(`${BASE}/dashboard/incidents`, { waitUntil: "load" });
+  await page.click('button:has-text("New incident")');
+  await page.waitForSelector("dialog[open]");
+  const uniqueTitle = `Verify UI incident ${Date.now()}`;
+  await page.fill("#incident-title", uniqueTitle);
+  await page.click('button:has-text("Declare incident")');
+  await page.waitForSelector("text=Incident declared and added to the feed.", { timeout: 15000 });
+  check(
+    "created incident appears in feed",
+    (await page.locator(`text=${uniqueTitle}`).count()) > 0,
+  );
+
   // 5. Sign out
   await page.click('button:has-text("Sign out")');
   await page.waitForURL("**/login", { timeout: 10000 });
@@ -118,6 +161,14 @@ try {
   await viewer.screenshot({ path: path.join(outDir, "verify-team-viewer.png") });
 
   // ---------- Guards ----------
+  // viewer cannot declare incidents
+  await viewer.goto(`${BASE}/dashboard/incidents`, { waitUntil: "load" });
+  await viewer.waitForSelector("h1");
+  check(
+    "viewer has no New incident button",
+    (await viewer.locator('button:has-text("New incident")').count()) === 0,
+  );
+
   const anon = await browser.newContext();
   const anonPage = await anon.newPage();
   await anonPage.goto(`${BASE}/dashboard`, { waitUntil: "load" });

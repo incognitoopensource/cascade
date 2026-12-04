@@ -1,0 +1,686 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Workflow Actions
+    - list:
+      - listitem:
+        - link "Overview":
+          - /url: /workflow-actions
+    - paragraph: AWS
+    - list:
+      - listitem:
+        - 'link "AWS: CloudWatch Query"':
+          - /url: /workflow-actions/aws/aws-cloudwatch-query
+      - listitem:
+        - 'link "AWS: Create or Terminate EC2 Instances"':
+          - /url: /workflow-actions/aws/aws-create-or-terminate-ec2-instances
+      - listitem:
+        - 'link "AWS: Enable or Disable Instance Protection in an ASG"':
+          - /url: /workflow-actions/aws/aws-enable-or-disable-instance-protection
+      - listitem:
+        - 'link "AWS: Fetch ASG Membership and Lifecycle Details"':
+          - /url: /workflow-actions/aws/aws-describe-autoscaling-instances
+      - listitem:
+        - 'link "AWS: Get CloudWatch Logs by Query"':
+          - /url: /workflow-actions/aws/aws-get-cloudwatch-logs-by-query
+      - listitem:
+        - 'link "AWS: Invoke a Lambda Function"':
+          - /url: /workflow-actions/aws/aws-invoke-a-lambda-function
+      - listitem:
+        - 'link "AWS: Invoke an SSM Command"':
+          - /url: /workflow-actions/aws/aws-invoke-an-ssm-command
+      - listitem:
+        - 'link "AWS: Move Auto Scaling Group Into Standby"':
+          - /url: /workflow-actions/aws/aws-move-auto-scaling-group-into-standby
+      - listitem:
+        - 'link "AWS: Retrieve Capacity, Health, and Instance of ASG"':
+          - /url: /workflow-actions/aws/aws-retrieve-capacity-health-and-instance-of-auto-scaling-groups
+      - listitem:
+        - 'link "AWS: Start or Stop EC2 Instances"':
+          - /url: /workflow-actions/aws/aws-start-or-stop-ec2-instances
+      - listitem:
+        - 'link "AWS: Terminate an EC2 Instance Belonging to an ASG"':
+          - /url: /workflow-actions/aws/aws-terminate-an-ec2-instance-belonging-to-an-asg
+      - listitem:
+        - 'link "AWS: Update an ECS Service"':
+          - /url: /workflow-actions/aws/aws-update-an-ecs-service
+      - listitem:
+        - 'link "AWS: Update ASG Configuration Values"':
+          - /url: /workflow-actions/aws/aws-update-auto-scaling-configuration-values
+    - paragraph: Azure Functions
+    - list:
+      - listitem:
+        - 'link "Azure: Invoke an Azure Function"':
+          - /url: /workflow-actions/azure/azure-invoke-an-azure-function
+      - listitem:
+        - 'link "Azure Monitor: Query Logs"':
+          - /url: /workflow-actions/azure/azure-monitor-query-logs
+    - paragraph: Confluence
+    - list:
+      - listitem:
+        - 'link "Confluence: Get Page Content by URL"':
+          - /url: /workflow-actions/confluence/confluence-get-page-content-by-url
+    - paragraph: Coralogix
+    - list:
+      - listitem:
+        - 'link "Coralogix: Query"':
+          - /url: /workflow-actions/coralogix/coralogix-query
+      - listitem:
+        - 'link "Coralogix: Search Logs"':
+          - /url: /workflow-actions/coralogix/coralogix-search-logs
+    - paragraph: Datadog
+    - list:
+      - listitem:
+        - 'link "Datadog: Create a Graph Snapshot"':
+          - /url: /workflow-actions/datadog/datadog-create-a-graph-snapshot
+      - listitem:
+        - 'link "Datadog: Get a Monitor''s Details"':
+          - /url: /workflow-actions/datadog/datadog-get-a-monitors-details
+      - listitem:
+        - 'link "Datadog: Get the Alerting Monitor"':
+          - /url: /workflow-actions/datadog/datadog-get-the-alerting-monitor
+      - listitem:
+        - 'link "Datadog: Search Logs"':
+          - /url: /workflow-actions/datadog/datadog-search-logs
+    - paragraph: Dynatrace
+    - list:
+      - listitem:
+        - 'link "Dynatrace: Search Logs"':
+          - /url: /workflow-actions/dynatrace/dynatrace-search-logs
+    - paragraph: Elasticsearch
+    - list:
+      - listitem:
+        - 'link "Elasticsearch: Search Logs"':
+          - /url: /workflow-actions/elasticsearch/elasticsearch-search-logs
+      - listitem:
+        - 'link "Elasticsearch: Search Metrics"':
+          - /url: /workflow-actions/elasticsearch/elasticsearch-search-metrics
+      - listitem:
+        - 'link "Elasticsearch: Search Traces"':
+          - /url: /workflow-actions/elasticsearch/elasticsearch-search-traces
+    - paragraph: GitHub
+    - list:
+      - listitem:
+        - 'link "GitHub: Get Repository Content"':
+          - /url: /workflow-actions/github/github-get-repository-content
+    - paragraph: Grafana
+    - list:
+      - listitem:
+        - 'link "Grafana: Get Datasources"':
+          - /url: /workflow-actions/grafana/grafana-get-datasources
+      - listitem:
+        - 'link "Grafana: Search Logs"':
+          - /url: /workflow-actions/grafana/grafana-search-logs
+      - listitem:
+        - 'link "Grafana: List Metrics"':
+          - /url: /workflow-actions/grafana/grafana-list-metrics
+      - listitem:
+        - 'link "Grafana: Query Metrics"':
+          - /url: /workflow-actions/grafana/grafana-query-metrics
+      - listitem:
+        - 'link "Grafana: Get Trace"':
+          - /url: /workflow-actions/grafana/grafana-get-trace
+      - listitem:
+        - 'link "Grafana: List Labels"':
+          - /url: /workflow-actions/grafana/grafana-list-labels
+      - listitem:
+        - 'link "Grafana: List Trace Tags"':
+          - /url: /workflow-actions/grafana/grafana-list-trace-tags
+      - listitem:
+        - 'link "Grafana: Query Trace Metrics"':
+          - /url: /workflow-actions/grafana/grafana-query-trace-metrics
+      - listitem:
+        - 'link "Grafana: Search Traces"':
+          - /url: /workflow-actions/grafana/grafana-search-traces
+    - paragraph: Google
+    - list:
+      - listitem:
+        - 'link "Google Chat: Add Member to Google Chat Space"':
+          - /url: /workflow-actions/google-meet/google-chat-add-member-to-google-chat-space
+      - listitem:
+        - 'link "Google Chat: Create a Google Chat Private Space"':
+          - /url: /workflow-actions/google-meet/google-chat-create-a-google-chat-private-space
+      - listitem:
+        - 'link "Google Meet: Create Alias and Set Conference Bridge"':
+          - /url: /workflow-actions/google-meet/google-meet-create-a-meeting
+      - listitem:
+        - 'link "Google Meet: Add a Conference Bridge to an Incident"':
+          - /url: /workflow-actions/google-meet/google-meet-add-a-conference-bridge-to-an-incident
+      - listitem:
+        - 'link "Google Cloud Platform: Search Logs"':
+          - /url: /workflow-actions/google-meet/google-cloud-platform-search-logs
+    - paragraph: JavaScript
+    - list:
+      - listitem:
+        - 'link "JavaScript: Run Code"':
+          - /url: /workflow-actions/javascript/javascript-run-code
+    - paragraph: Jeli
+    - list:
+      - listitem:
+        - 'link "Jeli: Create A Post-Incident Review"':
+          - /url: /workflow-actions/jeli/jeli-create-a-post-incident-review
+    - paragraph: Jira Cloud
+    - list:
+      - listitem:
+        - 'link "Jira Cloud: Create an Issue for an Incident"':
+          - /url: /workflow-actions/jira-cloud/jira-cloud-create-an-issue-for-an-incident
+    - paragraph: Jira Server
+    - list:
+      - listitem:
+        - 'link "Jira Server: Create an Issue for an Incident"':
+          - /url: /workflow-actions/jira-server/jira-server-create-an-issue-for-an-incident
+    - paragraph: JSON
+    - list:
+      - listitem:
+        - link "Lookup Value by Key":
+          - /url: /workflow-actions/json/lookup-value-by-key
+    - paragraph: Linear
+    - list:
+      - listitem:
+        - 'link "Linear: Create Issue"':
+          - /url: /workflow-actions/linear/linear-create-issue
+      - listitem:
+        - 'link "Linear: Update Issue - Assignee"':
+          - /url: /workflow-actions/linear/linear-update-issue-assignee
+      - listitem:
+        - 'link "Linear: Update Issue - Content"':
+          - /url: /workflow-actions/linear/linear-update-issue-content
+      - listitem:
+        - 'link "Linear: Update Issue - Label"':
+          - /url: /workflow-actions/linear/linear-update-issue-label
+      - listitem:
+        - 'link "Linear: Update Issue - Project"':
+          - /url: /workflow-actions/linear/linear-update-issue-project
+      - listitem:
+        - 'link "Linear: Update Issue - State"':
+          - /url: /workflow-actions/linear/linear-update-issue-state
+      - listitem:
+        - 'link "Linear: Update Priority"':
+          - /url: /workflow-actions/linear/linear-update-priority
+    - paragraph: Logic
+    - list:
+      - listitem:
+        - 'link "Logic: Condition"':
+          - /url: /workflow-actions/logic/condition
+      - listitem:
+        - 'link "Logic: Delay"':
+          - /url: /workflow-actions/logic/delay
+      - listitem:
+        - 'link "Logic: Loop Until"':
+          - /url: /workflow-actions/logic/loop-until
+    - paragraph: Logz.io
+    - list:
+      - listitem:
+        - link "Initiate Root Cause Analysis (RCA) in Logz.io":
+          - /url: /workflow-actions/logzio/initiate-rca-in-logzio
+      - listitem:
+        - 'link "Logz.io: Search Logs"':
+          - /url: /workflow-actions/logzio/logzio-search-logs
+    - paragraph: Microsoft Teams
+    - list:
+      - listitem:
+        - link "Create a Channel in Microsoft Teams":
+          - /url: /workflow-actions/microsoft-teams/create-a-channel-in-microsoft-teams
+      - listitem:
+        - link "Create a Dedicated Chat in Microsoft Teams":
+          - /url: /workflow-actions/microsoft-teams/create-a-dedicated-chat-in-microsoft-teams
+      - listitem:
+        - link "Create Conference Bridge in Microsoft Teams":
+          - /url: /workflow-actions/microsoft-teams/create-conference-bridge-in-microsoft-teams
+      - listitem:
+        - link "Link Incident Notification Channel in Microsoft Teams":
+          - /url: /workflow-actions/microsoft-teams/link-notification-channel-in-microsoft-teams
+      - listitem:
+        - link "Add User to Incident Dedicated Chat":
+          - /url: /workflow-actions/microsoft-teams/add-user-to-incident-dedicated-chat
+    - paragraph: New Relic
+    - list:
+      - listitem:
+        - 'link "New Relic: Search Logs"':
+          - /url: /workflow-actions/new-relic/new-relic-search-logs
+    - paragraph: PagerDuty AI
+    - list:
+      - listitem:
+        - link "Add PagerDuty AI Scribe Agent":
+          - /url: /workflow-actions/pagerduty-advance/add-pagerduty-advance-scribe-agent
+      - listitem:
+        - link "Add Periodic Incident Progress":
+          - /url: /workflow-actions/pagerduty-advance/add-periodic-incident-progress
+    - paragraph: PagerDuty AIOps
+    - list:
+      - listitem:
+        - link "Set a Cache Variable Value":
+          - /url: /workflow-actions/pagerduty-aiops/set-a-cache-variable-value
+      - listitem:
+        - link "Remove from a Cache Variable Value":
+          - /url: /workflow-actions/pagerduty-aiops/remove-from-a-cache-variable-value
+      - listitem:
+        - link "Append to a Cache Variable Value":
+          - /url: /workflow-actions/pagerduty-aiops/append-to-a-cache-variable-value
+    - paragraph: PagerDuty Incident Management
+    - list:
+      - listitem:
+        - link "Add Conference Bridge":
+          - /url: /workflow-actions/pagerduty-incident-management/add-conference-bridge
+      - listitem:
+        - link "Add an Impacted Business Service":
+          - /url: /workflow-actions/pagerduty-incident-management/add-an-impacted-business-service
+      - listitem:
+        - link "Add Note to an Incident":
+          - /url: /workflow-actions/pagerduty-incident-management/add-note-to-an-incident
+      - listitem:
+        - link "Add Responders":
+          - /url: /workflow-actions/pagerduty-incident-management/add-responders
+      - listitem:
+        - link "Add Stakeholders":
+          - /url: /workflow-actions/pagerduty-incident-management/add-stakeholders
+      - listitem:
+        - link "Assign an Incident Role to an Escalation Policy":
+          - /url: /workflow-actions/pagerduty-incident-management/assign-incident-roles-to-an-escalation-policy
+      - listitem:
+        - link "Create an Incident":
+          - /url: /workflow-actions/pagerduty-incident-management/create-an-incident
+      - listitem:
+        - link "Escalate Incident to Next Level":
+          - /url: /workflow-actions/pagerduty-incident-management/escalate-incident-to-next-level
+      - listitem:
+        - link "Get Alerts for an Incident":
+          - /url: /workflow-actions/pagerduty-incident-management/get-alerts-for-an-incident
+      - listitem:
+        - link "Get Business Service Details":
+          - /url: /workflow-actions/pagerduty-incident-management/get-business-service-details
+      - listitem:
+        - link "Get Notes for an Incident":
+          - /url: /workflow-actions/pagerduty-incident-management/get-notes-for-an-incident
+      - listitem:
+        - link "Get On-Call User from a Schedule":
+          - /url: /workflow-actions/pagerduty-incident-management/get-on-call-user-from-a-schedule
+      - listitem:
+        - link "Get Service Details":
+          - /url: /workflow-actions/pagerduty-incident-management/get-service-details
+      - listitem:
+        - link "Get Status Updates for an Incident":
+          - /url: /workflow-actions/pagerduty-incident-management/get-status-updates-for-an-incident
+      - listitem:
+        - link "Get User":
+          - /url: /workflow-actions/pagerduty-incident-management/get-user
+      - listitem:
+        - link "Get Users on a Team":
+          - /url: /workflow-actions/pagerduty-incident-management/get-users-on-a-team
+      - listitem:
+        - link "List Impacted Business Services":
+          - /url: /workflow-actions/pagerduty-incident-management/list-impacted-business-services
+      - listitem:
+        - link "List Related Change Events for an Incident":
+          - /url: /workflow-actions/pagerduty-incident-management/list-related-change-events-for-an-incident
+      - listitem:
+        - link "Post to External Status Page":
+          - /url: /workflow-actions/pagerduty-incident-management/post-to-external-status-page
+      - listitem:
+        - link "Reassign an Incident (Escalation Policy or User)":
+          - /url: /workflow-actions/pagerduty-incident-management/reassign-the-incident
+      - listitem:
+        - link "Reassign an Incident's Service":
+          - /url: /workflow-actions/pagerduty-incident-management/reassign-an-incidents-service
+      - listitem:
+        - link "Run an Automation Action":
+          - /url: /workflow-actions/pagerduty-incident-management/run-an-automation-action
+      - listitem:
+        - link "Send Status Update":
+          - /url: /workflow-actions/pagerduty-incident-management/send-status-update
+      - listitem:
+        - link "Set Incident Custom Field":
+          - /url: /workflow-actions/pagerduty-incident-management/set-incident-custom-field
+      - listitem:
+        - link "Update Incident Type":
+          - /url: /workflow-actions/pagerduty-incident-management/update-incident-type
+      - listitem:
+        - link "Update Incident Priority":
+          - /url: /workflow-actions/pagerduty-incident-management/update-incident-priority
+      - listitem:
+        - link "Wait for Status to Change":
+          - /url: /workflow-actions/pagerduty-incident-management/wait-for-status-to-change
+    - paragraph: Roles
+    - list:
+      - listitem:
+        - link "Assign an Incident Role":
+          - /url: /workflow-actions/roles/assign-a-role-eim
+      - listitem:
+        - link "Unassign a Role":
+          - /url: /workflow-actions/roles/unassign-a-role
+    - paragraph: Sentry
+    - list:
+      - listitem:
+        - 'link "Sentry: Search Logs"':
+          - /url: /workflow-actions/sentry/sentry-search-logs
+    - paragraph: ServiceNow
+    - list:
+      - listitem:
+        - 'link "ServiceNow: Create an Incident"':
+          - /url: /workflow-actions/servicenow/servicenow-itsm-create-an-incident
+      - listitem:
+        - 'link "ServiceNow: Retrieve Runbook or Knowledge Base Article"':
+          - /url: /workflow-actions/servicenow/servicenow-retrieve-runbook
+    - paragraph: Slack
+    - list:
+      - listitem:
+        - link "Archive Incident Dedicated Channel":
+          - /url: /workflow-actions/slack/archive-a-slack-dedicated-channel
+      - listitem:
+        - link "Add a Bookmark to a Slack Channel":
+          - /url: /workflow-actions/slack/add-a-bookmark
+      - listitem:
+        - link "Create Incident Dedicated Channel":
+          - /url: /workflow-actions/slack/create-a-slack-channel-for-an-incident
+      - listitem:
+        - link "Link Incident Notification Channel":
+          - /url: /workflow-actions/slack/link-incident-notification-channel
+      - listitem:
+        - link "Prompt to Add a Note to the Incident":
+          - /url: /workflow-actions/slack/prompt-to-add-a-note-to-the-incident
+      - listitem:
+        - link "Prompt to Add Responders to the Incident":
+          - /url: /workflow-actions/slack/prompt-to-add-responders-to-the-incident
+      - listitem:
+        - link "Prompt to Escalate the Incident":
+          - /url: /workflow-actions/slack/prompt-to-escalate-the-incident
+      - listitem:
+        - link "Prompt to Reassign the Incident":
+          - /url: /workflow-actions/slack/prompt-to-reassign-the-incident
+      - listitem:
+        - link "Prompt to Run an Automation Action on the Incident":
+          - /url: /workflow-actions/slack/prompt-to-run-an-automation-action-on-the-incident
+      - listitem:
+        - link "Prompt to Run an Incident Workflow on the Incident":
+          - /url: /workflow-actions/slack/prompt-to-run-an-incident-workflow-on-the-incident
+      - listitem:
+        - link "Prompt to Send a Status Update for the Incident":
+          - /url: /workflow-actions/slack/prompt-to-send-a-status-update-for-the-incident
+      - listitem:
+        - link "Prompt to Update Priority on the Incident":
+          - /url: /workflow-actions/slack/prompt-to-update-priority-on-the-incident
+      - listitem:
+        - link "Rename Incident Dedicated Slack Channel":
+          - /url: /workflow-actions/slack/rename-incident-dedicated-slack-channel
+      - listitem:
+        - link "Send a Direct Message":
+          - /url: /workflow-actions/slack/send-a-direct-message
+      - listitem:
+        - link "Send an Ephemeral Message":
+          - /url: /workflow-actions/slack/send-an-ephemeral-message
+      - listitem:
+        - link "Send a Message to a Channel":
+          - /url: /workflow-actions/slack/send-a-message-to-a-channel
+      - listitem:
+        - link "Send a Message to a Channel with an Incident Action":
+          - /url: /workflow-actions/slack/send-a-message-to-a-channel-with-an-incident-action
+      - listitem:
+        - link "Set a Channel Topic":
+          - /url: /workflow-actions/slack/set-a-channel-topic
+    - paragraph: Splunk
+    - list:
+      - listitem:
+        - 'link "Splunk: Search Logs"':
+          - /url: /workflow-actions/splunk/splunk-search-logs
+    - paragraph: Sumo Logic
+    - list:
+      - listitem:
+        - 'link "Sumo Logic: Search Logs"':
+          - /url: /workflow-actions/sumo-logic/sumo-logic-search-logs
+    - paragraph: Tasks
+    - list:
+      - listitem:
+        - link "Create a Task":
+          - /url: /workflow-actions/incident-tasks/create-a-task
+      - listitem:
+        - link "Update Task Assignee":
+          - /url: /workflow-actions/incident-tasks/update-task-assignee
+      - listitem:
+        - link "Update Task Details":
+          - /url: /workflow-actions/incident-tasks/update-task-details
+      - listitem:
+        - link "Update Task Name":
+          - /url: /workflow-actions/incident-tasks/update-task-name
+      - listitem:
+        - link "Update Task Status":
+          - /url: /workflow-actions/incident-tasks/update-task-status
+    - paragraph: Text
+    - list:
+      - listitem:
+        - link "Generate Random Positive Adjective":
+          - /url: /workflow-actions/text/generate-random-positive-adjective
+      - listitem:
+        - link "Generate Random Animal":
+          - /url: /workflow-actions/text/generate-random-animal
+      - listitem:
+        - link "Generate Random Color":
+          - /url: /workflow-actions/text/generate-random-color
+    - paragraph: Web API
+    - list:
+      - listitem:
+        - link "Send DELETE Request":
+          - /url: /workflow-actions/web-api-1/send-delete-request
+      - listitem:
+        - link "Send GET Request":
+          - /url: /workflow-actions/web-api-1/send-get-request
+      - listitem:
+        - link "Send HEAD Request":
+          - /url: /workflow-actions/web-api-1/send-head-request
+      - listitem:
+        - link "Send PATCH Request":
+          - /url: /workflow-actions/web-api-1/send-patch-request
+      - listitem:
+        - link "Send POST Request":
+          - /url: /workflow-actions/web-api-1/send-post-request
+      - listitem:
+        - link "Send PUT Request":
+          - /url: /workflow-actions/web-api-1/send-put-request
+      - listitem:
+        - link "Send a Webhook POST":
+          - /url: /workflow-actions/web-api-1/send-a-webhook-post
+    - paragraph: Zoom
+    - list:
+      - listitem:
+        - link "Create a Zoom Meeting":
+          - /url: /workflow-actions/zoom/create-a-zoom-meeting
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Workflow Actions
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Workflow Actions":
+          - /url: /workflow-actions
+        - text: PagerDuty Incident Management Create an Incident
+      - heading "Create an Incident" [level=1]
+      - paragraph: Opens a brand-new incident directly on a specified PagerDuty service as an automated first step inside an incident workflow.
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /workflow-actions/pagerduty-incident-management/create-an-incident.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: Availability
+      - text: See the
+      - link "Incident Workflow Actions Overview table":
+        - /url: /workflow-actions
+      - text: for the plans this workflow is available on.
+      - heading "Description#" [level=2]:
+        - link "Description#":
+          - /url: "#description"
+      - paragraph: Create a new incident on a specified service.
+      - heading "Instructions#" [level=2]:
+        - link "Instructions#":
+          - /url: "#instructions"
+      - list:
+        - listitem:
+          - text: If you have not done so, follow the instructions to
+          - link "Create an Incident Workflow":
+            - /url: /ai-automation/automation/incident-workflows#create-an-incident-workflow
+          - text: .
+        - listitem:
+          - text: When the instructions prompt you to
+          - link "add actions":
+            - /url: /ai-automation/automation/incident-workflows#add-actions
+          - text: ", select"
+          - strong: this action
+          - text: .
+        - listitem:
+          - text: Enter the following
+          - strong: Inputs
+          - text: and click
+          - strong: Save
+          - text: .
+        - listitem:
+          - text: Continue following instructions to
+          - strong: Publish
+          - text: the Workflow.
+        - listitem:
+          - text: When the action runs, you will see the
+          - strong: Outputs
+          - text: listed below.
+      - heading "Inputs#" [level=2]:
+        - link "Inputs#":
+          - /url: "#inputs"
+      - paragraph: Field References
+      - paragraph:
+        - text: Fields with the
+        - strong: "{+}"
+        - text: icon accept
+        - link "Field References":
+          - /url: /ai-automation/automation/incident-workflows#field-references
+        - text: ", which can be useful for referencing incident data or outputs created in prior workflow steps. To add Field References, click"
+        - strong: "{+}"
+        - text: ", or enter"
+        - code: "{{"
+        - text: ", and select relevant fields. Refer to the"
+        - link "Field References":
+          - /url: /ai-automation/automation/incident-workflows#field-references
+        - text: article for more information.
+      - table:
+        - rowgroup:
+          - row "Name Description":
+            - columnheader "Name"
+            - columnheader "Description"
+        - rowgroup:
+          - 'row "Title Required: The title of the incident"':
+            - cell "Title"
+            - 'cell "Required: The title of the incident"':
+              - strong: Required
+              - text: ": The title of the incident"
+          - 'row "Incident Type Required: The type of incident to create"':
+            - cell "Incident Type"
+            - 'cell "Required: The type of incident to create"':
+              - strong: Required
+              - text: ": The type of incident to create"
+          - 'row "Impacted Service Required: The ID or name of the service impacted by the incident"':
+            - cell "Impacted Service"
+            - 'cell "Required: The ID or name of the service impacted by the incident"':
+              - strong: Required
+              - text: ": The ID or name of the service impacted by the incident"
+          - row "Description A detailed description of the incident":
+            - cell "Description"
+            - cell "A detailed description of the incident"
+          - 'row "Urgency Required: The urgency level of the incident (e.g., high, low). Defaults to high."':
+            - cell "Urgency"
+            - 'cell "Required: The urgency level of the incident (e.g., high, low). Defaults to high."':
+              - strong: Required
+              - text: ": The urgency level of the incident (e.g.,"
+              - strong: high
+              - text: ","
+              - strong: low
+              - text: ). Defaults to
+              - strong: high
+              - text: .
+          - row "Priority The priority of the incident":
+            - cell "Priority"
+            - cell "The priority of the incident"
+          - row "Conference URL The URL of the conference bridge associated with the incident":
+            - cell "Conference URL"
+            - cell "The URL of the conference bridge associated with the incident"
+          - row "Conference Number The phone number for the conference bridge associated with the incident":
+            - cell "Conference Number"
+            - cell "The phone number for the conference bridge associated with the incident"
+      - heading "Outputs#" [level=2]:
+        - link "Outputs#":
+          - /url: "#outputs"
+      - table:
+        - rowgroup:
+          - row "Name Description":
+            - columnheader "Name"
+            - columnheader "Description"
+        - rowgroup:
+          - row "Incident ID The newly-created incident's ID":
+            - cell "Incident ID"
+            - cell "The newly-created incident's ID"
+          - row "Incident Number The newly-created incident's assigned unique number":
+            - cell "Incident Number"
+            - cell "The newly-created incident's assigned unique number"
+          - row "Incident URL The newly-created incident's URL":
+            - cell "Incident URL"
+            - cell "The newly-created incident's URL"
+          - row "Result Value that shows if the action was successful or not. Either \"Success\" or \"Failed.\"":
+            - cell "Result"
+            - cell "Value that shows if the action was successful or not. Either \"Success\" or \"Failed.\""
+          - row "Result Summary Brief description of what the action did or if it failed.":
+            - cell "Result Summary"
+            - cell "Brief description of what the action did or if it failed."
+          - row "Error Brief description that populates if the action failed.":
+            - cell "Error"
+            - cell "Brief description that populates if the action failed."
+      - heading "PagerDuty API Endpoint#" [level=2]:
+        - link "PagerDuty API Endpoint#":
+          - /url: "#pagerduty-api-endpoint"
+      - paragraph: "Endpoint used:"
+      - list:
+        - listitem:
+          - link "Create an Incident":
+            - /url: /developer/api/reference/rest/incidents/create-incident
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Description":
+              - /url: "#description"
+          - listitem:
+            - link "Instructions":
+              - /url: "#instructions"
+          - listitem:
+            - link "Inputs":
+              - /url: "#inputs"
+          - listitem:
+            - link "Outputs":
+              - /url: "#outputs"
+          - listitem:
+            - link "PagerDuty API Endpoint":
+              - /url: "#pagerduty-api-endpoint"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

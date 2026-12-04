@@ -2,35 +2,9 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { signOutAction } from "@/app/actions/auth";
 import { Logo } from "@/components/brand";
+import { SideNav } from "@/components/dashboard/side-nav";
 import { Avatar } from "@/components/ui/avatar";
 import { currentUser } from "@/lib/session";
-
-const primaryNav = [{ href: "/dashboard", label: "Overview", ready: true }];
-
-const futureNav = [
-  { label: "Incidents", phase: "Phase 2" },
-  { label: "On-call", phase: "Phase 3" },
-  { label: "Escalations", phase: "Phase 4" },
-  { label: "Integrations", phase: "Phase 8" },
-];
-
-function NavIcon({ name }: { name: string }) {
-  const paths: Record<string, React.ReactNode> = {
-    Overview: (
-      <>
-        <rect x="3" y="3" width="7" height="7" rx="1.5" />
-        <rect x="14" y="3" width="7" height="7" rx="1.5" />
-        <rect x="3" y="14" width="7" height="7" rx="1.5" />
-        <rect x="14" y="14" width="7" height="7" rx="1.5" />
-      </>
-    ),
-  };
-  return (
-    <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
-      {paths[name] ?? null}
-    </svg>
-  );
-}
 
 export default async function DashboardLayout({ children }: { children: React.ReactNode }) {
   const user = await currentUser();
@@ -43,38 +17,10 @@ export default async function DashboardLayout({ children }: { children: React.Re
           <Logo tone="light" href="/dashboard" />
         </div>
         <p className="px-5 pb-5 text-[11px] font-medium uppercase tracking-[0.16em] text-white/30">
-          Local demo · Phase 1
+          Local demo · Phase 1–2
         </p>
 
-        <nav className="flex-1 space-y-1 px-3">
-          {primaryNav.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="flex items-center gap-3 rounded-xl bg-white/10 px-3 py-2.5 text-[13px] font-semibold text-white"
-            >
-              <NavIcon name={item.label} />
-              {item.label}
-            </Link>
-          ))}
-
-          <p className="px-3 pb-1 pt-6 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/25">
-            Coming next
-          </p>
-          {futureNav.map((item) => (
-            <div
-              key={item.label}
-              aria-disabled="true"
-              className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-[13px] text-white/35"
-            >
-              <span className="h-[18px] w-[18px] rounded-md border border-white/10" />
-              <span className="flex-1">{item.label}</span>
-              <span className="rounded-full bg-white/5 px-2 py-0.5 text-[10px] font-medium text-white/30">
-                {item.phase}
-              </span>
-            </div>
-          ))}
-        </nav>
+        <SideNav />
 
         <div className="border-t border-white/10 p-3">
           <div className="flex items-center gap-3 rounded-xl px-2 py-2">
@@ -109,6 +55,15 @@ export default async function DashboardLayout({ children }: { children: React.Re
           </form>
         </div>
       </header>
+
+      <nav className="flex gap-1 border-b border-mist-200 bg-white px-3 py-2 md:hidden">
+        <Link href="/dashboard" className="rounded-lg px-3 py-1.5 text-[12px] font-medium text-ink-700 hover:bg-mist-100">
+          Overview
+        </Link>
+        <Link href="/dashboard/incidents" className="rounded-lg px-3 py-1.5 text-[12px] font-medium text-ink-700 hover:bg-mist-100">
+          Incidents
+        </Link>
+      </nav>
 
       <div className="md:pl-[260px]">
         <div className="mx-auto max-w-6xl px-4 py-8 sm:px-8 sm:py-10">{children}</div>

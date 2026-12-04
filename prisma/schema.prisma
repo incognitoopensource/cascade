@@ -14,6 +14,25 @@ enum Role {
   VIEWER
 }
 
+enum IncidentStatus {
+  TRIGGERED
+  ACKNOWLEDGED
+  RESOLVED
+}
+
+enum IncidentSeverity {
+  SEV1
+  SEV2
+  SEV3
+  SEV4
+  SEV5
+}
+
+enum IncidentUrgency {
+  HIGH
+  LOW
+}
+
 model User {
   id           String   @id @default(cuid())
   email        String   @unique
@@ -25,6 +44,7 @@ model User {
   memberships   Membership[]
   invitesSent   Invite[]        @relation("InvitedBy")
   passwordResets PasswordReset[]
+  createdIncidents Incident[]   @relation("CreatedIncidents")
 }
 
 model Session {
@@ -46,6 +66,7 @@ model Team {
 
   memberships Membership[]
   invites     Invite[]
+  incidents   Incident[]
 }
 
 model Membership {
@@ -89,4 +110,25 @@ model PasswordReset {
   user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
+}
+
+model Incident {
+  id          String           @id @default(cuid())
+  number      Int
+  title       String
+  description String?
+  status      IncidentStatus   @default(TRIGGERED)
+  severity    IncidentSeverity @default(SEV3)
+  urgency     IncidentUrgency  @default(HIGH)
+  teamId      String
+  createdById String
+  createdAt   DateTime         @default(now())
+  updatedAt   DateTime         @updatedAt
+
+  team      Team @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  createdBy User @relation("CreatedIncidents", fields: [createdById], references: [id], onDelete: Cascade)
+
+  @@unique([teamId, number])
+  @@index([teamId, status])
+  @@index([severity])
 }

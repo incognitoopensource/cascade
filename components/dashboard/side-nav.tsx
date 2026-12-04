@@ -1,0 +1,81 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+const links = [
+  { href: "/dashboard", label: "Overview" },
+  { href: "/dashboard/incidents", label: "Incidents" },
+];
+
+const future = [
+  { label: "On-call", phase: "Phase 3" },
+  { label: "Escalations", phase: "Phase 4" },
+  { label: "Integrations", phase: "Phase 8" },
+];
+
+function NavIcon({ name }: { name: string }) {
+  if (name === "Incidents") {
+    return (
+      <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+        <path d="M12 3l9 16H3l9-16z" strokeLinejoin="round" />
+        <path d="M12 9v4M12 16.5v.01" strokeLinecap="round" />
+      </svg>
+    );
+  }
+  return (
+    <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+      <rect x="3" y="3" width="7" height="7" rx="1.5" />
+      <rect x="14" y="3" width="7" height="7" rx="1.5" />
+      <rect x="3" y="14" width="7" height="7" rx="1.5" />
+      <rect x="14" y="14" width="7" height="7" rx="1.5" />
+    </svg>
+  );
+}
+
+export function SideNav() {
+  const pathname = usePathname();
+
+  return (
+    <nav className="flex-1 space-y-1 px-3">
+      {links.map((item) => {
+        const active =
+          item.href === "/dashboard"
+            ? pathname === "/dashboard"
+            : pathname.startsWith(item.href);
+        return (
+          <Link
+            key={item.href}
+            href={item.href}
+            aria-current={active ? "page" : undefined}
+            className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-[13px] font-semibold transition ${
+              active
+                ? "bg-white/10 text-white"
+                : "text-white/60 hover:bg-white/5 hover:text-white"
+            }`}
+          >
+            <NavIcon name={item.label} />
+            {item.label}
+          </Link>
+        );
+      })}
+
+      <p className="px-3 pb-1 pt-6 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/25">
+        Coming next
+      </p>
+      {future.map((item) => (
+        <div
+          key={item.label}
+          aria-disabled="true"
+          className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-[13px] text-white/35"
+        >
+          <span className="h-[18px] w-[18px] rounded-md border border-white/10" />
+          <span className="flex-1">{item.label}</span>
+          <span className="rounded-full bg-white/5 px-2 py-0.5 text-[10px] font-medium text-white/30">
+            {item.phase}
+          </span>
+        </div>
+      ))}
+    </nav>
+  );
+}

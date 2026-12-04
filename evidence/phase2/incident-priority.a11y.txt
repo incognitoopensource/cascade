@@ -1,0 +1,432 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Incidents Incident Priority
+      - heading "Incident Priority" [level=1]
+      - paragraph: Establish an incident classification scheme and assign incident priorities for effective triage
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/incidents/incident-priority.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: Incident priority allows you to classify incidents by priority levels. Just as alerts can have different
+        - link "severity":
+          - /url: /incident-management/incidents/dynamic-notifications#eventalert-severity-levels
+        - text: levels and notifications can have different
+        - link "urgency":
+          - /url: /incident-management/services/configurable-service-settings#notification-urgency
+        - text: levels, incidents can be classified into different priority levels. Priority labels are customized on a per-account basis, so you can configure the priority scheme in PagerDuty to match the scheme you may already be using in other tools.
+      - list:
+        - listitem:
+          - link "Establish an Incident Classification Scheme":
+            - /url: "#establish-an-incident-classification-scheme"
+        - listitem:
+          - link "Configure Incident Priority":
+            - /url: "#configure-incident-priority"
+        - listitem:
+          - link "Prioritize an Incident":
+            - /url: "#prioritize-an-incident"
+        - listitem:
+          - link "Disable Incident Priority":
+            - /url: "#disable-incident-priority"
+      - heading "Establish an Incident Classification Scheme#" [level=2]:
+        - link "Establish an Incident Classification Scheme#":
+          - /url: "#establish-an-incident-classification-scheme"
+      - paragraph:
+        - text: Before
+        - link "configuring incident priority":
+          - /url: "#configure-incident-priority"
+        - text: ", establish an incident classification scheme. Your incident classification scheme establishes a common language and criteria for communicating about incident levels and response elements. This information is ideally shared organization-wide. Remember that this scheme is not just for technical responders and support staff; other parts of your organization may need to be aware of incidents and their assessed impact, and occasionally participate in incident response, as well."
+      - paragraph: "The following are the steps to establish an incident classification scheme:"
+      - list:
+        - listitem:
+          - strong: List the incident classification levels
+          - text: ": This is usually P1 through P5 (for priority), or SEV-1 through SEV-5 (for severity). Typically, the lower the number, the higher its impact (i.e., P1 is more important than P5)."
+        - listitem:
+          - strong: Define what each level means
+          - text: ": Describe the impact and characteristics that apply to each classification level. These guidelines must be clear and objective enough that responders can accurately assess an open incident and assign it to a level. That said, incidents may be upgraded or downgraded as the situation evolves."
+        - listitem:
+          - strong: Define the expected response
+          - text: ": For each classification level, identify the expected scope and response urgency. Some organizations also have formal or informal service-level agreements at each level."
+      - paragraph:
+        - text: For more information and examples, refer to
+        - link "Severity Levels":
+          - /url: /ops-guides/incident-response-guide/severity-levels
+        - text: in the
+        - link "Incident Response Guide":
+          - /url: /ops-guides/incident-response-guide
+        - text: .
+      - paragraph: If your organization does not have an incident classification scheme in place, defining a limited number of classification levels is essential for effective triage and major incident response processes. If, on the other hand, you have more than five classification levels, think critically about how many levels would benefit your organization in practice. The more levels you have, the more complex and time-consuming triage can become.
+      - paragraph: Tip
+      - text: The Incident Priority feature does not allow any of the five levels to be blank. If your organization uses fewer than five classification levels, you can enter
+      - code: "---"
+      - text: for any unused levels.
+      - heading "Configure Incident Priority#" [level=2]:
+        - link "Configure Incident Priority#":
+          - /url: "#configure-incident-priority"
+      - paragraph:
+        - text: After establishing your
+        - link "incident classification scheme":
+          - /url: "#establish-an-incident-classification-scheme"
+        - text: ", the next step is to configure the levels in PagerDuty."
+      - paragraph: Required User Permissions
+      - text: The Account Owner and Admins/Global Admins can configure and edit Incident Priority levels.
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: User Icon
+        - strong: Account Settings
+        - text: instead of
+        - strong: Settings
+        - text: throughout this article.
+      - paragraph: "To configure this feature, in the PagerDuty web app:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Incident Settings
+          - text: .
+        - listitem:
+          - text: Toggle
+          - strong: Enable incident priority levels
+          - text: to the
+          - strong: "on"
+          - text: position.
+        - listitem:
+          - text: Under
+          - strong: Incident Priority
+          - text: ", you can classify incidents with five different priority levels. Customize your levels with the following:"
+      - table:
+        - rowgroup:
+          - row "Field More info":
+            - columnheader "Field"
+            - columnheader "More info"
+        - rowgroup:
+          - row "Priority Level This is typically P1-P5 or SEV-1-SEV-5.":
+            - cell "Priority Level"
+            - cell "This is typically P1-P5 or SEV-1-SEV-5."
+          - row "Color Color labels draw attention to the most important incidents in a dashboard or other view. Use distinctive colors for the levels corresponding to major incidents to enhance visibility of the most important incidents. For example, at PagerDuty, we use red and orange for our two highest levels, and blue and gray for lower-priority incident levels.":
+            - cell "Color"
+            - cell "Color labels draw attention to the most important incidents in a dashboard or other view. Use distinctive colors for the levels corresponding to major incidents to enhance visibility of the most important incidents. For example, at PagerDuty, we use red and orange for our two highest levels, and blue and gray for lower-priority incident levels."
+          - row "Description (optional) Describe the incident impact and characteristics that apply to each classification level. These guidelines must be clear and objective enough that responders can accurately assess an open incident and assign it exactly one level.":
+            - cell "Description (optional)":
+              - text: Description (
+              - emphasis: optional
+              - text: )
+            - cell "Describe the incident impact and characteristics that apply to each classification level. These guidelines must be clear and objective enough that responders can accurately assess an open incident and assign it exactly one level."
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to configure incident priority"
+        - emphasis: Configure incident priority
+      - paragraph:
+        - text: Priority is displayed on the
+        - strong: Incidents
+        - text: page and on an incident's details page in both the web and mobile apps.
+      - heading "Prioritize an Incident#" [level=2]:
+        - link "Prioritize an Incident#":
+          - /url: "#prioritize-an-incident"
+      - paragraph:
+        - text: Prioritizing incidents helps drive decisions around the response process and provides valuable context for others. When looking at an incident, the priority provides an immediate, clear indication of the prior assessment that hass been performed. You can set the Incident priority at creation or after the incident has been triggered. The following is an incident with a priority level set,
+        - strong: SEV-1
+        - text: ":"
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to prioritize an incident during triage"
+        - emphasis: Prioritize an incident during triage
+      - paragraph: "In addition, priority is clearly displayed on the incident dashboard, making it easy to see when critical issues are active. You can sort incidents by priority on this page, so that whether looking at incidents for a single team or across your whole organization, you can instantly see critical issues:"
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing incident priority on the Incidents page"
+        - emphasis: View incident priority
+      - paragraph: "You can set incident priority in multiple ways:"
+      - button "Expand all"
+      - button "Set Incident Priority Using the Web App"
+      - button "Set Incident Priority Using the Mobile App"
+      - button "Set Incident Priority via the REST API"
+      - button "Set Incident Priority via Event Orchestration"
+      - heading "Disable Incident Priority#" [level=2]:
+        - link "Disable Incident Priority#":
+          - /url: "#disable-incident-priority"
+      - paragraph: "As an Account Owner, you can disable incident priority in the web app using the following steps:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Incident Settings
+          - text: .
+        - listitem:
+          - text: Toggle
+          - strong: Enable Incident Priority Levels
+          - text: to the
+          - strong: "off"
+          - text: position. Once disabled, the
+          - strong: Priority
+          - text: column on your Incidents page no longer appears.
+      - paragraph: Retained Configuration Settings
+      - text: After disabling incident priority, PagerDuty retains your configuration settings. If you choose to re-enable incident priority later, toggle
+      - strong: Enable Incident Priority Levels
+      - text: to the
+      - strong: "on"
+      - text: position — your historical settings will be preserved, so you will not need to reconfigure them from scratch.
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Establish an Incident Classification Scheme":
+              - /url: "#establish-an-incident-classification-scheme"
+          - listitem:
+            - link "Configure Incident Priority":
+              - /url: "#configure-incident-priority"
+          - listitem:
+            - link "Prioritize an Incident":
+              - /url: "#prioritize-an-incident"
+          - listitem:
+            - link "Disable Incident Priority":
+              - /url: "#disable-incident-priority"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

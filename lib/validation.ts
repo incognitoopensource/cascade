@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { ROLES } from "./roles";
+import { SEVERITIES, URGENCIES } from "./incident-meta";
 import { ValidationError } from "./errors";
 
 export const emailSchema = z
@@ -68,3 +69,22 @@ export function parseOrThrow<T extends z.ZodTypeAny>(schema: T, data: unknown): 
   }
   return result.data;
 }
+
+export const severitySchema = z.enum(SEVERITIES);
+export const urgencySchema = z.enum(URGENCIES);
+
+export const createIncidentSchema = z.object({
+  teamId: z.string().min(1, "Choose a workspace."),
+  title: z
+    .string()
+    .trim()
+    .min(3, "Title must be at least 3 characters.")
+    .max(120, "Title must be 120 characters or fewer."),
+  description: z
+    .string()
+    .trim()
+    .max(2000, "Description must be 2000 characters or fewer.")
+    .optional(),
+  severity: severitySchema,
+  urgency: urgencySchema,
+});

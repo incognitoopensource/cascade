@@ -76,6 +76,11 @@ body {
     @apply mt-1.5 text-xs leading-relaxed text-ink-600/70;
   }
 
+  .filter-control {
+    @apply h-9 rounded-xl border border-mist-200 bg-white px-2.5 text-[12px] text-ink-900 outline-none transition placeholder:text-ink-600/40 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/10;
+  }
+
+
   .error-note {
     @apply flex items-start gap-2 rounded-xl border border-red-200 bg-red-50 px-3.5 py-2.5 text-[13px] text-red-700;
   }
@@ -83,4 +88,9 @@ body {
   .badge {
     @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-semibold tracking-wide;
   }
+}
+
+dialog::backdrop {
+  background: rgba(6, 10, 22, 0.55);
+  backdrop-filter: blur(3px);
 }

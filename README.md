@@ -3,7 +3,7 @@
 **Calm command for messy incidents.** A PagerDuty-style incident management demo that runs
 entirely on your machine — no cloud accounts, no API keys, no external services.
 
-> Phase 1: local auth, users & teams. Incident feed, on-call, escalations, notifications,
+> Phase 1–2: local auth/users/teams **and** the incident feed. On-call, escalations, notifications,
 > status page and integrations arrive in later phases (see `BUILD_PROGRESS.md`).
 
 ## Why it is safe to run
@@ -37,7 +37,7 @@ Open http://localhost:3000 and sign in:
 
 Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam first).
 
-## What works (Phase 1)
+## What works (Phase 1–2)
 
 - Sign up (3-step wizard: account → workspace → review), sign in (email-first, two steps), sign out
 - Local password reset: generates a one-hour link that is shown in the UI
@@ -47,6 +47,16 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - Server-enforced RBAC: only admins invite / change roles / remove members; last admin protected
 - Session protection: middleware guards `/dashboard/*`, opaque HttpOnly cookies
 - Ownership checks: every team read goes through your membership
+
+### Incident feed (Phase 2)
+
+- Team-scoped incident list with status counts, defaulting to **Triggered + Acknowledged**
+- Status chips (Open / Triggered / Acknowledged / Resolved / All), severity filter, workspace filter
+- Case-insensitive search over title and description
+- **New incident** dialog: title, description, workspace, severity (SEV-1…SEV-5), urgency (High/Low)
+- Per-team incident numbering (`#1`, `#2`, …), initial status always Triggered
+- Viewer role is read-only: no declare button and the server rejects creation
+- 11 seeded incidents across both workspaces
 
 ## Roles
 
@@ -78,20 +88,28 @@ npm run db:reset   # wipe + reseed
 - `tests/invites.test.ts` — invite → accept, wrong account, duplicates, existing members
 - `tests/rbac.test.ts` — non-admin denial, last-admin guard, member removal, non-member access
 - `tests/validation.test.ts` — invalid email/role/name + full password reset flow
+- `tests/incidents.test.ts` — listing scope, severity/status filters, search, creation numbering, viewer denial
 - `tests/http.test.ts` — Supertest: signup over HTTP sets an HttpOnly cookie
 
 Click-through verification: `npm run verify:ui` (drives the real UI with the Chromium bundled by REA).
 
 ## Screenshots
 
-| Admin dashboard | Viewer workspace |
+| Admin dashboard | Incident feed |
 | --- | --- |
-| ![Admin dashboard](evidence/phase1/verify-dashboard.png) | ![Viewer view](evidence/phase1/verify-team-viewer.png) |
+| ![Admin dashboard](evidence/phase1/verify-dashboard.png) | ![Incident feed](evidence/phase1/verify-incidents.png) |
+
+| Viewer workspace (read-only) |
+| --- |
+| ![Viewer view](evidence/phase1/verify-team-viewer.png) |
 
 ## Evidence
 
-Phase 1 study lives in `evidence/phase1/` — REA captures of the public PagerDuty auth pages,
-`STUDY.md` with SEEN / INFERRED / UNKNOWN findings, and the scenario files used.
+- `evidence/phase1/` — REA captures of the public PagerDuty auth pages, `STUDY.md`.
+- `evidence/phase2/` — REA captures of the official PagerDuty **documentation** pages
+  (incidents overview, navigate page, priority, create incident), each with its own `STUDY.md`.
+  The authenticated console was not accessible, so behaviour is sourced from docs and labelled
+  SEEN / INFERRED / UNKNOWN — never treated as observed UI.
 
 ## Not affiliated
 
