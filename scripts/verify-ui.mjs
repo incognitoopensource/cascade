@@ -149,6 +149,26 @@ try {
   check("override dialog is available", (await page.locator('button:has-text("Schedule an override")').count()) > 0);
   await page.screenshot({ path: path.join(outDir, "verify-schedule.png") });
 
+  // 4d. Escalation policies
+  await page.click('a:has-text("Escalation policies")');
+  await page.waitForURL("**/dashboard/escalations", { timeout: 15000 });
+  await page.waitForSelector("h1");
+  check("escalations page lists policy", (await page.locator("text=Platform escalation").count()) > 0);
+  await page.screenshot({ path: path.join(outDir, "verify-escalations.png") });
+
+  await page.click('a:has-text("Platform escalation")');
+  await page.waitForURL(/dashboard\/escalations\/[a-z0-9]+/);
+  await page.waitForSelector("h1");
+  check(
+    "policy shows three levels",
+    (await page.locator("li:has-text(\"On-call schedule\")").count()) >= 1 &&
+      (await page.locator("text=Miguel Santos").count()) > 0 &&
+      (await page.locator("text=Ada Okafor").count()) > 0,
+  );
+  check("policy shows escalation preview", (await page.locator("text=Escalation preview").count()) > 0);
+  check("policy exposes add-level builder", (await page.locator('button:has-text("Add level")').count()) > 0);
+  await page.screenshot({ path: path.join(outDir, "verify-escalation-detail.png") });
+
   // 5. Sign out
   await page.click('button:has-text("Sign out")');
   await page.waitForURL("**/login", { timeout: 10000 });
@@ -191,6 +211,14 @@ try {
   check(
     "viewer has no New schedule button",
     (await viewer.locator('button:has-text("New schedule")').count()) === 0,
+  );
+
+  // viewer cannot edit policies
+  await viewer.goto(`${BASE}/dashboard/escalations`, { waitUntil: "load" });
+  await viewer.waitForSelector("h1");
+  check(
+    "viewer has no New policy button",
+    (await viewer.locator('button:has-text("New policy")').count()) === 0,
   );
 
   const anon = await browser.newContext();

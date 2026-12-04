@@ -1,0 +1,602 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Collapse Escalation Policies" [expanded]
+        - list:
+          - listitem:
+            - link "Escalation Policies and Schedules":
+              - /url: /incident-management/schedules/escalation-policies-and-schedules
+          - listitem:
+            - link "Round Robin Scheduling":
+              - /url: /incident-management/schedules/round-robin-scheduling
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Schedules Escalation Policies and Schedules
+      - heading "Escalation Policies and Schedules" [level=1]
+      - paragraph: Connect a schedule to a service via escalation policy
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/schedules/escalation-policies-and-schedules.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - link "On-call schedules":
+          - /url: /incident-management/schedules/schedule-basics
+        - text: represent your teams' on-call responsibilities in PagerDuty, while escalation policies allow you to connect services to on-call schedules, and they ensure that the right people are notified at the right time. Schedule members will receive incident notifications once the schedule is added to an escalation policy, and a service uses that escalation policy.
+      - paragraph: Availability
+      - paragraph: Free accounts are limited to one schedule and one escalation policy. Other pricing plans do not have a set limit on the number of schedules and escalation policies.
+      - heading "Connect a Schedule to a Service via Escalation Policy#" [level=2]:
+        - link "Connect a Schedule to a Service via Escalation Policy#":
+          - /url: "#connect-a-schedule-to-a-service-via-escalation-policy"
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: People
+        - strong: Schedules
+        - text: and
+        - strong: People
+        - strong: Escalation Policies
+        - text: instead of
+        - strong: Schedules
+        - strong: Schedules
+        - text: and
+        - strong: Schedules
+        - strong: Escalation Policies
+        - text: in the steps in this article.
+      - paragraph: "To connect an on-call schedule to a service:"
+      - list:
+        - listitem:
+          - text: In the web app, go to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: click next to your desired escalation policy
+          - emphasis: or
+          - link "create a new escalation policy":
+            - /url: /incident-management/schedules/escalation-policies#create-an-escalation-policy
+          - text: .
+        - listitem:
+          - text: Add your schedule to the escalation policy at the appropriate level and click
+          - strong: Save
+          - text: .
+          - list:
+            - listitem:
+              - text: For more information about configuring escalation policies, see
+              - link "Escalation Policy Basics":
+                - /url: /incident-management/schedules/escalation-policies#create-an-escalation-policy
+              - text: .
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: select your desired service
+          - emphasis: or
+          - link "create a new service":
+            - /url: /incident-management/services/services-and-integrations#create-a-service
+          - text: .
+        - listitem:
+          - text: "Assign your escalation policy to the service:"
+          - list:
+            - listitem:
+              - text: If you are editing an existing service, read
+              - link "Edit a Service's Escalation Policy":
+                - /url: /incident-management/services/services-and-integrations#edit-a-services-escalation-policy
+              - text: .
+            - listitem:
+              - text: If you are creating a new service, read
+              - link "Create a Service":
+                - /url: /incident-management/services/services-and-integrations#create-a-service
+              - text: .
+      - heading "Deactivate Schedules via Escalation Policies#" [level=3]:
+        - link "Deactivate Schedules via Escalation Policies#":
+          - /url: "#deactivate-schedules-via-escalation-policies"
+      - paragraph: To pause or deactivate notifications from a service connected to a particular schedule, you can change the escalation policy that the service uses.
+      - paragraph: "To change the escalation policy a service uses:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: .
+        - listitem:
+          - text: Find the service that notifies the schedule you would like to pause or deactivate select the
+          - strong: Settings
+          - text: tab click
+          - strong: Edit
+          - text: in the
+          - strong: Assign and Notify
+          - text: section.
+        - listitem:
+          - text: In the
+          - strong: Assign to escalation policy
+          - text: section, select an escalation policy that does not use the schedule you wish to pause or deactivate.
+        - listitem:
+          - text: Click
+          - strong: Save Changes
+          - text: .
+      - figure "Assign a different escalation policy to a service":
+        - img "Assign a different escalation policy to a service"
+        - text: Assign a different escalation policy to a service
+      - paragraph: Repeat for Other Services
+      - paragraph: If any other services use the same escalation policy, you need to repeat this process for those services.
+      - heading "Escalation Policy and Schedule Use Cases#" [level=2]:
+        - link "Escalation Policy and Schedule Use Cases#":
+          - /url: "#escalation-policy-and-schedule-use-cases"
+      - paragraph: "Escalation policies and schedules can be configured in many ways to fit your team's needs. The following are examples of common methods of configuring these features together:"
+      - list:
+        - listitem:
+          - link "Notify a secondary responder when the primary does not respond":
+            - /url: "#notify-a-secondary-responder-when-the-primary-does-not-respond"
+        - listitem:
+          - link "On-Call Shadowing":
+            - /url: "#on-call-shadowing"
+        - listitem:
+          - link "Notify multiple users during specific times":
+            - /url: "#notify-multiple-users-during-specific-times"
+      - heading "Notify a Secondary Responder When the Primary Does Not Respond#" [level=3]:
+        - link "Notify a Secondary Responder When the Primary Does Not Respond#":
+          - /url: "#notify-a-secondary-responder-when-the-primary-does-not-respond"
+      - paragraph: "It is a common need to set up a backup, secondary responder in case the primary responder does not acknowledge an incident. To create primary and secondary on-call users:"
+      - list:
+        - listitem:
+          - link "Create schedules for the primary and secondary on-call levels":
+            - /url: "#create-schedules-for-the-primary-and-secondary-on-call-levels"
+          - text: .
+        - listitem:
+          - link "Add each schedule to the appropriate escalation level":
+            - /url: "#add-each-schedule-to-the-appropriate-escalation-level"
+          - text: .
+      - heading "Create Schedules for the Primary and Secondary On-Call Levels#" [level=4]:
+        - link "Create Schedules for the Primary and Secondary On-Call Levels#":
+          - /url: "#create-schedules-for-the-primary-and-secondary-on-call-levels"
+      - paragraph:
+        - text: This example uses a
+        - strong: Primary
+        - text: schedule and a
+        - strong: Secondary
+        - text: schedule. Both schedules rotate weekly on Monday at 0900 and have multiple people in the rotation. The person from the
+        - strong: Primary
+        - text: schedule is the first responder and the person from the
+        - strong: Secondary
+        - text: schedule is the backup, in case the first responder does not take action on an incident.
+      - figure "Primary schedule":
+        - img "A screenshot of the PagerDuty web app showing the primary schedule"
+        - text: Primary schedule
+      - figure "Secondary schedule":
+        - img "A screenshot of the PagerDuty web app showing the secondary schedule"
+        - text: Secondary schedule
+      - paragraph: Schedule Layer Precedence
+      - paragraph:
+        - text: See the section
+        - link "Schedule Layer Precedence":
+          - /url: "#schedule-layer-precedence"
+        - text: for more information about why two schedules are required for a primary/secondary setup.
+      - heading "Add Each Schedule to the Appropriate Escalation Level#" [level=4]:
+        - link "Add Each Schedule to the Appropriate Escalation Level#":
+          - /url: "#add-each-schedule-to-the-appropriate-escalation-level"
+      - paragraph: Once you have created on-call schedules to represent primary and secondary levels, you can add each schedule to an escalation policy.
+      - paragraph:
+        - text: In the following screenshot, the
+        - strong: Primary
+        - text: schedule is the first escalation level and the
+        - strong: Secondary
+        - text: "schedule is the second escalation level. The expected behavior for this escalation policy is as follows:"
+      - list:
+        - listitem:
+          - text: When an incident triggers, it will be immediately assigned to whoever is on call in the
+          - strong: Primary
+          - text: schedule.
+        - listitem:
+          - text: The
+          - strong: Primary
+          - text: schedule user has 30 minutes to take action on the incident (i.e., acknowledge, resolve, or reassign the incident).
+        - listitem:
+          - text: If the user on the
+          - strong: Primary
+          - text: schedule does not take action on the incident within 30 minutes, the incident will escalate to the on-call user at the second escalation level.
+        - listitem:
+          - text: If the person on the
+          - strong: Secondary
+          - text: schedule does not take action on the incident within 30 minutes, then the incident is reassigned and escalated to the person on the
+          - strong: Primary
+          - text: schedule (
+          - strong: Repeats 3 times if no one acknowledges incidents
+          - text: ).
+      - figure "Primary and Secondary schedules added to an escalation policy":
+        - img "A screenshot of the PagerDuty web app showing the Primary and Secondary schedules added to an escalation policy"
+        - text: Primary and Secondary schedules added to an escalation policy
+      - paragraph:
+        - text: Alternatively, if you would like
+        - emphasis: both
+        - text: your
+        - strong: Primary
+        - text: and
+        - strong: Secondary
+        - text: on-call users to be notified when an incident triggers, you can add both schedules to the same escalation level.
+      - figure "Primary and Secondary schedules at the same escalation level":
+        - img "A screenshot of the PagerDuty web app showing Primary and Secondary schedules at the same escalation level"
+        - text: Primary and Secondary schedules at the same escalation level
+      - paragraph: Tip
+      - paragraph: You must have a minimum of five minutes between escalation levels if you have more than one person/schedule in an escalation level.
+      - heading "On-Call Shadowing#" [level=3]:
+        - link "On-Call Shadowing#":
+          - /url: "#on-call-shadowing"
+      - paragraph: A common practice for new hires is to have them shadow the primary on-call responder, so they can gain experience before taking on responsibility for a service. You can achieve this by creating a dedicated shadow schedule, and placing it alongside the primary on-call schedule on the escalation policy.
+      - heading "Create a Shadow Schedule with a Placeholder User#" [level=4]:
+        - link "Create a Shadow Schedule with a Placeholder User#":
+          - /url: "#create-a-shadow-schedule-with-a-placeholder-user"
+      - list:
+        - listitem:
+          - text: In the PagerDuty web app, navigate to
+          - strong: Schedules
+          - strong: Schedules
+          - text: and click
+          - strong: New Schedule
+          - text: .
+        - listitem:
+          - text: Enter a
+          - strong: Schedule Name
+          - text: (for example, On-call Shadow), select a placeholder user in schedule
+          - strong: Layer 1
+          - text: ", and click"
+          - strong: Save Schedule
+          - text: .
+      - heading "Add the Shadow Schedule to Your Escalation Policy#" [level=4]:
+        - link "Add the Shadow Schedule to Your Escalation Policy#":
+          - /url: "#add-the-shadow-schedule-to-your-escalation-policy"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: .
+        - listitem:
+          - text: Select your preferred escalation policy and click
+          - strong: Edit Escalation Policy
+          - text: .
+        - listitem:
+          - text: Add the schedule you created in the previous step to the first escalation level and click
+          - strong: Save
+          - text: .
+      - heading "Add the Shadowing User to the Shadow Schedule#" [level=4]:
+        - link "Add the Shadowing User to the Shadow Schedule#":
+          - /url: "#add-the-shadowing-user-to-the-shadow-schedule"
+      - list:
+        - listitem:
+          - text: Add the shadowing user to the shadow schedule, either by
+          - link "adding them to the rotation":
+            - /url: /incident-management/schedules/edit-schedules#add-users-to-existing-schedules
+          - text: or as an
+          - link "override":
+            - /url: /incident-management/schedules/edit-schedules#create-overrides
+          - text: for the appropriate amount of time.
+      - heading "Notify Multiple Users During Specific Times#" [level=3]:
+        - link "Notify Multiple Users During Specific Times#":
+          - /url: "#notify-multiple-users-during-specific-times"
+      - paragraph: In many cases, you have a group of people on call during business hours and a different group of people on call after business hours, or different groups of people on call at various times of the day. The intended use of an escalation policy is to notify one person at a time, but you may have situations when you want to notify multiple people at the same time.
+      - paragraph: "To notify multiple users at the same time, but only during specific times, you want to:"
+      - list:
+        - listitem:
+          - link "Create individual on-call schedules for each person":
+            - /url: "#create-individual-on-call-schedules-for-each-person"
+          - text: .
+        - listitem:
+          - link "Add the schedules to the appropriate level of an escalation policy":
+            - /url: "#add-schedules-to-an-escalation-policy"
+          - text: .
+      - paragraph: "This example uses the following setup:"
+      - list:
+        - listitem: User 1 and User 2 are on call during business hours, Monday through Friday 0800 – 1700, and should be notified at the same time.
+        - listitem: User 3 and User 4 on call after business hours, Monday through Friday 1700 – 0800, and should be notified at the same time.
+        - listitem: User 5 and User 6 are on call during the weekend, Friday 1700 – Monday 0800, and should be notified at the same time.
+      - heading "Create Individual On-Call Schedules for Each Person#" [level=4]:
+        - link "Create Individual On-Call Schedules for Each Person#":
+          - /url: "#create-individual-on-call-schedules-for-each-person"
+      - paragraph:
+        - text: The first step is to create an
+        - link "on-call schedule":
+          - /url: /incident-management/schedules/schedule-basics#create-a-schedule
+        - text: for each user, reflecting their specific on-call times.
+      - paragraph: "The following are examples for each of the three shifts. Here is what User 1's schedule would look like. User 1 is on call Monday through Friday from 0800 to 1700:"
+      - figure "User 1's restricted weekday shifts":
+        - img "A screenshot of the PagerDuty web app showing User 1's restricted weekday shifts"
+        - text: User 1's restricted weekday shifts
+      - paragraph: "User 3 is on call during the week from 1700 to 0800:"
+      - figure "User 3's restricted weekday shifts":
+        - img "A screenshot of the PagerDuty web app showing User 3's restricted weekday shifts"
+        - text: User 3's restricted weekday shifts
+      - paragraph: "User 5 is on call over the weekend, from Friday 1700 to Monday 0800:"
+      - figure "User 5's restricted weekend shift":
+        - img "A screenshot of the PagerDuty web app showing User 5's restricted weekend shift"
+        - text: User 5's restricted weekend shift
+      - heading "Add Schedules to an Escalation Policy#" [level=4]:
+        - link "Add Schedules to an Escalation Policy#":
+          - /url: "#add-schedules-to-an-escalation-policy"
+      - paragraph: Once you have created a schedule for each user, you can add them to an escalation policy.
+      - paragraph: The following image shows all six schedules in the first level of the escalation policy. With this configuration, if an incident triggers Monday through Friday between 0800 and 1700, User 1 and User 2 will be notified and assigned to the incident, since they are the only users who are on call at that escalation level during those times.
+      - paragraph: If an incident triggers Monday through Friday 1700 and 0800, User 3 and User 4 will both be assigned to the incident and notified, since they are the only users who are on call at that escalation level during those times.
+      - paragraph: On the weekends, Friday 1700 to Monday 0800, only User 5 and User 6 will be assigned to incidents and notified.
+      - figure "Schedules added to an escalation policy":
+        - img "A screenshot of the PagerDuty web app showing Schedules added to an escalation policy"
+        - text: Schedules added to an escalation policy
+      - paragraph: In this example, the escalation policy is set up so that if an incident is not acknowledged or resolved within 30 minutes, it will escalate to the team's manager, User 7.
+      - heading "Schedule Layer Precedence#" [level=2]:
+        - link "Schedule Layer Precedence#":
+          - /url: "#schedule-layer-precedence"
+      - paragraph:
+        - text: An important concept to grasp is that only
+        - emphasis: one user per schedule can be on call
+        - text: . In other words, you cannot notify multiple users at once using a single schedule. With the goal of notifying multiple users at once, a natural first instinct would be to add multiple layers to a schedule — one layer for each on-call responder, for example. The way PagerDuty schedules work, however, is that the lowest layer on a schedule takes precedence over any others.
+      - paragraph: "The following screenshot demonstrates what happens when multiple schedule layers are stacked on top of each other, i.e., Layer 3 takes precedence over Layers 1 and 2:"
+      - figure "Bottom schedule layer precedence":
+        - img "A screenshot of the PagerDuty web app demonstrating Bottom schedule layer precedence"
+        - text: Bottom schedule layer precedence
+      - paragraph:
+        - text: With this in mind,
+        - link "adding multiple schedules and/or users to an escalation policy":
+          - /url: /incident-management/schedules/escalation-policies#notify-multiple-users-at-once
+        - text: is the only way to notify multiple users at once.
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Connect a Schedule to a Service via Escalation Policy":
+              - /url: "#connect-a-schedule-to-a-service-via-escalation-policy"
+          - listitem:
+            - link "Deactivate Schedules via Escalation Policies":
+              - /url: "#deactivate-schedules-via-escalation-policies"
+          - listitem:
+            - link "Escalation Policy and Schedule Use Cases":
+              - /url: "#escalation-policy-and-schedule-use-cases"
+          - listitem:
+            - link "Notify a Secondary Responder When the Primary Does Not Respond":
+              - /url: "#notify-a-secondary-responder-when-the-primary-does-not-respond"
+          - listitem:
+            - link "On-Call Shadowing":
+              - /url: "#on-call-shadowing"
+          - listitem:
+            - link "Notify Multiple Users During Specific Times":
+              - /url: "#notify-multiple-users-during-specific-times"
+          - listitem:
+            - link "Schedule Layer Precedence":
+              - /url: "#schedule-layer-precedence"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

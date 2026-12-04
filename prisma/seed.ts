@@ -285,6 +285,74 @@ async function main() {
     });
   }
 
+  const existingPolicies = await db.escalationPolicy.count();
+  if (existingPolicies === 0) {
+    const platformSchedule = await db.schedule.findFirst({
+      where: { teamId: platform.id, name: "Platform on-call" },
+    });
+    const paymentsSchedule = await db.schedule.findFirst({
+      where: { teamId: payments.id, name: "Payments rotation" },
+    });
+
+    if (platformSchedule && paymentsSchedule) {
+      await db.escalationPolicy.create({
+        data: {
+          teamId: platform.id,
+          name: "Platform escalation",
+          description: "Primary platform responders, then engineering leads.",
+          repeatCount: 0,
+          rules: {
+            create: [
+              {
+                position: 1,
+                delayMinutes: 5,
+                targetType: "SCHEDULE",
+                scheduleId: platformSchedule.id,
+              },
+              {
+                position: 2,
+                delayMinutes: 10,
+                targetType: "USER",
+                userId: users["miguel@cascade.dev"],
+              },
+              {
+                position: 3,
+                delayMinutes: 0,
+                targetType: "USER",
+                userId: users["ada@cascade.dev"],
+              },
+            ],
+          },
+        },
+      });
+
+      await db.escalationPolicy.create({
+        data: {
+          teamId: payments.id,
+          name: "Payments escalation",
+          description: "Payments rotation, then the payments lead; repeats once.",
+          repeatCount: 1,
+          rules: {
+            create: [
+              {
+                position: 1,
+                delayMinutes: 10,
+                targetType: "SCHEDULE",
+                scheduleId: paymentsSchedule.id,
+              },
+              {
+                position: 2,
+                delayMinutes: 0,
+                targetType: "USER",
+                userId: users["jonas@cascade.dev"],
+              },
+            ],
+          },
+        },
+      });
+    }
+  }
+
   console.log("Seeded Cascade demo data.");
   console.log(`  Users: ${people.length}, teams: 2 (platform, payments), incidents seeded`);
   console.log(`  Password for every demo user: ${DEMO_PASSWORD}`);

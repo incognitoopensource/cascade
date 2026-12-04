@@ -1,6 +1,6 @@
 # BUILD PROGRESS — Cascade
 
-Updated: 2026-12-04 · Phase 1–3 complete, Phase 4 not started.
+Updated: 2026-12-04 · Phase 1–4 complete, Phase 5 not started.
 
 ## Phase 1 — Auth, Users & Teams ✅
 
@@ -112,11 +112,57 @@ edit-schedules (overrides).
   offset until recreated; docs do not describe the target algorithm either (UNKNOWN).
 - Positions are re-indexed after removal to keep rotation order stable.
 
-## Phase 4–8 — Not started
+## Phase 4 — Escalation policies ✅
 
-Escalation policies → incident lifecycle → notifications → status page → integrations.
+Study: official escalation docs (authenticated console inaccessible).
+Evidence: `evidence/phase4/STUDY.md` + two REA captures
+(`escalation-policies`, `escalation-policies-and-schedules`).
+
+| Item | Status | Notes |
+| --- | --- | --- |
+| Policy creation | ✅ | name, workspace, optional description, repeat 0–9 |
+| Level builder | ✅ | ordered levels; target = schedule or user |
+| Delays | ✅ | wait before next level; first level forced immediate |
+| Escalation plan | ✅ | pure `planEscalation` with repeat cycles |
+| Next target | ✅ | `nextEscalation` after a given minute |
+| Max attempts | ✅ | levels × (repeats + 1) |
+| Acknowledgement stop | ✅ | plan excludes steps after the ack minute |
+| Preview timeline | ✅ | offsets, levels, attempt numbers |
+| RBAC | ✅ | viewers read-only; server-enforced |
+| Seed | ✅ | 2 policies (Platform non-repeating, Payments repeating once) |
+| Tests | ✅ | 5 new (35 total) |
+| Build + click-through | ✅ | see log |
+
+### Verification log (2026-12-04, final run)
+
+- `npx vitest run` → **35 passed / 9 files**.
+- `npm run build` → **passes**, 11 routes.
+- `node scripts/verify-ui.mjs` → **26/26 checks**, including policy list, three-level detail,
+  preview timeline, add-level builder and viewer read-only policy controls.
+- Screenshots: `evidence/phase1/verify-escalations.png`, `verify-escalation-detail.png`.
+
+### Evidence vs. inference (Phase 4)
+
+- SEEN: ordered rules/levels; first notification immediate; per-rule timeout before the next
+  level; acknowledgement stops escalation (resolve/reassign too); users and/or schedules as
+  targets; repeat up to nine times; default 30-minute timeout; policy roles; one service ↔ one
+  policy.
+- INFERRED: submitted wait updates the previous level; repeat restarts at level 1; viewer
+  read-only; preview in UTC.
+- UNKNOWN: repeat semantics when edited mid-escalation; notification order within a multi-target
+  level; whether reassignment resets the clock; round-robin internals.
+
+### Known limitations
+
+- Policies are not yet attached to incidents/services; Phase 5 wires the state machine and
+  acknowledgement into the plan.
+- Level editing is add/remove only (no inline delay edit yet).
+
+## Phase 5–8 — Not started
+
+Incident lifecycle → notifications → status page → integrations.
 
 ## Repo
 
-Commits: Phase 1 `e4e3e14`, UI fix `b1866ae`, Phase 2 `f5f0fb8`, Phase 3 pending commit.
+Commits: Phase 1 `e4e3e14`, UI fix `b1866ae`, Phase 2 `f5f0fb8`, Phase 3 `3e6b942`, Phase 4 pending commit.
 Run gate before every commit: `npx tsc --noEmit && npx vitest run && npm run build` (+ `node scripts/verify-ui.mjs`).

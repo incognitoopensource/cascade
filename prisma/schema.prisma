@@ -48,6 +48,7 @@ model User {
   scheduleMembers  ScheduleMember[]
   overridesTaken   Override[]     @relation("OverrideUser")
   overridesCreated Override[]     @relation("OverrideCreatedBy")
+  escalationRules  EscalationRule[]
 }
 
 model Session {
@@ -71,6 +72,7 @@ model Team {
   invites     Invite[]
   incidents   Incident[]
   schedules   Schedule[]
+  escalationPolicies EscalationPolicy[]
 }
 
 model Membership {
@@ -149,6 +151,7 @@ model Schedule {
   team      Team             @relation(fields: [teamId], references: [id], onDelete: Cascade)
   members   ScheduleMember[]
   overrides Override[]
+  escalationRules EscalationRule[]
 
   @@index([teamId])
 }
@@ -181,4 +184,34 @@ model Override {
   createdBy User     @relation("OverrideCreatedBy", fields: [createdById], references: [id], onDelete: Cascade)
 
   @@index([scheduleId, startsAt])
+}
+
+model EscalationPolicy {
+  id          String   @id @default(cuid())
+  teamId      String
+  name        String
+  description String?
+  repeatCount Int      @default(0)
+  createdAt   DateTime @default(now())
+
+  team  Team             @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  rules EscalationRule[]
+
+  @@index([teamId])
+}
+
+model EscalationRule {
+  id           String  @id @default(cuid())
+  policyId     String
+  position     Int
+  delayMinutes Int
+  targetType   String
+  scheduleId   String?
+  userId       String?
+
+  policy   EscalationPolicy @relation(fields: [policyId], references: [id], onDelete: Cascade)
+  schedule Schedule?        @relation(fields: [scheduleId], references: [id], onDelete: SetNull)
+  user     User?            @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@unique([policyId, position])
 }

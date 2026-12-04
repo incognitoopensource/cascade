@@ -1,0 +1,906 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Collapse Escalation Policies" [expanded]
+        - list:
+          - listitem:
+            - link "Escalation Policies and Schedules":
+              - /url: /incident-management/schedules/escalation-policies-and-schedules
+          - listitem:
+            - link "Round Robin Scheduling":
+              - /url: /incident-management/schedules/round-robin-scheduling
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - text: Schedules Escalation Policy Basics
+      - heading "Escalation Policy Basics" [level=1]
+      - paragraph: Escalation policies notify on-call users about incidents
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/schedules/escalation-policies.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: Escalation policies automate incident assignment and connect services to individual users and/or schedules. They are designed to notify a single target at a time until one individual acknowledges the incident. By adding rules to your escalation policy, you can ensure that each incident has a thorough response plan in the event that initial responders cannot acknowledge. Services in PagerDuty can only be associated with one escalation policy. An escalation policy, however, can be associated with as many services as you like.
+      - paragraph: Pricing Plans
+      - paragraph: Escalation policies are available on all pricing plans, although the Free plan is limited to a single escalation policy. Other plans do not have a set limit on the number of escalation policies.
+      - paragraph: Required User Permissions
+      - paragraph: "The following user roles can create, edit, and delete escalation policies:"
+      - list:
+        - listitem: Account Owner, Admin, and Global Admin users
+        - listitem: Users with a Manager base role
+        - listitem: Users on a Team who have been granted Manager access to an escalation policy
+      - heading "How Escalation Works#" [level=2]:
+        - link "How Escalation Works#":
+          - /url: "#how-escalation-works"
+      - paragraph: An escalation policy is an ordered set of rules (also called levels). When an incident triggers, PagerDuty works down these rules until someone acknowledges.
+      - heading "The Incident Lifecycle Through a Policy#" [level=3]:
+        - link "The Incident Lifecycle Through a Policy#":
+          - /url: "#the-incident-lifecycle-through-a-policy"
+      - paragraph: "When an incident triggers on a service, it follows the escalation policy assigned to that service:"
+      - list:
+        - listitem: PagerDuty immediately notifies the target(s) at the first escalation rule. There is no delay before this first notification.
+        - listitem:
+          - text: The responder has until the
+          - link "escalation timeout":
+            - /url: "#escalation-timeout"
+          - text: elapses to take action on the incident — that is, to acknowledge, resolve, or reassign it.
+        - listitem: If no one takes action before the timeout elapses, the incident escalates to the next rule, and PagerDuty notifies the target(s) there.
+        - listitem: This continues down each rule until a responder acknowledges or the policy reaches its final rule.
+        - listitem: Once a responder acknowledges, the policy stops escalating and PagerDuty stops sending notifications.
+      - paragraph: What "Escalates After ___ Min" Measures
+      - paragraph:
+        - text: The
+        - strong: escalates after ___ min
+        - text: value on a rule is the
+        - link "escalation timeout":
+          - /url: "#escalation-timeout"
+        - text: ": the time a responder has to act before the incident moves to the"
+        - emphasis: next
+        - text: rule. It does not delay the
+        - emphasis: first
+        - text: notification. Whoever is at the first rule is always notified the moment an incident triggers. There is no setting to delay this initial notification.
+      - heading "What Acknowledgment Does#" [level=3]:
+        - link "What Acknowledgment Does#":
+          - /url: "#what-acknowledgment-does"
+      - paragraph: Acknowledging an incident tells PagerDuty that a responder is working on it, which stops the policy from escalating and pauses further notifications. Acknowledgment does not resolve the incident — only resolving it (or the underlying alert clearing) ends the incident's lifecycle. If an acknowledged incident re-triggers, it resumes following the escalation policy.
+      - heading "Create an Escalation Policy#" [level=2]:
+        - link "Create an Escalation Policy#":
+          - /url: "#create-an-escalation-policy"
+      - paragraph: Default Mobilization Escalation Policy
+      - paragraph:
+        - text: Every PagerDuty account includes an escalation policy called
+        - strong: Default Mobilization EP
+        - text: ", with the Account Owner assigned to it. This is an empty, internal, account-level escalation policy that ships with your account. See"
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+        - text: for guidance on when to use this escalation policy.
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: People
+        - strong: Escalation Policies
+        - text: instead of
+        - strong: Schedules
+        - strong: Escalation Policies
+        - text: in the steps in this article.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - strong: New Escalation Policy
+          - text: .
+        - listitem:
+          - text: Enter a
+          - strong: Name
+          - text: for your escalation policy. Optionally, add a
+          - strong: Description
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Notify the following users or schedules
+          - text: field, search and select the
+          - link "targets":
+            - /url: "#escalation-targets"
+          - text: you want to notify when an incident triggers.
+          - list:
+            - listitem:
+              - text: If your account has
+              - link "Round Robin Scheduling":
+                - /url: /incident-management/schedules/round-robin-scheduling
+              - text: ", optionally select the checkbox to"
+              - strong: Assign via Round Robin
+              - text: .
+      - paragraph: Tip
+      - list:
+        - listitem:
+          - text: To notify users on a schedule, you must
+          - link "add your schedule to an escalation policy and then add the escalation policy to a service":
+            - /url: /incident-management/schedules/escalation-policies-and-schedules#connect-a-schedule-to-a-service-via-escalation-policy
+          - text: .
+        - listitem:
+          - text: If you select more than one user or schedule, each will be
+          - link "notified at the same time":
+            - /url: "#notify-multiple-users-at-once"
+          - text: per escalation rule.
+      - list:
+        - listitem:
+          - text: Optionally, add a second
+          - link "rule":
+            - /url: "#escalation-rules"
+          - text: to serve as a secondary line of responders who will be notified if no one in the first rule responds. Enter the number of minutes that should pass before the incident escalates in the
+          - strong: escalates after ___ min.
+          - text: field. This time period is called the escalation timeout. Incidents will not escalate if they are acknowledged or resolved before the timeout is reached.
+        - listitem:
+          - text: Click
+          - strong: Add a new Escalation Rule
+          - text: to create the second rule.
+        - listitem: Search and select the target(s) you want to notify when an incident triggers.
+        - listitem: Configure additional escalation rules as required.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+        - listitem:
+          - text: Add your escalation policy to a service so that users can be notified of incidents. Follow the instructions on
+          - link "creating a service":
+            - /url: /incident-management/services/services-and-integrations#create-a-service
+          - text: if you have not created one yet, or
+          - link "edit an existing service":
+            - /url: /incident-management/services/services-and-integrations#edit-service-settings
+          - text: to add your escalation policy.
+      - paragraph: Repeat Your Policy
+      - paragraph:
+        - text: To configure your policy to repeat, check the box next to
+        - strong: If no one acknowledges, repeat this policy __
+        - text: . Then select the number of times to repeat. An escalation policy can be repeated up to nine times.
+      - heading "Escalation Timeout#" [level=3]:
+        - link "Escalation Timeout#":
+          - /url: "#escalation-timeout"
+      - paragraph: The escalation timeout is the amount of time in which a user must acknowledge or resolve an incident before it escalates to the next rule. The default escalation timeout is 30 minutes but can be adjusted.
+      - figure "Escalation Timeout":
+        - img "Escalation timeout"
+        - text: Escalation Timeout
+      - heading "Edit an Escalation Policy#" [level=2]:
+        - link "Edit an Escalation Policy#":
+          - /url: "#edit-an-escalation-policy"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: .
+        - listitem:
+          - text: Click to the right of your desired escalation policy, or click the escalation policy's
+          - strong: name
+          - text: ", then click"
+          - strong: Edit Escalation Policy
+          - text: .
+        - listitem: "Edit the following fields as needed:"
+      - table:
+        - rowgroup:
+          - row "Field Value":
+            - columnheader "Field"
+            - columnheader "Value"
+        - rowgroup:
+          - row "Escalation policy name Enter a new name for the escalation policy.":
+            - cell "Escalation policy name":
+              - strong: Escalation policy name
+            - cell "Enter a new name for the escalation policy."
+          - row "Description Enter a new description for the escalation policy.":
+            - cell "Description":
+              - strong: Description
+            - cell "Enter a new description for the escalation policy."
+          - row "Team Available on Business, Digital Operations (legacy), and Enterprise for Incident Management plans. Click the dropdown and select a new Team.":
+            - cell "Team":
+              - strong: Team
+            - cell "Available on Business, Digital Operations (legacy), and Enterprise for Incident Management plans. Click the dropdown and select a new Team."
+          - 'row "Send On-Call Handoff Notifications Select when the escalation policy should send on-call handoff notifications: always or when in use by a service."':
+            - cell "Send On-Call Handoff Notifications":
+              - strong: Send On-Call Handoff Notifications
+            - 'cell "Select when the escalation policy should send on-call handoff notifications: always or when in use by a service."':
+              - text: Select when the escalation policy should send
+              - link "on-call handoff notifications":
+                - /url: /account-admin/user-profile/notification-rules#on-call-handoff-notifications
+              - text: ":"
+              - strong: always
+              - text: or
+              - strong: when in use by a service
+              - text: .
+          - row "Tags To add a tag, search and select it. To delete a tag, click . To create a new tag, type your preferred tag name and select [TAG-NAME] (Create new tag) from the dropdown.":
+            - cell "Tags":
+              - strong: Tags
+            - cell "To add a tag, search and select it. To delete a tag, click . To create a new tag, type your preferred tag name and select [TAG-NAME] (Create new tag) from the dropdown.":
+              - text: To add a tag, search and select it. To delete a tag, click . To create a new tag, type your preferred tag name and select
+              - code: "[TAG-NAME]"
+              - strong: (Create new tag)
+              - text: from the dropdown.
+          - row "Escalation Rules — Add users or schedules In the Notify the following users or schedules field, search and select the targets you want to notify when an incident triggers.":
+            - cell "Escalation Rules — Add users or schedules":
+              - strong: Escalation Rules — Add users or schedules
+            - cell "In the Notify the following users or schedules field, search and select the targets you want to notify when an incident triggers.":
+              - text: In the
+              - strong: Notify the following users or schedules
+              - text: field, search and select the
+              - link "targets":
+                - /url: "#escalation-targets"
+              - text: you want to notify when an incident triggers.
+          - row "Escalation Rules — Delete users or schedules In the Notify the following users or schedules field, click to the right of the user or schedule you want to delete.":
+            - cell "Escalation Rules — Delete users or schedules":
+              - strong: Escalation Rules — Delete users or schedules
+            - cell "In the Notify the following users or schedules field, click to the right of the user or schedule you want to delete.":
+              - text: In the
+              - strong: Notify the following users or schedules
+              - text: field, click to the right of the user or schedule you want to delete.
+          - row "Assign via Round Robin Check or uncheck this checkbox on each escalation rule.":
+            - cell "Assign via Round Robin":
+              - strong: Assign via Round Robin
+            - cell "Check or uncheck this checkbox on each escalation rule."
+          - row "If no one acknowledges, repeat this policy Check the checkbox and select the number of times to repeat. Uncheck to disable repeating.":
+            - cell "If no one acknowledges, repeat this policy":
+              - strong: If no one acknowledges, repeat this policy
+            - cell "Check the checkbox and select the number of times to repeat. Uncheck to disable repeating."
+          - row "Add a new escalation rule Click Add a new escalation rule.":
+            - cell "Add a new escalation rule":
+              - strong: Add a new escalation rule
+            - cell "Click Add a new escalation rule.":
+              - text: Click
+              - strong: Add a new escalation rule
+              - text: .
+          - row "Reorder escalation rules Click and drag on the bottom right of the escalation rule.":
+            - cell "Reorder escalation rules":
+              - strong: Reorder escalation rules
+            - cell "Click and drag on the bottom right of the escalation rule."
+          - row "Delete an escalation rule Click to the right of the escalation rule.":
+            - cell "Delete an escalation rule":
+              - strong: Delete an escalation rule
+            - cell "Click to the right of the escalation rule."
+          - row "Edit Escalation Timeout Period Enter a new time in minutes. The time period must be at least three minutes if there are multiple targets on an escalation level.":
+            - cell "Edit Escalation Timeout Period":
+              - strong: Edit Escalation Timeout Period
+            - cell "Enter a new time in minutes. The time period must be at least three minutes if there are multiple targets on an escalation level."
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "Delete an Escalation Policy#" [level=2]:
+        - link "Delete an Escalation Policy#":
+          - /url: "#delete-an-escalation-policy"
+      - paragraph: Warning
+      - paragraph: Deleting an escalation policy is permanent and cannot be restored. If you delete an escalation policy, the users and schedules on that policy will no longer be associated with the service they were supporting. If the service still needs on-call responders, edit the escalation policy instead to suit your needs. Deleting an escalation policy is most appropriate when the service it was supporting is no longer in use.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: .
+        - listitem:
+          - text: Click to the right of your desired escalation policy, or select an escalation policy, then click
+          - strong: Edit Escalation Policy
+          - text: .
+        - listitem:
+          - text: At the bottom of the page, select
+          - strong: Delete
+          - text: .
+        - listitem: Confirm your selection in the modal. This action cannot be undone.
+      - heading "Add an Escalation Rule#" [level=3]:
+        - link "Add an Escalation Rule#":
+          - /url: "#add-an-escalation-rule"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: .
+        - listitem:
+          - text: Select an escalation policy, then click
+          - strong: Edit Escalation Policy
+          - text: .
+        - listitem:
+          - text: At the bottom of the first escalation rule, enter a value for
+          - strong: escalates after _ min
+          - text: . This represents the number of minutes that will pass before PagerDuty notifies the next escalation rule.
+        - listitem:
+          - text: Click
+          - strong: Add a new Escalation Rule
+          - text: .
+        - listitem: Select a user or schedule to notify if responders at the previous rule do not acknowledge an incident.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "Delete an Escalation Rule#" [level=3]:
+        - link "Delete an Escalation Rule#":
+          - /url: "#delete-an-escalation-rule"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: .
+        - listitem:
+          - text: Select an escalation policy, then click
+          - strong: Edit Escalation Policy
+          - text: .
+        - listitem: On the escalation rule you want to delete, click ✗.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - paragraph: Heads Up
+      - paragraph:
+        - text: There is no undo or confirmation alert for this action. You may click
+        - strong: Cancel
+        - text: at the bottom of the page if you have made an incorrect selection and have not yet saved your changes.
+      - heading "Escalation Rules#" [level=2]:
+        - link "Escalation Rules#":
+          - /url: "#escalation-rules"
+      - paragraph:
+        - text: Escalation policies are made up of rules that allow you to escalate incidents if responders in the first rule do not respond within the
+        - link "escalation timeout":
+          - /url: "#escalation-timeout"
+        - text: . At least two rules are recommended, with the option to add more. Escalation rules can also be used to achieve more
+        - link "complex use cases involving schedules":
+          - /url: /incident-management/schedules/escalation-policies-and-schedules#escalation-policy-and-schedule-use-cases
+        - text: .
+      - heading "Notify Multiple Users at Once#" [level=3]:
+        - link "Notify Multiple Users at Once#":
+          - /url: "#notify-multiple-users-at-once"
+      - paragraph: Escalation policies are designed to notify a single target at a time until one individual acknowledges the incident. There may be times, however, when you want to notify more than one user at a time. An escalation policy can be configured to notify more than one user when an incident is triggered or escalated (multi-user notifications).
+      - paragraph: "There are three methods of configuring multi-user notifications based on your intended use case:"
+      - list:
+        - listitem: Notifying multiple users at once regardless of their on-call status. This method is covered in the section below.
+        - listitem:
+          - text: Notifying multiple users and/or groups at once based on a specific span of time — for instance, if you want more than one person to be notified during the weekend or after business hours. This method is covered in
+          - link "Escalation Policies and Schedules":
+            - /url: /incident-management/schedules/escalation-policies-and-schedules#notify-multiple-users-during-specific-times
+          - text: .
+        - listitem:
+          - text: Notifying a secondary on-call user when a primary on-call user does not respond based on their schedule and escalation rule. This method is covered in
+          - link "Escalation Policies and Schedules":
+            - /url: /incident-management/schedules/escalation-policies-and-schedules#notify-a-secondary-responder-when-the-primary-does-not-respond
+          - text: .
+      - paragraph: Incident Workflows
+      - paragraph:
+        - text: To create a predetermined set of incident actions that assist with assembling a response team of multiple responders and/or escalation policies independently, you can use an
+        - link "Incident Workflow":
+          - /url: /ai-automation/automation/incident-workflows
+        - text: to mobilize a
+        - link "coordinated response":
+          - /url: /incident-management/incidents/add-responders
+        - text: .
+      - heading "Notifying Multiple Users at Once Regardless of Their On-Call Status#" [level=4]:
+        - link "Notifying Multiple Users at Once Regardless of Their On-Call Status#":
+          - /url: "#notifying-multiple-users-at-once-regardless-of-their-on-call-status"
+      - paragraph: "To notify two or more users at once regardless of their on-call status, set up an escalation policy with multiple users on the same escalation rule:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: New Escalation Policy
+          - text: to create a new escalation policy, or select
+          - strong: Edit
+          - text: to edit an existing one.
+        - listitem:
+          - text: Click in the field below
+          - strong: Notify the following users or schedules
+          - text: and select all of the responders who should be notified when an incident is triggered or escalated.
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - paragraph: Can I Use a Schedule on Its Own to Achieve Multi-User Notifications?
+      - paragraph:
+        - strong: "No"
+        - text: . Visit
+        - link "Escalation Policies and Schedules":
+          - /url: /incident-management/schedules/escalation-policies-and-schedules
+        - text: for more information on essential concepts and how to properly configure multi-user notifications.
+      - heading "Escalation Targets#" [level=2]:
+        - link "Escalation Targets#":
+          - /url: "#escalation-targets"
+      - paragraph: "Each rule of an escalation policy requires at least one target so that PagerDuty knows who to notify when an incident triggers. A target can be either a user or a schedule:"
+      - list:
+        - listitem:
+          - strong: User Targets
+          - text: ": Select users as targets if you always want a specific person to be notified when an incident is triggered, assigned, or escalated to their rule on an escalation policy."
+        - listitem:
+          - strong: Schedule Targets
+          - text: ": Select on-call schedules as targets if you want to notify the user who is currently on-call when an incident is triggered, assigned, or escalated to the schedule's rule on an escalation policy. For more information on common use cases, visit"
+          - link "Escalation Policies and Schedules":
+            - /url: /incident-management/schedules/escalation-policies-and-schedules
+          - text: .
+      - paragraph: Inactive Users
+      - paragraph: Deleted users are marked as inactive on an escalation policy. These users will be skipped when the escalation policy runs.
+      - heading "Notification Behavior#" [level=2]:
+        - link "Notification Behavior#":
+          - /url: "#notification-behavior"
+      - paragraph:
+        - text: When an incident triggers, PagerDuty attempts to notify responders at the first rule of the escalation policy. If the responder does not acknowledge within the
+        - link "escalation timeout":
+          - /url: "#escalation-timeout"
+        - text: period, the incident escalates to the next escalation rule until a user acknowledges.
+      - paragraph: Once a user acknowledges the incident, the escalation policy stops escalating and PagerDuty stops sending notifications.
+      - paragraph:
+        - text: If nobody is on-call in the first rule (due to a
+        - link "coverage gap":
+          - /url: /incident-management/schedules/schedule-basics#schedule-restrictions
+        - text: in a schedule, for example), PagerDuty assigns the incident to the next escalation rule with an on-call responder.
+      - heading "Limits on Escalation Policies#" [level=2]:
+        - link "Limits on Escalation Policies#":
+          - /url: "#limits-on-escalation-policies"
+      - heading "Escalation Rules#" [level=3]:
+        - link "Escalation Rules#":
+          - /url: "#escalation-rules-1"
+      - paragraph: You can add up to 20 escalation rules to an escalation policy.
+      - heading "Repeat an Escalation Policy#" [level=3]:
+        - link "Repeat an Escalation Policy#":
+          - /url: "#repeat-an-escalation-policy"
+      - paragraph: You have the option to repeat an escalation policy nine times. Once an escalation policy reaches the number of loops configured, the incident will stay assigned to the last user and will not continue to notify once it has cycled through all of the responder's contact methods.
+      - heading "Multi-User Notifications#" [level=3]:
+        - link "Multi-User Notifications#":
+          - /url: "#multi-user-notifications"
+      - paragraph:
+        - text: Notifying too many users at once runs the risk of creating confusion about who owns an incident.
+        - link "Multi-user notifications":
+          - /url: "#notify-multiple-users-at-once"
+        - text: on each escalation level are limited to 50 users or schedules on Business, Digital Operations (legacy), and Enterprise for Incident Management plans, and five on Professional and Free plans.
+      - heading "Escalation Timeouts#" [level=3]:
+        - link "Escalation Timeouts#":
+          - /url: "#escalation-timeouts"
+      - paragraph:
+        - text: With a single target on an escalation rule, the minimum
+        - link "escalation timeout":
+          - /url: "#escalation-timeout"
+        - text: is one minute. If there is more than one target in an escalation rule, the minimum escalation timeout is three minutes. These restrictions are displayed in the web app.
+      - heading "Escalation Policy Changes#" [level=3]:
+        - link "Escalation Policy Changes#":
+          - /url: "#escalation-policy-changes"
+      - paragraph: An incident follows the escalation policy's structure as it was when the incident triggered. Changes made to an escalation policy after an incident triggers will not affect any currently open incidents.
+      - heading "When No One Is On Call#" [level=3]:
+        - link "When No One Is On Call#":
+          - /url: "#when-no-one-is-on-call"
+      - paragraph:
+        - text: If nobody is on call at the first rule — for example, because of a
+        - link "coverage gap":
+          - /url: /incident-management/schedules/schedule-basics#schedule-restrictions
+        - text: in a schedule — PagerDuty skips that rule and assigns the incident to the next rule that has an on-call responder.
+      - paragraph: Deleting Users and Schedules
+      - paragraph: "When an incident triggers, PagerDuty records a snapshot of a service's escalation policy and uses this version throughout the entirety of the incident's lifecycle. This means you will not be able to delete any users or schedules that were on the escalation policy when the incident triggered. If you need to delete such a user or schedule, you have two options:"
+      - list:
+        - listitem: Resolve any associated incidents.
+        - listitem:
+          - text: After making the desired changes to the escalation policy,
+          - link "reassign":
+            - /url: /incident-management/incidents/reassign-incidents#reassign-an-incident
+          - text: the incident to the same escalation policy. This records a new escalation policy snapshot and allows you to delete any users or schedules captured in the previous snapshot.
+      - heading "Live Call Routing#" [level=3]:
+        - link "Live Call Routing#":
+          - /url: "#live-call-routing"
+      - paragraph:
+        - text: If you have Live Call Routing enabled to Connect Directly and there is more than one responder on an escalation rule, PagerDuty will randomly cycle through all responders on that rule. If an incident triggers via Live Call Routing (if either no one answers or you have selected
+        - strong: Leave a Message
+        - text: ), all users on an escalation rule can expect to receive notifications via their configured notification methods.
+      - heading "Add an Escalation Policy to a Team#" [level=2]:
+        - link "Add an Escalation Policy to a Team#":
+          - /url: "#add-an-escalation-policy-to-a-team"
+      - paragraph:
+        - text: If your account has the
+        - link "Teams":
+          - /url: /account-admin/teams
+        - text: feature, you can use escalation policies to connect other core PagerDuty objects to your Teams. When you add an escalation policy to a Team, PagerDuty assigns all of the escalation policy's associated users, schedules, and services to that Team. For more information, visit
+        - link "Teams":
+          - /url: /account-admin/teams
+        - text: .
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: click to the right of your desired escalation policy and select
+          - strong: Edit
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Team
+          - text: dropdown, select your desired Team.
+      - paragraph: One Team Per Policy
+      - paragraph: An escalation policy can only be associated with one Team at a time.
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "Remove an Escalation Policy from a Team#" [level=3]:
+        - link "Remove an Escalation Policy from a Team#":
+          - /url: "#remove-an-escalation-policy-from-a-team"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: click to the right of your desired escalation policy and select
+          - strong: Edit
+          - text: .
+        - listitem: Click to the right of the Team name.
+      - figure "Remove an Escalation Policy from a Team":
+        - img "Remove an escalation policy from a Team"
+        - text: Remove an Escalation Policy from a Team
+      - list:
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - heading "On-Call Handoff Notification Settings#" [level=2]:
+        - link "On-Call Handoff Notification Settings#":
+          - /url: "#on-call-handoff-notification-settings"
+      - paragraph:
+        - text: On-call handoff notifications (OCHONs) can notify users up to 48 hours before they go on-call, and are configured on a
+        - link "user's profile":
+          - /url: /account-admin/user-profile/notification-rules#on-call-handoff-notifications
+        - text: ". The following conditions must be met for users to receive OCHONs:"
+      - list:
+        - listitem:
+          - text: The target user must have
+          - link "on-call handoff notifications configured":
+            - /url: /account-admin/user-profile/notification-rules#on-call-handoff-notifications
+          - text: .
+        - listitem:
+          - text: The user must be a
+          - link "target":
+            - /url: "#escalation-targets"
+          - text: on the escalation policy.
+        - listitem:
+          - text: The escalation policy must either be in use by a service (default) — and that service must not be disabled — or must be configured to send handoff notifications
+          - strong: always
+          - text: .
+      - paragraph: "If an escalation policy is attached to a service, PagerDuty automatically sends OCHONs. If it is not attached to a service, configure the escalation policy to send OCHONs:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Schedules
+          - strong: Escalation Policies
+          - text: click the
+          - strong: name
+          - text: of your desired escalation policy click
+          - strong: Edit Escalation Policy
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Send On-Call Handoff Notifications
+          - text: dropdown, select
+          - strong: Always
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - paragraph:
+        - text: When viewing escalation policies in the web app at
+        - strong: Schedules
+        - strong: Escalation Policies
+        - text: ", you can see whether OCHONs are enabled on the right-hand side:"
+        - strong: when in use by a service
+        - text: or
+        - strong: always
+        - text: .
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "How Escalation Works":
+              - /url: "#how-escalation-works"
+          - listitem:
+            - link "The Incident Lifecycle Through a Policy":
+              - /url: "#the-incident-lifecycle-through-a-policy"
+          - listitem:
+            - link "What Acknowledgment Does":
+              - /url: "#what-acknowledgment-does"
+          - listitem:
+            - link "Create an Escalation Policy":
+              - /url: "#create-an-escalation-policy"
+          - listitem:
+            - link "Escalation Timeout":
+              - /url: "#escalation-timeout"
+          - listitem:
+            - link "Edit an Escalation Policy":
+              - /url: "#edit-an-escalation-policy"
+          - listitem:
+            - link "Delete an Escalation Policy":
+              - /url: "#delete-an-escalation-policy"
+          - listitem:
+            - link "Add an Escalation Rule":
+              - /url: "#add-an-escalation-rule"
+          - listitem:
+            - link "Delete an Escalation Rule":
+              - /url: "#delete-an-escalation-rule"
+          - listitem:
+            - link "Escalation Rules":
+              - /url: "#escalation-rules"
+          - listitem:
+            - link "Notify Multiple Users at Once":
+              - /url: "#notify-multiple-users-at-once"
+          - listitem:
+            - link "Escalation Targets":
+              - /url: "#escalation-targets"
+          - listitem:
+            - link "Notification Behavior":
+              - /url: "#notification-behavior"
+          - listitem:
+            - link "Limits on Escalation Policies":
+              - /url: "#limits-on-escalation-policies"
+          - listitem:
+            - link "Escalation Rules":
+              - /url: "#escalation-rules-1"
+          - listitem:
+            - link "Repeat an Escalation Policy":
+              - /url: "#repeat-an-escalation-policy"
+          - listitem:
+            - link "Multi-User Notifications":
+              - /url: "#multi-user-notifications"
+          - listitem:
+            - link "Escalation Timeouts":
+              - /url: "#escalation-timeouts"
+          - listitem:
+            - link "Escalation Policy Changes":
+              - /url: "#escalation-policy-changes"
+          - listitem:
+            - link "When No One Is On Call":
+              - /url: "#when-no-one-is-on-call"
+          - listitem:
+            - link "Live Call Routing":
+              - /url: "#live-call-routing"
+          - listitem:
+            - link "Add an Escalation Policy to a Team":
+              - /url: "#add-an-escalation-policy-to-a-team"
+          - listitem:
+            - link "Remove an Escalation Policy from a Team":
+              - /url: "#remove-an-escalation-policy-from-a-team"
+          - listitem:
+            - link "On-Call Handoff Notification Settings":
+              - /url: "#on-call-handoff-notification-settings"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

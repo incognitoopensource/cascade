@@ -7,14 +7,20 @@ const links = [
   { href: "/dashboard", label: "Overview" },
   { href: "/dashboard/incidents", label: "Incidents" },
   { href: "/dashboard/on-call", label: "On-call" },
+  { href: "/dashboard/escalations", label: "Escalation policies" },
 ];
 
-const future = [
-  { label: "Escalation policies", phase: "Phase 4" },
-  { label: "Integrations", phase: "Phase 8" },
-];
+const future = [{ label: "Integrations", phase: "Phase 8" }];
 
 function NavIcon({ name }: { name: string }) {
+  if (name === "Escalation policies") {
+    return (
+      <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+        <path d="M12 3a5 5 0 00-5 5v3L5 16h14l-2-5V8a5 5 0 00-5-5z" strokeLinejoin="round" />
+        <path d="M10 19a2 2 0 004 0" strokeLinecap="round" />
+      </svg>
+    );
+  }
   if (name === "On-call") {
     return (
       <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">

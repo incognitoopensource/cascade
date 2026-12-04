@@ -3,8 +3,8 @@
 **Calm command for messy incidents.** A PagerDuty-style incident management demo that runs
 entirely on your machine — no cloud accounts, no API keys, no external services.
 
-> Phase 1–3: local auth/users/teams, the incident feed **and** on-call schedules. Escalations,
-> notifications, status page and integrations arrive in later phases (see `BUILD_PROGRESS.md`).
+> Phase 1–4: local auth/users/teams, the incident feed, on-call schedules **and** escalation
+> policies. Notifications, status page and integrations arrive in later phases (see `BUILD_PROGRESS.md`).
 
 ## Why it is safe to run
 
@@ -37,7 +37,7 @@ Open http://localhost:3000 and sign in:
 
 Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam first).
 
-## What works (Phase 1–3)
+## What works (Phase 1–4)
 
 - Sign up (3-step wizard: account → workspace → review), sign in (email-first, two steps), sign out
 - Local password reset: generates a one-hour link that is shown in the UI
@@ -67,6 +67,16 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - Overrides: pick the covering user plus start/end date-time in the schedule zone; delete anytime
 - Viewer role is read-only (no create/edit/override controls; server enforces)
 - Two seeded schedules (Asia/Kolkata and America/Los_Angeles) with overrides
+
+### Escalation policies (Phase 4)
+
+- Ordered levels, each notifying a schedule or a user
+- Per-level wait before the next level is paged (first level always immediate)
+- Repeat count 0–9 with total-attempt accounting
+- Escalation preview timeline with absolute offsets and attempt numbers
+- Acknowledgement stops escalation (encoded in the plan function; Phase 5 wires it to incidents)
+- Viewer role is read-only; server enforces every edit
+- Two seeded policies (one non-repeating, one repeating once)
 
 ## Roles
 
@@ -100,6 +110,7 @@ npm run db:reset   # wipe + reseed
 - `tests/validation.test.ts` — invalid email/role/name + full password reset flow
 - `tests/incidents.test.ts` — listing scope, severity/status filters, search, creation numbering, viewer denial
 - `tests/oncall.test.ts` — schedule creation + zone conversion, rotation math/wrap, time-zone handling, override precedence, invalid input
+- `tests/escalation.test.ts` — policy/level ordering, next target after delay, max attempts, acknowledgement stop, invalid config
 - `tests/http.test.ts` — Supertest: signup over HTTP sets an HttpOnly cookie
 
 Click-through verification: `npm run verify:ui` (drives the real UI with the Chromium bundled by REA).
@@ -114,6 +125,10 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 | --- | --- |
 | ![On-call](evidence/phase1/verify-oncall.png) | ![Schedule](evidence/phase1/verify-schedule.png) |
 
+| Escalation policies | Policy builder |
+| --- | --- |
+| ![Escalations](evidence/phase1/verify-escalations.png) | ![Policy](evidence/phase1/verify-escalation-detail.png) |
+
 | Viewer workspace (read-only) |
 | --- |
 | ![Viewer view](evidence/phase1/verify-team-viewer.png) |
@@ -121,6 +136,7 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 ## Evidence
 
 - `evidence/phase1/` — REA captures of the public PagerDuty auth pages, `STUDY.md`.
+- `evidence/phase4/` — REA captures of the official escalation-policy docs, `STUDY.md`.
 - `evidence/phase3/` — REA captures of the official schedule docs (basics, examples,
   shift-based, my on-call shifts, edit schedules), `STUDY.md`.
 - `evidence/phase2/` — REA captures of the official PagerDuty **documentation** pages

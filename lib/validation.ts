@@ -124,3 +124,20 @@ export const overrideSchema = z.object({
   endTime: z.string().regex(timePattern, "Choose an end time."),
   reason: z.string().trim().max(240, "Reason must be 240 characters or fewer.").optional(),
 });
+
+export const createPolicySchema = z.object({
+  teamId: z.string().min(1, "Choose a workspace."),
+  name: z.string().trim().min(2, "Name must be at least 2 characters.").max(80, "Name is too long."),
+  description: z.string().trim().max(240, "Description must be 240 characters or fewer.").optional(),
+  repeatCount: z.coerce.number().int().min(0, "Repeat count cannot be negative.").max(9, "A policy can repeat at most 9 times."),
+});
+
+export const addRuleSchema = z.object({
+  policyId: z.string().min(1, "Policy is required."),
+  delayMinutes: z.coerce
+    .number()
+    .int("Delay must be whole minutes.")
+    .min(0, "Delay cannot be negative.")
+    .max(1440, "Delay must be 1440 minutes or fewer."),
+  target: z.string().min(1, "Choose a target."),
+});
