@@ -1,27 +1,25 @@
 # Cascade
 
-**Calm command for messy incidents.** A PagerDuty-style incident management demo that runs
-entirely on your machine — no cloud accounts, no API keys, no external services.
+**Calm command for messy incidents.** A PagerDuty-style incident management demo.
 
 > **All 8 phases complete.** Auth/users/teams, incident feed, on-call schedules, escalation
-> policies, incident lifecycle, local notifications, a public status page and inbound integrations —
-> all local, all in SQLite.
+> policies, incident lifecycle, local notifications, a public status page and inbound integrations.
 
 ## Why it is safe to run
 
-- Next.js App Router + Tailwind CSS, SQLite via Prisma (`prisma/dev.db`)
-- Sessions are opaque random tokens hashed into SQLite; passwords use scrypt
+- Next.js App Router + Tailwind CSS, Postgres via Prisma (Supabase)
+- Sessions are opaque random tokens hashed in the database; passwords use scrypt
 - Invites and password resets are **local links** — nothing is emailed
-- No Clerk, Resend, Twilio, Slack, AWS, Vercel or API keys anywhere
-- Works offline after `npm install`
+- Notification channels are mocked; no Resend, Twilio or Slack calls
+- Deployed on Vercel against its own Supabase project
 
 ## Quick start
 
 ```bash
 npm install
-cp .env.example .env
-npx prisma migrate dev   # applies the committed migration
-npm run db:seed          # sample users + workspaces
+cp .env.example .env      # fill in the Supabase Postgres URLs
+npx prisma migrate deploy # applies the committed migration
+npm run db:seed           # sample users + workspaces
 npm run dev
 ```
 
@@ -92,7 +90,7 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 ### Notifications — local mock (Phase 6)
 
 - Channels: Email, SMS, Slack, and an in-app inbox — **nothing is sent externally**
-- Mock provider writes to SQLite and logs `[cascade:mock] …` to the server console
+- Mock provider writes to Postgres and logs `[cascade:mock] …` to the server console
 - Per-user, per-channel preferences with targets (phone for SMS, handle for Slack)
 - Retry queue: 3 attempts with 1/5/15-minute backoff, last error and attempt counters
 - Inbox with read state, mark-all-read, retry buttons and a team delivery log
@@ -104,7 +102,7 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - Overall state banner (Operational / Degraded / Major outage) from open incidents
 - Service list per workspace with state badges and **24h / 7d / 30d uptime %**
 - Active incidents + resolved incident history
-- Local subscriptions (all services or one service), deduplicated, stored in SQLite
+- Local subscriptions (all services or one service), deduplicated, stored in the database
 - No branding customisation, Slack/webhook subscriptions or emails (local demo)
 
 ### Integrations (Phase 8)
@@ -132,16 +130,24 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 
 ```bash
 npm run dev        # http://localhost:3000
-npm run build      # prisma generate + next build
-npm test           # vitest (SQLite test DB, isolated)
+npm run build      # prisma generate + migrate (production only) + next build
+npm test           # vitest against TEST_DATABASE_URL (isolated Postgres)
 npm run db:push    # push schema without migrations
 npm run db:seed    # sample data
 npm run db:reset   # wipe + reseed
 ```
 
+## Deployment
+
+Pushes to `main` deploy to Vercel through the GitHub integration; pull requests get preview
+deployments. The production build runs `prisma migrate deploy` before `next build`, so schema
+changes ship with the code and previews never touch the production schema. CI (typecheck +
+tests on an ephemeral Postgres) runs in GitHub Actions, and a daily keepalive workflow keeps
+the free-tier Supabase project from pausing after a week of inactivity.
+
 ## Tests
 
-`npm test` runs Vitest against `prisma/test.db` (never your dev data):
+`npm test` runs Vitest against `TEST_DATABASE_URL` (default: a local `cascade_test` database):
 
 - `tests/auth.test.ts` — signup + signin + duplicate/weak password rejection
 - `tests/teams.test.ts` — team creation, slug de-duplication, per-user listing

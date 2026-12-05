@@ -44,8 +44,8 @@ export async function listIncidents(userId: string, filters: IncidentFilters = {
       ...(query
         ? {
             OR: [
-              { title: { contains: query } },
-              { description: { contains: query } },
+              { title: { contains: query, mode: "insensitive" } },
+              { description: { contains: query, mode: "insensitive" } },
             ],
           }
         : {}),
