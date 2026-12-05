@@ -11,9 +11,10 @@ export async function subscribeAction(
 ): Promise<SubscribeState> {
   const email = String(formData.get("email") ?? "");
   const serviceId = String(formData.get("serviceId") ?? "") || undefined;
+  const pageId = String(formData.get("pageId") ?? "") || undefined;
 
   try {
-    const result = await subscribeToStatus(email, serviceId);
+    const result = await subscribeToStatus(email, serviceId, pageId);
     return {
       ok: true,
       already: result.alreadySubscribed,

@@ -13,6 +13,7 @@ import {
 const subscriptionSchema = z.object({
   email: emailSchema,
   serviceId: z.string().min(1).optional(),
+  pageId: z.string().min(1).optional(),
 });
 
 export interface StatusService {
@@ -90,16 +91,24 @@ export async function buildStatusPage(now = new Date()) {
   };
 }
 
-export async function subscribeToStatus(email: string, serviceId?: string) {
-  const data = parseOrThrow(subscriptionSchema, { email, serviceId });
+export async function subscribeToStatus(email: string, serviceId?: string, pageId?: string) {
+  const data = parseOrThrow(subscriptionSchema, { email, serviceId, pageId });
 
   if (data.serviceId) {
     const service = await db.service.findUnique({ where: { id: data.serviceId } });
     if (!service) throw new ValidationError("That service does not exist.");
   }
+  if (data.pageId) {
+    const page = await db.statusPage.findUnique({ where: { id: data.pageId } });
+    if (!page) throw new ValidationError("That status page does not exist.");
+  }
 
   const existing = await db.statusSubscription.findFirst({
-    where: { email: data.email, serviceId: data.serviceId ?? null },
+    where: {
+      email: data.email,
+      serviceId: data.serviceId ?? null,
+      pageId: data.pageId ?? null,
+    },
   });
   if (existing) return { subscription: existing, alreadySubscribed: true };
 
@@ -107,6 +116,7 @@ export async function subscribeToStatus(email: string, serviceId?: string) {
     data: {
       email: data.email,
       serviceId: data.serviceId ?? null,
+      pageId: data.pageId ?? null,
       token: randomBytes(16).toString("hex"),
     },
   });

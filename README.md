@@ -96,7 +96,16 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - Inbox with read state, mark-all-read, retry buttons and a team delivery log
 - Test-send dialog; disabled channels skip creation
 
-### Public status page (Phase 7)
+### Status pages (internal + external)
+
+- **Create** internal or external status pages per workspace (`/dashboard/status-pages`)
+- Pick exactly which **services** appear on each page; internal pages are workspace-only,
+  external pages are public once **published**
+- **`/status` is a public index** of published external pages; each lives at **`/status/<slug>`**
+- Live per-service state and **24h / 7d / 30d uptime**, active incidents and history
+- **Subscriptions are scoped to a page** (email stored locally, deduplicated)
+
+### Public status page (legacy view)
 
 - **`/status` needs no auth** — open it in a private window
 - Overall state banner (Operational / Degraded / Major outage) from open incidents
@@ -169,6 +178,7 @@ the free-tier Supabase project from pausing after a week of inactivity.
 - `tests/status.test.ts` — uptime math, state derivation, per-service timeline, subscriptions, session-free data
 - `tests/integrations.test.ts` — signed webhook + incident mapping, bad signatures, parsing, health, invalid payload/viewer denial
 - `tests/services.test.ts` — service creation, workspace scoping, duplicates, invalid names, viewer denial
+- `tests/status-pages.test.ts` — page creation + slug, service selection, publish gating, scoped health, page subscriptions
 - `tests/http.test.ts` — Supertest: signup over HTTP sets an HttpOnly cookie
 
 Click-through verification: `npm run verify:ui` (drives the real UI with the Chromium bundled by REA).
@@ -182,6 +192,10 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 | On-call schedules | Schedule detail |
 | --- | --- |
 | ![On-call](evidence/phase1/verify-oncall.png) | ![Schedule](evidence/phase1/verify-schedule.png) |
+
+| Status pages | Page settings |
+| --- | --- |
+| ![Status pages](evidence/phase1/verify-status-pages.png) | ![Status page settings](evidence/phase1/verify-status-page-settings.png) |
 
 | Services | Integrations |
 | --- | --- |
@@ -210,6 +224,7 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 ## Evidence
 
 - `evidence/phase1/` — REA captures of the public PagerDuty auth pages, `STUDY.md`.
+- `evidence/phase7b/` — REA captures of PagerDuty internal-status-page docs + status page creation study.
 - `evidence/phase8b/` — REA captures of PagerDuty service docs (services/integrations, directory, profile), `STUDY.md`.
 - `evidence/phase8/` — REA captures of webhook docs (overview, signatures, behavior), `STUDY.md`.
 - `evidence/phase7/` — REA captures of status-page docs (overview, external page), `STUDY.md`.

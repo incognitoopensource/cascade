@@ -6,9 +6,11 @@ import { ErrorNote } from "@/components/ui/notice";
 import { SubmitButton } from "@/components/ui/submit-button";
 
 export function SubscribeForm({
-  services,
+  services = [],
+  pageId,
 }: {
-  services: Array<{ id: string; name: string }>;
+  services?: Array<{ id: string; name: string }>;
+  pageId?: string;
 }) {
   const [state, action] = useActionState<SubscribeState, FormData>(subscribeAction, {});
 
@@ -24,6 +26,7 @@ export function SubscribeForm({
 
   return (
     <form action={action} className="space-y-3">
+      {pageId ? <input type="hidden" name="pageId" value={pageId} /> : null}
       <div className="grid gap-3 sm:grid-cols-[1fr_200px]">
         <div>
           <label htmlFor="status-email" className="label">Email</label>
@@ -35,17 +38,19 @@ export function SubscribeForm({
             className="field"
           />
         </div>
-        <div>
-          <label htmlFor="status-service" className="label">Updates for</label>
-          <select id="status-service" name="serviceId" className="field" defaultValue="">
-            <option value="">All services</option>
-            {services.map((service) => (
-              <option key={service.id} value={service.id}>
-                {service.name}
-              </option>
-            ))}
-          </select>
-        </div>
+        {services.length > 0 ? (
+          <div>
+            <label htmlFor="status-service" className="label">Updates for</label>
+            <select id="status-service" name="serviceId" className="field" defaultValue="">
+              <option value="">All services</option>
+              {services.map((service) => (
+                <option key={service.id} value={service.id}>
+                  {service.name}
+                </option>
+              ))}
+            </select>
+          </div>
+        ) : null}
       </div>
       {state.error ? <ErrorNote message={state.error} /> : null}
       <SubmitButton pendingLabel="Subscribing…" className="btn btn-primary w-full sm:w-auto">

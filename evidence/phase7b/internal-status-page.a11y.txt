@@ -1,0 +1,586 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - link "Communicate":
+          - /url: /incident-management/communicate
+        - text: Internal Status Page
+      - heading "Internal Status Page" [level=1]
+      - paragraph: View the current status of business services impacted by incidents, and provide status updates to stakeholders across your organization
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/communicate/internal-status-page.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph: PagerDuty’s Internal Status Page provides technical responders, business responders, and leaders a live, shared dashboard of system health to improve awareness of operational issues. It displays the current status of key business services and sends notifications to alert users when business services are impacted. This feature improves communication between response teams and stakeholders during incidents.
+      - paragraph:
+        - img "A screenshot of the Internal Status Page"
+      - paragraph: Availability
+      - text: "The Internal Status Page feature is available on PD Reliability Platform plans. It's also available on the following pricing plans: Business, Enterprise for Incident Management and Digital Operations (Legacy). Please contact our"
+      - link "Sales Team":
+        - /url: https://www.pagerduty.com/contact-sales/
+      - text: if you would like to upgrade to a plan that includes this feature.
+      - paragraph: Looking for our Company Status Page?
+      - text: This article describes our Internal Status Page product, which you can use to create your own status pages. If you are looking for more information about the PagerDuty company status page at
+      - link "status.pagerduty.com":
+        - /url: https://status.pagerduty.com/
+      - text: ", please read"
+      - link "PagerDuty Outage Notifications":
+        - /url: /get-started/pagerduty-outage-notifications
+      - text: .
+      - heading "Configure the Internal Status Page#" [level=2]:
+        - link "Configure the Internal Status Page#":
+          - /url: "#configure-the-internal-status-page"
+      - paragraph: Required User Permissions
+      - text: Manager, Global Admin and Account Owner base roles can configure the Internal Status Page.
+      - 'heading "Step 1: Create Business Services#" [level=3]':
+        - 'link "Step 1: Create Business Services#"':
+          - /url: "#step-1-create-business-services"
+      - paragraph:
+        - text: Follow our instructions on
+        - link "configuring business services":
+          - /url: /incident-management/services/business-services#create-a-business-service
+        - text: to create new business services and add supporting services.
+      - 'heading "Step 2: Edit Business Service Settings#" [level=3]':
+        - 'link "Step 2: Edit Business Service Settings#"':
+          - /url: "#step-2-edit-business-service-settings"
+      - paragraph:
+        - text: Follow our instructions to
+        - link "edit business service settings":
+          - /url: /incident-management/services/business-services#edit-business-services-settings
+        - text: to choose how you would like to indicate business service incident impact on the status dashboard.
+      - 'heading "Step 3: Configure Incident Priority in Your Account#" [level=3]':
+        - 'link "Step 3: Configure Incident Priority in Your Account#"':
+          - /url: "#step-3-configure-incident-priority-in-your-account"
+      - paragraph:
+        - text: Follow our instructions to
+        - link "configure incident priority":
+          - /url: /incident-management/incidents/incident-priority#establish-an-incident-classification-scheme
+        - text: . Once business services have been created and incident priority has been enabled, your status dashboard will be operational.
+      - paragraph: Business Service Incident Impact Settings
+      - paragraph: "Please note that incident priority will indicate business service incident impact based on the settings configured in Step 2 (above):"
+      - list:
+        - listitem:
+          - strong: If a supporting technical service has an open incident with any priority assigned
+          - text: ":"
+          - emphasis: All
+          - text: incidents with an
+          - strong: assigned priority
+          - text: will indicate business service incident impact on the status dashboard.
+        - listitem:
+          - strong:
+            - text: If a supporting technical service has an open incident with a priority at or above
+            - code: "[SELECTED-PRIORITY]"
+          - text: ":"
+          - emphasis: Only
+          - text: incidents
+          - strong: with priority levels at or above your predefined levels
+          - text: will indicate business service incident impact on the status dashboard.
+      - heading "Create Custom Dashboards#" [level=2]:
+        - link "Create Custom Dashboards#":
+          - /url: "#create-custom-dashboards"
+      - paragraph: Custom dashboards allow you to create multiple dashboards for different business units or teams with varying multiple Business Service views.
+      - paragraph: Required User Permissions
+      - text: Managers, Global Admins and Account Owners can create multiple custom dashboard views.
+      - paragraph: "To create a new dashboard:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Status
+          - text: ", click the"
+          - strong: Business Status Summary
+          - text: dropdown and select
+          - strong: New Dashboard
+          - text: .
+      - paragraph:
+        - img "Select Business Status Summary"
+      - list:
+        - listitem:
+          - text: Enter a meaningful
+          - strong: Name
+          - text: and optionally edit the
+          - strong: Custom URL
+          - text: . Search and select which
+          - strong: Business Services
+          - text: you would like to include in this dashboard view by clicking to the right of their name. Click
+          - strong: Create Dashboard
+          - text: to save.
+      - heading "Edit Custom Dashboards#" [level=3]:
+        - link "Edit Custom Dashboards#":
+          - /url: "#edit-custom-dashboards"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Status
+          - text: ", select the"
+          - strong: Business Service Summary
+          - text: dropdown and select your desired dashboard.
+        - listitem:
+          - text: Click
+          - strong: Edit Dashboard
+          - text: on the right and make any edits necessary.
+        - listitem:
+          - text: Click
+          - strong: Save Changes
+          - text: .
+      - heading "Delete Custom Dashboards#" [level=3]:
+        - link "Delete Custom Dashboards#":
+          - /url: "#delete-custom-dashboards"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Status
+          - text: ", select the"
+          - strong: Business Service Summary
+          - text: dropdown and select your desired dashboard.
+        - listitem:
+          - text: Click
+          - strong: Edit Dashboard
+          - text: on the right. On the next screen, click
+          - strong: Delete Dashboard
+          - text: at the bottom left.
+        - listitem:
+          - text: A modal will appear confirming that the custom dashboard will be removed. Click
+          - strong: Delete Dashboard
+          - text: again to confirm.
+      - heading "View the Internal Status Page#" [level=2]:
+        - link "View the Internal Status Page#":
+          - /url: "#view-the-internal-status-page"
+      - paragraph: Designed with business stakeholders in mind, the status dashboard provides an overview of each business services' status, showing you at a glance whether any are being affected by incidents.
+      - paragraph: Required User Permissions
+      - text: All users can view the internal status pages.
+      - paragraph: Refresh Rate
+      - text: The Internal Status Page refreshes every 30 seconds.
+      - heading "View the Internal Status Page in the Web App#" [level=3]:
+        - link "View the Internal Status Page in the Web App#":
+          - /url: "#view-the-internal-status-page-in-the-web-app"
+      - paragraph:
+        - text: To view the web status dashboard, log in to your PagerDuty account, navigate to
+        - strong: Status
+        - text: in the menu, or access via link at
+        - code: YOUR-SUBDOMAIN.pagerduty.com/status-dashboard
+        - text: .
+      - heading "View the Internal Status Page in the Mobile App#" [level=3]:
+        - link "View the Internal Status Page in the Mobile App#":
+          - /url: "#view-the-internal-status-page-in-the-mobile-app"
+      - paragraph:
+        - text: To view the mobile status dashboard, log in to your PagerDuty account, tap the menu, and tap
+        - strong: Status Dashboard
+        - text: .
+      - heading "Limited Stakeholder Access Level#" [level=3]:
+        - link "Limited Stakeholder Access Level#":
+          - /url: "#limited-stakeholder-access-level"
+      - paragraph:
+        - text: The Limited Stakeholder role provides users access to view and subscribe to the status dashboard, view their own user profile, and does not show any other parts of PagerDuty, whether they are using the web UI or the mobile app. If your organization
+        - link "creates more than one status dashboard":
+          - /url: "#create-custom-dashboards"
+        - text: ", Limited Stakeholders can view all of them in the top-left dropdown, and manage their subscriptions by clicking"
+        - strong: View My Subscriptions
+        - text: .
+      - paragraph:
+        - img "Limited Stakeholder access level"
+      - paragraph:
+        - text: This access level is great for users who don't need to see all of the incident and responder activity in your account, but need some level of insight into your systems' health. To set up a Limited Stakeholder user, please visit our
+        - link "Advanced Permissions":
+          - /url: /account-admin/advanced-permissions#limited-stakeholder-users
+        - text: article.
+      - heading "Business Service Statuses#" [level=2]:
+        - link "Business Service Statuses#":
+          - /url: "#business-service-statuses"
+      - paragraph: "There are two business service statuses:"
+      - list:
+        - listitem:
+          - strong: Impacted
+          - text: "(denoted by a red ): A business service will appear as impacted on the status dashboard when it is experiencing an active incident on one of its supporting services. A business service can become impacted by an incident automatically or manually."
+        - listitem:
+          - strong: Operational
+          - text: "(denoted by a green ): A business service will appear as operational when there are no active incidents impacting its supporting services."
+      - paragraph:
+        - text: During an incident, responders can update the status of a business service to indicate its disruption to business stakeholders via the status dashboard. A business service will appear as disrupted on the status dashboard in
+        - strong: two
+        - text: "circumstances:"
+      - list:
+        - listitem:
+          - paragraph:
+            - strong: Automatically
+            - text: when there is an open incident on any supporting technical service mapped to the business service and the incident has a
+            - link "priority":
+              - /url: /incident-management/incidents/incident-priority
+            - text: assigned. Depending on your business service settings, this incident may need a
+            - link "priority assigned over a certain level":
+              - /url: /incident-management/services/business-services#edit-business-services-settings
+            - text: . Incidents that have not been assigned a priority will not automatically appear on the status dashboard, so that it does not become cluttered with operational noise.
+        - listitem:
+          - paragraph:
+            - strong: Manually
+            - text: when a user associates an incident with a business service by selecting the appropriate business service under the
+            - strong: Impacted Business Services
+            - text: dropdown, found in the
+            - strong: Status Updates
+            - text: tab of
+            - strong: Incident Details
+            - text: . These manual incidents will appear on the Dashboard regardless of the Business Services setting in
+            - strong: When should a business service show an incident
+            - text: .
+      - paragraph: Required User Permissions
+      - paragraph: Any user who has incident management permission should be able to add or remove an impacted business service from an incident.
+      - paragraph: Regarding which business services a user can add/remove — they should be able to see and add/remove any business services they can see elsewhere in the product (any non private business services for most users, different for restricted access users).
+      - paragraph:
+        - img "Impacted business services"
+      - paragraph: When the above criteria are not met, the business service will show as operational on the status dashboard.
+      - heading "View Status Updates#" [level=3]:
+        - link "View Status Updates#":
+          - /url: "#view-status-updates"
+      - paragraph:
+        - text: When responders make status updates on incidents associated with an impacted business service, stakeholders can view these on the status dashboard. For more information on sending status updates, please read our
+        - link "Communicate With Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders#status-updates
+        - text: article.
+      - paragraph:
+        - img "View status update"
+      - heading "Status Update Branding#" [level=3]:
+        - link "Status Update Branding#":
+          - /url: "#status-update-branding"
+      - paragraph: Availability
+      - text: "Status update branding is available on PD Reliability Platform plans. It's also available with our Modern Incident Response suite of features available on the following pricing plans: Business, Enterprise for Incident Management and Digital Operations (Legacy)."
+      - paragraph: Required User Permissions
+      - text: Account Owners and Global Admins can manage status update branding.
+      - paragraph: Accounts Not Upgraded to PD Reliability Platform
+      - paragraph:
+        - text: Accounts not on PD Reliability Platform use
+        - strong: User Icon
+        - strong: Account Settings
+        - text: instead of
+        - strong: Settings
+        - text: below.
+      - paragraph: If you would like to change the logo that appears in your status update emails (it will be the PagerDuty logo by default), you may upload a custom logo.
+      - paragraph:
+        - img "Default logo"
+      - paragraph: "To upload a custom logo:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Settings
+          - strong: Status Updates
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Replace Logo
+          - text: and upload the file from your device. Once uploaded, it is automatically saved. If you would like to preview how this logo will appear on your emails, click
+          - strong: Preview
+          - text: .
+      - paragraph:
+        - text: If at any time you wish to switch back to the default PagerDuty logo, you can click
+        - strong: Reset PagerDuty Logo
+        - text: on the right side of the screen.
+      - paragraph:
+        - img "Replace logo"
+      - heading "Subscribe to Business Services#" [level=2]:
+        - link "Subscribe to Business Services#":
+          - /url: "#subscribe-to-business-services"
+      - paragraph:
+        - text: Please see our article on
+        - link "Business Service Subscriptions":
+          - /url: /incident-management/services/business-services/subscription
+        - text: for more information.
+      - heading "FAQ#" [level=2]:
+        - link "FAQ#":
+          - /url: "#faq"
+      - button "Expand all"
+      - button "How can I set incident priority?"
+      - button "If I manually disassociate a business service from an incident, and then re-associate it, will upstream business service dependencies still show up on the Internal Status Page?"
+      - button "We've made large-scale changes via API to our Business Services and dependencies. Will there be any possible lag time in processing these changes on the status dashboard?"
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Configure the Internal Status Page":
+              - /url: "#configure-the-internal-status-page"
+          - listitem:
+            - 'link "Step 1: Create Business Services"':
+              - /url: "#step-1-create-business-services"
+          - listitem:
+            - 'link "Step 2: Edit Business Service Settings"':
+              - /url: "#step-2-edit-business-service-settings"
+          - listitem:
+            - 'link "Step 3: Configure Incident Priority in Your Account"':
+              - /url: "#step-3-configure-incident-priority-in-your-account"
+          - listitem:
+            - link "Create Custom Dashboards":
+              - /url: "#create-custom-dashboards"
+          - listitem:
+            - link "Edit Custom Dashboards":
+              - /url: "#edit-custom-dashboards"
+          - listitem:
+            - link "Delete Custom Dashboards":
+              - /url: "#delete-custom-dashboards"
+          - listitem:
+            - link "View the Internal Status Page":
+              - /url: "#view-the-internal-status-page"
+          - listitem:
+            - link "View the Internal Status Page in the Web App":
+              - /url: "#view-the-internal-status-page-in-the-web-app"
+          - listitem:
+            - link "View the Internal Status Page in the Mobile App":
+              - /url: "#view-the-internal-status-page-in-the-mobile-app"
+          - listitem:
+            - link "Limited Stakeholder Access Level":
+              - /url: "#limited-stakeholder-access-level"
+          - listitem:
+            - link "Business Service Statuses":
+              - /url: "#business-service-statuses"
+          - listitem:
+            - link "View Status Updates":
+              - /url: "#view-status-updates"
+          - listitem:
+            - link "Status Update Branding":
+              - /url: "#status-update-branding"
+          - listitem:
+            - link "Subscribe to Business Services":
+              - /url: "#subscribe-to-business-services"
+          - listitem:
+            - link "FAQ":
+              - /url: "#faq"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

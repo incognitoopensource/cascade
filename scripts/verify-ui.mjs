@@ -290,6 +290,34 @@ try {
   check("UI test alert maps to an incident", (await page.locator("text=Mapped to incident").count()) > 0);
   await page.screenshot({ path: path.join(outDir, "verify-integration-detail.png") });
 
+  // 4h. Status pages (internal + external)
+  await page.click('a:has-text("Status pages")');
+  await page.waitForURL("**/dashboard/status-pages", { timeout: 15000 });
+  await page.waitForSelector("h1");
+  check("status pages list seeded pages", (await page.locator("text=Cascade Platform Status").count()) > 0);
+  check("internal page listed", (await page.locator("text=Platform internal").count()) > 0);
+  await page.screenshot({ path: path.join(outDir, "verify-status-pages.png") });
+
+  await page.click('button:has-text("New status page")');
+  await page.waitForSelector("dialog[open]");
+  const pageName = `Verify Status ${Date.now()}`;
+  await page.fill("#status-page-name", pageName);
+  await page.click('dialog button:has-text("Create status page")');
+  await page.waitForURL(/dashboard\/status-pages\/[a-z0-9]+$/);
+  await page.waitForSelector("h1");
+  check("new status page opens settings", (await page.locator("h1").innerText()) === pageName);
+
+  const boxes = page.locator('input[name="serviceIds"]');
+  if ((await boxes.count()) > 0) await boxes.first().check();
+  await page.check('input[name="published"]');
+  await page.click('button:has-text("Save status page")');
+  await page.waitForSelector("text=Status page saved.", { timeout: 15000 });
+  check("status page saved and published", (await page.locator("text=View public page").count()) > 0);
+
+  const publicHref = await page.locator('a:has-text("View public page")').getAttribute("href");
+  check("public page link present", Boolean(publicHref));
+  await page.screenshot({ path: path.join(outDir, "verify-status-page-settings.png") });
+
   // 5. Sign out
   await page.click('button:has-text("Sign out")');
   await page.waitForURL("**/login", { timeout: 10000 });
@@ -365,23 +393,46 @@ try {
     (await viewer.locator('button:has-text("New integration")').count()) === 0,
   );
 
+  // viewer cannot create status pages
+  await viewer.goto(`${BASE}/dashboard/status-pages`, { waitUntil: "load" });
+  await viewer.waitForSelector("h1");
+  check(
+    "viewer has no New status page button",
+    (await viewer.locator('button:has-text("New status page")').count()) === 0,
+  );
+
   const anon = await browser.newContext();
   const anonPage = await anon.newPage();
   await anonPage.goto(`${BASE}/dashboard`, { waitUntil: "load" });
   check("anonymous /dashboard redirects to /login", anonPage.url().includes("/login"));
 
-  // public status page (no auth)
+  // public status index (no auth)
   await anonPage.goto(`${BASE}/status`, { waitUntil: "load" });
   await anonPage.waitForSelector("h1");
-  check("public status page loads without auth", (await anonPage.locator("h1").innerText()) === "System status");
-  check("status page lists services", (await anonPage.locator("text=Public API").count()) > 0);
-  check("status page shows uptime", (await anonPage.locator("text=%").count()) > 0);
+  check("public status index loads without auth", (await anonPage.locator("h1").innerText()) === "Status pages");
+  check("published external page listed", (await anonPage.locator("text=Cascade Platform Status").count()) > 0);
+
+  await anonPage.click('a:has-text("Cascade Platform Status")');
+  await anonPage.waitForURL("**/status/platform", { timeout: 15000 });
+  await anonPage.waitForSelector("h1");
+  check("public status page shows services", (await anonPage.locator("text=Public API").count()) > 0);
+  check("public status page shows uptime", (await anonPage.locator("text=%").count()) > 0);
   const statusEmail = `verify-status-${Date.now()}@cascade.dev`;
   await anonPage.fill("#status-email", statusEmail);
   await anonPage.click('button:has-text("Subscribe to updates")');
   await anonPage.waitForSelector(`text=Subscribed ${statusEmail}`, { timeout: 15000 });
   check("status subscription works anonymously", true);
   await anonPage.screenshot({ path: path.join(outDir, "verify-status.png") });
+
+  // freshly created page is reachable anonymously once published
+  if (publicHref) {
+    await anonPage.goto(`${BASE}${publicHref}`, { waitUntil: "load" });
+    await anonPage.waitForSelector("h1");
+    check(
+      "newly published page is public",
+      (await anonPage.locator("h1").innerText()) === pageName,
+    );
+  }
 } finally {
   await browser.close();
 }

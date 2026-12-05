@@ -94,6 +94,7 @@ model Team {
   escalationPolicies EscalationPolicy[]
   notifications Notification[]
   services Service[]
+  statusPages StatusPage[]
   integrations Integration[]
 }
 
@@ -309,6 +310,7 @@ model Service {
   team          Team                @relation(fields: [teamId], references: [id], onDelete: Cascade)
   incidents     Incident[]
   subscriptions StatusSubscription[]
+  statusPages   StatusPageService[]
 
   @@unique([teamId, name])
 }
@@ -318,11 +320,43 @@ model StatusSubscription {
   email     String
   token     String   @unique
   serviceId String?
+  pageId    String?
   createdAt DateTime @default(now())
 
-  service Service? @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+  service Service?    @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+  page    StatusPage? @relation(fields: [pageId], references: [id], onDelete: Cascade)
 
   @@index([email])
+  @@index([pageId])
+}
+
+model StatusPage {
+  id         String   @id @default(cuid())
+  teamId     String
+  name       String
+  slug       String   @unique
+  visibility String
+  published  Boolean  @default(false)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  team          Team                @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  services      StatusPageService[]
+  subscriptions StatusSubscription[]
+
+  @@index([teamId])
+}
+
+model StatusPageService {
+  id        String @id @default(cuid())
+  pageId    String
+  serviceId String
+
+  page    StatusPage @relation(fields: [pageId], references: [id], onDelete: Cascade)
+  service Service    @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+
+  @@unique([pageId, serviceId])
+  @@index([serviceId])
 }
 
 model Integration {

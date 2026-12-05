@@ -75,6 +75,9 @@ export default async function DashboardLayout({ children }: { children: React.Re
         <Link href="/dashboard/integrations" className="rounded-lg px-3 py-1.5 text-[12px] font-medium text-ink-700 hover:bg-mist-100">
           Integrations
         </Link>
+        <Link href="/dashboard/status-pages" className="rounded-lg px-3 py-1.5 text-[12px] font-medium text-ink-700 hover:bg-mist-100">
+          Status pages
+        </Link>
       </nav>
 
       <div className="md:pl-[260px]">

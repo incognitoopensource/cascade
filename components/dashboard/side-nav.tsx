@@ -11,11 +11,20 @@ const links = [
   { href: "/dashboard/notifications", label: "Notifications" },
   { href: "/dashboard/integrations", label: "Integrations" },
   { href: "/dashboard/services", label: "Services" },
+  { href: "/dashboard/status-pages", label: "Status pages" },
 ];
 
 const future: Array<{ label: string; phase: string }> = [];
 
 function NavIcon({ name }: { name: string }) {
+  if (name === "Status pages") {
+    return (
+      <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="16" rx="2" />
+        <path d="M3 9h18M7 13h4M7 16h7" strokeLinecap="round" />
+      </svg>
+    );
+  }
   if (name === "Integrations") {
     return (
       <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">

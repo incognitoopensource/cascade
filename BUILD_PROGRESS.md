@@ -1,6 +1,6 @@
 # BUILD PROGRESS — Cascade
 
-Updated: 2026-12-05 · All phases + service management complete.
+Updated: 2026-12-05 · All phases + services + status page creation complete.
 
 ## Phase 1 — Auth, Users & Teams ✅
 
@@ -355,6 +355,43 @@ Study: official PagerDuty service docs (`services-and-integrations`, `service-di
 - Fixed during this phase: nested `<a>` hydration error on service cards; seed
   service-incident mapping now re-runs on every seed; test DB isolation.
 
+## Phase 7b — Status page creation (internal + external) ✅
+
+Study: official status-page docs (`internal-status-page`, `external-status-page`).
+Evidence: `evidence/phase7b/STUDY.md`.
+
+| Item | Status | Notes |
+| --- | --- | --- |
+| StatusPage model | ✅ | workspace, name, slug, visibility, published, service selection |
+| Creation UI | ✅ | `/dashboard/status-pages` + "New status page" dialog |
+| Internal pages | ✅ | workspace-only; health preview in dashboard |
+| External pages | ✅ | public at `/status/<slug>` when published |
+| Service selection | ✅ | checkbox picker, services restricted to the page's workspace |
+| Publish / draft | ✅ | unpublished external pages 404 publicly |
+| `/status` index | ✅ | lists published external pages with overall state |
+| Subscriptions | ✅ | scoped per page (`pageId`), deduplicated |
+| Tests | ✅ | 5 new (65 total) |
+| Build + click-through | ✅ | 61/61 checks |
+
+### Verification log (final)
+
+- `npx vitest run` → **65 passed / 15 files**.
+- `npm run build` → passes.
+- `node scripts/verify-ui.mjs` → **61/61 checks**, including create → select services →
+  publish → anonymous access at `/status/<slug>`, page-scoped subscription, viewer denial.
+- Screenshots: `evidence/phase1/verify-status-pages.png`,
+  `verify-status-page-settings.png`, `verify-status.png`.
+
+### Evidence vs. inference (7b)
+
+- SEEN: internal page is an authenticated business-service health dashboard configured by
+  Manager/Admin/Owner, with custom dashboards (name, URL, service selection); external pages have
+  a public subdomain, draft→publish, service selection (up to 500), automated posts and subscribers.
+- INFERRED: our pages are workspace-scoped and select technical `Service`s (business-service
+  modelling deferred); no draft approvals/custom domains/branding.
+- UNKNOWN: internal notification mechanics, custom URL rules, business-service ↔ technical-service
+  mapping semantics.
+
 ---
 
 ## Project complete
@@ -363,7 +400,7 @@ All eight phases built, tested and committed. Final gate: `npx tsc --noEmit`,
 `npx vitest run`, `npm run build`, `node scripts/verify-ui.mjs` — all green.
 
 Commits: `e4e3e14` (P1), `b1866ae` (UI fix), `f5f0fb8` (P2), `3e6b942` (P3), `9fee6b7` (P4),
-`1426167` (P5), `98d51f8` (P6), `4134d5f` (P7), `791bf7a` (P8), Phase 8b pending commit.
+`1426167` (P5), `98d51f8` (P6), `4134d5f` (P7), `791bf7a` (P8), `78ceae5` (services), 7b pending commit.
 
 ## Phase 8 — Not started
 

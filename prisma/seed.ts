@@ -486,6 +486,45 @@ async function main() {
     }
   }
 
+  const existingStatusPages = await db.statusPage.count();
+  if (existingStatusPages === 0) {
+    const platformServices = await db.service.findMany({ where: { teamId: platform.id } });
+    const paymentsServices = await db.service.findMany({ where: { teamId: payments.id } });
+
+    await db.statusPage.create({
+      data: {
+        teamId: platform.id,
+        name: "Cascade Platform Status",
+        slug: "platform",
+        visibility: "EXTERNAL",
+        published: true,
+        services: { create: platformServices.map((service) => ({ serviceId: service.id })) },
+      },
+    });
+
+    await db.statusPage.create({
+      data: {
+        teamId: payments.id,
+        name: "Cascade Payments Status",
+        slug: "payments",
+        visibility: "EXTERNAL",
+        published: true,
+        services: { create: paymentsServices.map((service) => ({ serviceId: service.id })) },
+      },
+    });
+
+    await db.statusPage.create({
+      data: {
+        teamId: platform.id,
+        name: "Platform internal",
+        slug: "platform-internal",
+        visibility: "INTERNAL",
+        published: true,
+        services: { create: platformServices.map((service) => ({ serviceId: service.id })) },
+      },
+    });
+  }
+
   const existingNotifications = await db.notification.count();
   if (existingNotifications === 0) {
     const platformIncident = await db.incident.findFirst({
