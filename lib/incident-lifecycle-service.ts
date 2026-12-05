@@ -8,6 +8,7 @@ async function loadIncident(userId: string, incidentId: string) {
     where: { id: incidentId },
     include: {
       team: { select: { id: true, name: true, slug: true } },
+      service: { select: { id: true, name: true } },
       createdBy: { select: { id: true, name: true, email: true } },
       assignee: { select: { id: true, name: true, email: true } },
       events: {

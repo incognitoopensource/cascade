@@ -1,14 +1,23 @@
 "use client";
 
-import { useActionState, useRef } from "react";
+import { useActionState, useRef, useState } from "react";
 import { createIncidentAction, type IncidentFormState } from "@/app/actions/incidents";
 import { ErrorNote } from "@/components/ui/notice";
 import { SubmitButton } from "@/components/ui/submit-button";
 import { SEVERITIES, SEVERITY_LABELS, URGENCIES, URGENCY_LABELS } from "@/lib/incident-meta";
 
-export function NewIncidentDialog({ teams }: { teams: Array<{ id: string; name: string }> }) {
+export function NewIncidentDialog({
+  teams,
+  services,
+}: {
+  teams: Array<{ id: string; name: string }>;
+  services: Array<{ id: string; name: string; teamId: string }>;
+}) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [state, action] = useActionState<IncidentFormState, FormData>(createIncidentAction, {});
+  const [teamId, setTeamId] = useState(teams[0]?.id ?? "");
+  const [serviceId, setServiceId] = useState("");
+  const teamServices = services.filter((service) => service.teamId === teamId);
 
   return (
     <>
@@ -64,7 +73,16 @@ export function NewIncidentDialog({ teams }: { teams: Array<{ id: string; name: 
           <div className="grid gap-4 sm:grid-cols-3">
             <div className="sm:col-span-1">
               <label htmlFor="incident-team" className="label">Workspace</label>
-              <select id="incident-team" name="teamId" className="field" defaultValue={teams[0]?.id}>
+              <select
+                id="incident-team"
+                name="teamId"
+                className="field"
+                value={teamId}
+                onChange={(event) => {
+                  setTeamId(event.target.value);
+                  setServiceId("");
+                }}
+              >
                 {teams.map((team) => (
                   <option key={team.id} value={team.id}>
                     {team.name}
@@ -92,6 +110,30 @@ export function NewIncidentDialog({ teams }: { teams: Array<{ id: string; name: 
                 ))}
               </select>
             </div>
+          </div>
+
+          <div>
+            <label htmlFor="incident-service" className="label">
+              Service <span className="font-normal text-ink-600/60">(optional)</span>
+            </label>
+            <select
+              id="incident-service"
+              name="serviceId"
+              className="field"
+              value={serviceId}
+              onChange={(event) => setServiceId(event.target.value)}
+              disabled={teamServices.length === 0}
+            >
+              <option value="">
+                {teamServices.length === 0 ? "No services in this workspace" : "No service"}
+              </option>
+              {teamServices.map((service) => (
+                <option key={service.id} value={service.id}>
+                  {service.name}
+                </option>
+              ))}
+            </select>
+            <p className="hint">Links the incident to a service on your status pages.</p>
           </div>
 
           <div>

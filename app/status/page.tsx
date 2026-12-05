@@ -8,6 +8,9 @@ export const metadata = {
   description: "Public service health and incident history for the Cascade demo.",
 };
 
+// Live page badges depend on current incidents, so never serve a build-time snapshot.
+export const dynamic = "force-dynamic";
+
 export default async function StatusIndexPage() {
   const pages = await listPublishedExternalPages();
   const withViews = await Promise.all(

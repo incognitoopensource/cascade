@@ -290,6 +290,12 @@ export default async function IncidentDetailPage({
                 <dt className="text-ink-600/70">Workspace</dt>
                 <dd className="font-medium text-ink-900">{incident.team.name}</dd>
               </div>
+              {incident.service ? (
+                <div className="flex justify-between gap-3">
+                  <dt className="text-ink-600/70">Service</dt>
+                  <dd className="font-medium text-ink-900">{incident.service.name}</dd>
+                </div>
+              ) : null}
               <div className="flex justify-between gap-3">
                 <dt className="text-ink-600/70">Severity</dt>
                 <dd className="font-medium text-ink-900">{SEVERITY_LABELS[severity]}</dd>

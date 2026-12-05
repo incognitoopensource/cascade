@@ -119,7 +119,7 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - **Services page** at `/dashboard/services`: list per workspace with incident counts
 - **New service** dialog: name, description, workspace — created by non-viewers
 - Duplicate names per workspace are rejected; viewers read-only
-- Services appear on the public status page and can be attached to incidents
+- Services appear on status pages and can be attached when declaring an incident
 
 ### Integrations (Phase 8)
 

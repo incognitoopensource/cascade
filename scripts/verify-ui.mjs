@@ -127,6 +127,17 @@ try {
   await page.waitForSelector("dialog[open]");
   const uniqueTitle = `Verify UI incident ${Date.now()}`;
   await page.fill("#incident-title", uniqueTitle);
+  let serviceName = "";
+  const serviceSelect = page.locator("#incident-service");
+  if ((await serviceSelect.count()) > 0) {
+    const serviceValues = await serviceSelect
+      .locator("option")
+      .evaluateAll((options) => options.map((option) => option.value).filter(Boolean));
+    if (serviceValues.length > 0) {
+      await serviceSelect.selectOption(serviceValues[0]);
+      serviceName = await serviceSelect.locator("option:checked").innerText();
+    }
+  }
   await page.click('button:has-text("Declare incident")');
   await page.waitForSelector("text=Incident declared and added to the feed.", { timeout: 15000 });
   check(
@@ -139,6 +150,13 @@ try {
   await page.waitForURL(/dashboard\/incidents\/[a-z0-9]+/);
   await page.waitForSelector("h1");
   check("incident detail shows timeline", (await page.locator("text=Timeline").count()) > 0);
+  if (serviceName) {
+    check(
+      "incident detail shows the linked service",
+      (await page.locator(`text=${serviceName}`).count()) > 0,
+      serviceName,
+    );
+  }
   check(
     "detail shows acknowledge/resolve actions",
     (await page.locator('button:has-text("Acknowledge")').count()) > 0 &&

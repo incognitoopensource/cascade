@@ -7,7 +7,8 @@ import {
   listIncidents,
   writableTeams,
 } from "@/lib/incident-service";
-import { ForbiddenError, ValidationError } from "@/lib/errors";
+import { createService } from "@/lib/service-service";
+import { ForbiddenError, NotFoundError, ValidationError } from "@/lib/errors";
 import { createUser, resetDb } from "./helpers/db";
 
 async function seedTeam(email: string, name: string, teamName: string) {
@@ -143,6 +144,39 @@ describe("incident feed", () => {
         urgency: "HIGH",
       }),
     ).rejects.toBeInstanceOf(ValidationError);
+  });
+
+  it("links incidents to a service in the same workspace only", async () => {
+    const ada = await seedTeam("ada@cascade.dev", "Ada Okafor", "Platform");
+    const api = await createService(ada.user.id, {
+      teamId: ada.team.id,
+      name: "Public API",
+    });
+
+    const incident = await createIncident(ada.user.id, {
+      teamId: ada.team.id,
+      title: "API latency spike",
+      severity: "SEV1",
+      urgency: "HIGH",
+      serviceId: api.id,
+    });
+    expect(incident.serviceId).toBe(api.id);
+
+    const jonas = await seedTeam("jonas@cascade.dev", "Jonas Weber", "Payments");
+    const checkout = await createService(jonas.user.id, {
+      teamId: jonas.team.id,
+      name: "Checkout API",
+    });
+
+    await expect(
+      createIncident(ada.user.id, {
+        teamId: ada.team.id,
+        title: "Cross-workspace service",
+        severity: "SEV2",
+        urgency: "HIGH",
+        serviceId: checkout.id,
+      }),
+    ).rejects.toBeInstanceOf(NotFoundError);
   });
 
   it("returns an empty feed for a workspace with no incidents", async () => {

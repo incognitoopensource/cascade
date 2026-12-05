@@ -16,6 +16,9 @@ import { buildStatusViewForServices, getPublicStatusPage } from "@/lib/status-pa
 
 export const metadata = { title: "System status" };
 
+// Health is derived from live incidents; render on demand.
+export const dynamic = "force-dynamic";
+
 const stateHero: Record<ServiceState, { wrap: string; dot: string }> = {
   operational: {
     wrap: "border-emerald-400/30 bg-emerald-500/10 text-emerald-100",

@@ -5,6 +5,7 @@ import { NewIncidentDialog } from "@/components/incidents/new-incident-dialog";
 import { Notice } from "@/components/ui/notice";
 import { currentUser } from "@/lib/session";
 import { incidentCounts, listIncidents, writableTeams } from "@/lib/incident-service";
+import { listServices } from "@/lib/service-service";
 import { listTeamsForUser } from "@/lib/team-service";
 import {
   OPEN_STATUSES,
@@ -45,11 +46,17 @@ export default async function IncidentsPage({
   const teamSlug = teams.some((team) => team.slug === params.team) ? params.team : undefined;
   const query = params.q?.trim() || undefined;
 
-  const [incidents, counts, writable] = await Promise.all([
+  const [incidents, counts, writable, allServices] = await Promise.all([
     listIncidents(user.id, { statuses: view.statuses, severity, q: query, teamSlug }),
     incidentCounts(user.id),
     writableTeams(user.id),
+    listServices(user.id),
   ]);
+
+  const writableTeamIds = new Set(writable.map((team) => team.id));
+  const services = allServices
+    .filter((service) => writableTeamIds.has(service.teamId))
+    .map((service) => ({ id: service.id, name: service.name, teamId: service.teamId }));
 
   const base = { status: statusKey, severity, team: teamSlug, q: query };
   function href(overrides: Partial<typeof base>) {
@@ -78,7 +85,7 @@ export default async function IncidentsPage({
           </p>
         </div>
         {writable.length > 0 ? (
-          <NewIncidentDialog teams={writable} />
+          <NewIncidentDialog teams={writable} services={services} />
         ) : (
           <span className="rounded-full border border-mist-200 bg-white px-3 py-1.5 text-[12px] font-medium text-ink-600/70">
             Viewers can read but not declare incidents

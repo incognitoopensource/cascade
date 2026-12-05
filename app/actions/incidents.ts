@@ -22,6 +22,7 @@ export async function createIncidentAction(
       description: String(formData.get("description") ?? ""),
       severity: String(formData.get("severity") ?? ""),
       urgency: String(formData.get("urgency") ?? ""),
+      serviceId: String(formData.get("serviceId") ?? "") || undefined,
     });
   } catch (error) {
     if (error instanceof AppError) return { error: error.message };
