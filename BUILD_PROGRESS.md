@@ -1,6 +1,6 @@
 # BUILD PROGRESS — Cascade
 
-Updated: 2026-12-04 · All 8 phases complete.
+Updated: 2026-12-05 · All phases + service management complete.
 
 ## Phase 1 — Auth, Users & Teams ✅
 
@@ -330,6 +330,31 @@ Study: official developer docs (`webhooks-overview`, `verifying-webhook-signatur
 - Email parsing is a local mock (subject/body only).
 - Signature rotation not implemented; create a new integration to rotate.
 
+## Phase 8b — Service management ✅
+
+Study: official PagerDuty service docs (`services-and-integrations`, `service-directory`,
+`service-profile`). Evidence: `evidence/phase8b/STUDY.md`.
+
+| Item | Status | Notes |
+| --- | --- | --- |
+| Services page | ✅ | `/dashboard/services`, per-workspace list + incident counts |
+| New service dialog | ✅ | name, description, workspace |
+| Validation | ✅ | 2–80 chars, duplicate names per workspace rejected |
+| RBAC | ✅ | viewers read-only; non-members denied |
+| Seed mapping | ✅ | incidents linked to services idempotently on reseed |
+| Tests | ✅ | 5 new (60 total) |
+| Build + click-through | ✅ | 53/53 checks |
+
+### Verification log (final)
+
+- `npx vitest run` → **60 passed / 14 files** (tests now run in an isolated
+  `cascade_test` Postgres schema so they never reset dev data).
+- `npm run build` → passes.
+- `node scripts/verify-ui.mjs` → **53/53 checks**, including services list,
+  service creation and all prior phases.
+- Fixed during this phase: nested `<a>` hydration error on service cards; seed
+  service-incident mapping now re-runs on every seed; test DB isolation.
+
 ---
 
 ## Project complete
@@ -338,7 +363,7 @@ All eight phases built, tested and committed. Final gate: `npx tsc --noEmit`,
 `npx vitest run`, `npm run build`, `node scripts/verify-ui.mjs` — all green.
 
 Commits: `e4e3e14` (P1), `b1866ae` (UI fix), `f5f0fb8` (P2), `3e6b942` (P3), `9fee6b7` (P4),
-`1426167` (P5), `98d51f8` (P6), `4134d5f` (P7), Phase 8 pending commit.
+`1426167` (P5), `98d51f8` (P6), `4134d5f` (P7), `791bf7a` (P8), Phase 8b pending commit.
 
 ## Phase 8 — Not started
 

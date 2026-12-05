@@ -1,10 +1,8 @@
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vitest/config";
+import { testDatabaseUrl } from "./tests/test-db";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
-const testDatabaseUrl =
-  process.env.TEST_DATABASE_URL ??
-  "postgresql://postgres:postgres@localhost:5432/cascade_test";
 
 export default defineConfig({
   resolve: {
@@ -15,7 +13,7 @@ export default defineConfig({
     fileParallelism: false,
     globalSetup: ["./tests/global-setup.ts"],
     env: {
-      DATABASE_URL: testDatabaseUrl,
+      DATABASE_URL: testDatabaseUrl(),
       NODE_ENV: "test",
     },
     testTimeout: 30000,

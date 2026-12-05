@@ -1,0 +1,203 @@
+{
+  "scenario": "Checkout latency spike e2e-1796453816390",
+  "ranAt": "2026-12-05T06:57:49.422Z",
+  "base": "http://127.0.0.1:3000",
+  "incidentId": "cmxa27z1k00010d2cg9ktg4vv",
+  "summary": {
+    "parityPassed": 17,
+    "parityTotal": 23,
+    "knownGaps": 0,
+    "failed": 6
+  },
+  "results": [
+    {
+      "kind": "PARITY",
+      "label": "signed webhook is accepted (202)",
+      "ok": true,
+      "detail": "HTTP 202",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "bad signature is rejected (401)",
+      "ok": true,
+      "detail": "HTTP 401",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "alert becomes an incident in the integration's team",
+      "ok": true,
+      "detail": "cmxa27z1k00010d2cg9ktg4vv",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "incident starts Triggered with SEV-1 urgency",
+      "ok": true,
+      "detail": "TRIGGERED/SEV1/HIGH",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "integration event is stored as accepted and linked",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "GAP",
+      "label": "duplicate alert is deduplicated (PagerDuty groups/dedupes)",
+      "ok": false,
+      "detail": "2 incidents for one alert",
+      "status": "PARITY (gap closed?)"
+    },
+    {
+      "kind": "GAP",
+      "label": "triggering an incident automatically pages someone",
+      "ok": false,
+      "detail": "0 notifications created",
+      "status": "PARITY (gap closed?)"
+    },
+    {
+      "kind": "PARITY",
+      "label": "admin signs in",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "incident is findable in the feed by search",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "incident detail renders the timeline",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "acknowledge moves to Acknowledged, stamps the time and claims ownership",
+      "ok": false,
+      "detail": "TRIGGERED assignee=none",
+      "status": "FAIL"
+    },
+    {
+      "kind": "PARITY",
+      "label": "note is written to the incident timeline",
+      "ok": false,
+      "detail": "",
+      "status": "FAIL"
+    },
+    {
+      "kind": "PARITY",
+      "label": "resolve moves to Resolved and stamps resolvedAt",
+      "ok": false,
+      "detail": "TRIGGERED",
+      "status": "FAIL"
+    },
+    {
+      "kind": "PARITY",
+      "label": "detail shows a resolution time",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "reopen returns to Triggered, clears resolvedAt and counts the reopen",
+      "ok": false,
+      "detail": "TRIGGERED reopens=0",
+      "status": "FAIL"
+    },
+    {
+      "kind": "GAP",
+      "label": "acknowledge/resolve lifecycle events notify the assignee",
+      "ok": false,
+      "detail": "0 notifications created",
+      "status": "PARITY (gap closed?)"
+    },
+    {
+      "kind": "PARITY",
+      "label": "on-call page shows who is on call now",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "seeded Platform on-call schedule is listed",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "policy shows ordered levels and a preview timeline",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "policy is configured with levels (first level immediate)",
+      "ok": false,
+      "detail": "3 levels",
+      "status": "FAIL"
+    },
+    {
+      "kind": "GAP",
+      "label": "incident is linked to a service and escalation policy",
+      "ok": false,
+      "detail": "no serviceId on the incident",
+      "status": "PARITY (gap closed?)"
+    },
+    {
+      "kind": "PARITY",
+      "label": "public status page loads without auth",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "open incident appears under Active incidents",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "viewer sees the incident but no acknowledge/resolve controls",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "viewer has no New incident button",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "final resolve leaves the incident Resolved",
+      "ok": true,
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "kind": "PARITY",
+      "label": "resolved incident moves out of Active into Incident history",
+      "ok": false,
+      "detail": "",
+      "status": "FAIL"
+    }
+  ]
+}

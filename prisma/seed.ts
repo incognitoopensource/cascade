@@ -443,28 +443,32 @@ async function main() {
     for (const service of paymentsServices) {
       await db.service.create({ data: { teamId: payments.id, ...service } });
     }
+  }
 
-    const serviceTitles: Record<string, string> = {
-      "Public API latency above 2s at the edge": "Public API",
-      "CDN cache hit-ratio drop in eu-west": "Edge CDN",
-      "Card authorization timeouts at processor": "Checkout API",
-      "Invoice PDF rendering delays": "Billing Worker",
-    };
+  // Link incidents to services on every run so reseeds keep the mapping.
+  const serviceTitles: Record<string, string> = {
+    "Public API latency above 2s at the edge": "Public API",
+    "CDN cache hit-ratio drop in eu-west": "Edge CDN",
+    "Card authorization timeouts at processor": "Checkout API",
+    "Invoice PDF rendering delays": "Billing Worker",
+  };
 
-    for (const [title, serviceName] of Object.entries(serviceTitles)) {
-      const incident = await db.incident.findFirst({ where: { title } });
-      if (!incident) continue;
-      const service = await db.service.findFirst({
-        where: { teamId: incident.teamId, name: serviceName },
+  for (const [title, serviceName] of Object.entries(serviceTitles)) {
+    const incident = await db.incident.findFirst({ where: { title } });
+    if (!incident) continue;
+    const service = await db.service.findFirst({
+      where: { teamId: incident.teamId, name: serviceName },
+    });
+    if (service && incident.serviceId !== service.id) {
+      await db.incident.update({
+        where: { id: incident.id },
+        data: { serviceId: service.id },
       });
-      if (service) {
-        await db.incident.update({
-          where: { id: incident.id },
-          data: { serviceId: service.id },
-        });
-      }
     }
+  }
 
+  const existingSubscriptions = await db.statusSubscription.count();
+  if (existingSubscriptions === 0) {
     const billing = await db.service.findFirst({
       where: { teamId: payments.id, name: "Billing Worker" },
     });

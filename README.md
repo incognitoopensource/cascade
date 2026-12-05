@@ -105,6 +105,13 @@ Demo invite link: http://localhost:3000/invites/demo-invite-sam (sign in as Sam 
 - Local subscriptions (all services or one service), deduplicated, stored in the database
 - No branding customisation, Slack/webhook subscriptions or emails (local demo)
 
+### Services (Phase 8b)
+
+- **Services page** at `/dashboard/services`: list per workspace with incident counts
+- **New service** dialog: name, description, workspace — created by non-viewers
+- Duplicate names per workspace are rejected; viewers read-only
+- Services appear on the public status page and can be attached to incidents
+
 ### Integrations (Phase 8)
 
 - Webhook integrations get a **secret** and a signed endpoint: `POST /api/integrations/<id>`
@@ -161,6 +168,7 @@ the free-tier Supabase project from pausing after a week of inactivity.
 - `tests/notifications.test.ts` — creation/delivery, retry backoff + failure, status/inbox/read, preferences, mock send
 - `tests/status.test.ts` — uptime math, state derivation, per-service timeline, subscriptions, session-free data
 - `tests/integrations.test.ts` — signed webhook + incident mapping, bad signatures, parsing, health, invalid payload/viewer denial
+- `tests/services.test.ts` — service creation, workspace scoping, duplicates, invalid names, viewer denial
 - `tests/http.test.ts` — Supertest: signup over HTTP sets an HttpOnly cookie
 
 Click-through verification: `npm run verify:ui` (drives the real UI with the Chromium bundled by REA).
@@ -175,9 +183,13 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 | --- | --- |
 | ![On-call](evidence/phase1/verify-oncall.png) | ![Schedule](evidence/phase1/verify-schedule.png) |
 
-| Integrations | Webhook detail |
+| Services | Integrations |
 | --- | --- |
-| ![Integrations](evidence/phase1/verify-integrations.png) | ![Webhook](evidence/phase1/verify-integration-detail.png) |
+| ![Services](evidence/phase1/verify-services.png) | ![Integrations](evidence/phase1/verify-integrations.png) |
+
+| Webhook detail |
+| --- |
+| ![Webhook](evidence/phase1/verify-integration-detail.png) |
 
 | Public status page |
 | --- |
@@ -198,6 +210,7 @@ Click-through verification: `npm run verify:ui` (drives the real UI with the Chr
 ## Evidence
 
 - `evidence/phase1/` — REA captures of the public PagerDuty auth pages, `STUDY.md`.
+- `evidence/phase8b/` — REA captures of PagerDuty service docs (services/integrations, directory, profile), `STUDY.md`.
 - `evidence/phase8/` — REA captures of webhook docs (overview, signatures, behavior), `STUDY.md`.
 - `evidence/phase7/` — REA captures of status-page docs (overview, external page), `STUDY.md`.
 - `evidence/phase6/` — REA captures of notification docs (content/behavior, rules, troubleshooting), `STUDY.md`.

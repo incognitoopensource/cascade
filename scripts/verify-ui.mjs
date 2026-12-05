@@ -229,6 +229,25 @@ try {
     (await page.locator("li").filter({ hasText: "Enabled" }).count()) === 4,
   );
 
+  // 4g. Services
+  await page.click('a:has-text("Services")');
+  await page.waitForURL("**/dashboard/services", { timeout: 15000 });
+  await page.waitForSelector("h1");
+  check("services page lists seeded service", (await page.locator("text=Public API").count()) > 0);
+  await page.screenshot({ path: path.join(outDir, "verify-services.png") });
+
+  await page.click('button:has-text("New service")');
+  await page.waitForSelector("dialog[open]");
+  const svcName = `Verify Service ${Date.now()}`;
+  await page.fill("#service-name", svcName);
+  await page.click('dialog button:has-text("Create service")');
+  await page.waitForSelector("text=Service created.", { timeout: 15000 });
+  check(
+    "created service appears",
+    (await page.locator(`text=${svcName}`).count()) > 0,
+  );
+  await page.screenshot({ path: path.join(outDir, "verify-service-create.png") });
+
   // 4f. Integrations
   await page.click('a:has-text("Integrations")');
   await page.waitForURL("**/dashboard/integrations", { timeout: 15000 });

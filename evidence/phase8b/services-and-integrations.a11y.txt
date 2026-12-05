@@ -1,0 +1,812 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - link "Services":
+          - /url: /incident-management/services
+        - text: Services and Integrations
+      - heading "Services and Integrations" [level=1]
+      - paragraph: Create a service and add integrations to begin receiving incident notifications
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/services/services-and-integrations.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: A technical service reflects a discrete piece of functionality that is wholly owned by one team. One or more technical services combine to deliver business capabilities. You can add one or more
+        - link "integrations":
+          - /url: /integrations
+        - text: to a technical service to receive events from those tools.
+      - paragraph: Best Practices
+      - paragraph:
+        - text: Read the
+        - link "Full Service Ownership":
+          - /url: /ops-guides/service-ownership
+        - text: guide when creating new services. This guide provides best practices that software delivery operations teams can use to ensure they are equipped to fully own their services.
+      - paragraph: Required User Permissions
+      - paragraph: "The following roles can create, edit, and delete services:"
+      - list:
+        - listitem: User
+        - listitem: Admin
+        - listitem: Manager base roles and team roles. Manager team roles can only manage services associated with their team.
+        - listitem: Global Admin
+        - listitem: Account Owner
+      - heading "Create a Service#" [level=2]:
+        - link "Create a Service#":
+          - /url: "#create-a-service"
+      - paragraph: "To create a service in the web app:"
+      - list:
+        - listitem:
+          - paragraph:
+            - text: Navigate to
+            - strong: Services
+            - strong: Service Directory
+            - text: and click
+            - strong: New Service
+            - text: .
+        - listitem:
+          - paragraph: "Enter the following details:"
+          - table:
+            - rowgroup:
+              - row "Field Value":
+                - columnheader "Field"
+                - columnheader "Value"
+            - rowgroup:
+              - row "Name Enter a name based on the function that the service provides.":
+                - cell "Name":
+                  - strong: Name
+                - cell "Enter a name based on the function that the service provides."
+              - row "Description Enter a description based on the function that the service provides.":
+                - cell "Description":
+                  - strong: Description
+                - cell "Enter a description based on the function that the service provides."
+        - listitem:
+          - paragraph:
+            - text: Click
+            - strong: Next
+            - text: .
+        - listitem:
+          - paragraph:
+            - text: Select
+            - strong: Generate a new escalation policy
+            - text: or
+            - strong: Select an existing escalation policy
+            - text: . Click
+            - strong: Next
+            - text: .
+          - list:
+            - listitem:
+              - text: If you generate a new escalation policy, you are the first-level on-call for the service. You can
+              - link "edit the escalation policy":
+                - /url: /incident-management/schedules/escalation-policies#edit-an-escalation-policy
+              - text: at any time after the service is created.
+        - listitem:
+          - paragraph:
+            - text: Configure
+            - strong: AIOps
+            - text: "settings:"
+          - paragraph: AIOps / Signal Intelligence Notes
+          - list:
+            - listitem:
+              - text: Alert grouping is only available with
+              - link "PagerDuty AIOps / Signal Intelligence":
+                - /url: /ai-automation/aiops
+              - text: . If you do not have this feature, skip ahead to
+              - strong: Integrations
+              - text: in step 6.
+            - listitem:
+              - text: On AIOps plans, all newly created services have AIOps enabled by default. Refer to the
+              - link "Manage AIOps":
+                - /url: /incident-management/services/configurable-service-settings#manage-aiops
+              - text: section for steps to disable AIOps after service creation.
+            - listitem: On PD Reliability Platform plans, Signal Intelligence is disabled by default on newly created services and Event Orchestrations.
+          - list:
+            - listitem:
+              - text: "Select one of the following options:"
+              - list:
+                - listitem:
+                  - strong:
+                    - link "Intelligent":
+                      - /url: /ai-automation/aiops/noise-reduction/alert-grouping/intelligent-alert-grouping
+                  - text: ": Select this option to group intelligently, based on alert content and past groups."
+                - listitem:
+                  - strong:
+                    - link "Content-Based":
+                      - /url: /ai-automation/aiops/noise-reduction/alert-grouping/content-based-alert-grouping
+                  - text: ": To group alerts when contents of specified alert fields match, click"
+                  - strong: Create Grouping
+                  - text: and select your alert grouping criteria. You can choose to group alerts based on
+                  - strong: Any
+                  - text: or
+                  - strong: All
+                  - text: of the following fields, then select your preferred
+                  - strong: Field Name
+                  - text: .
+                - listitem:
+                  - strong:
+                    - link "Unified Alert Grouping":
+                      - /url: /ai-automation/aiops/noise-reduction/alert-grouping/unified-alert-grouping
+                  - text: ": Combines content-based alert grouping and intelligent alert grouping with a flexible time window."
+                - listitem:
+                  - strong:
+                    - link "Time-Based":
+                      - /url: /ai-automation/aiops/noise-reduction/alert-grouping/time-based-alert-grouping
+                  - text: ": To group for a selected duration, select your preferred"
+                  - strong: duration
+                  - text: from the dropdown.
+                - listitem:
+                  - strong: Turn Off Alert Grouping
+                  - text: ": Select this option if you do not want to use alert grouping."
+            - listitem:
+              - text: Click
+              - strong: Next
+              - text: .
+        - listitem:
+          - paragraph:
+            - strong: Integrations
+            - text: ": Select the integrations you use to send alerts to this service from the search bar, dropdown, or from the list of most popular integrations."
+          - list:
+            - listitem:
+              - text: If you do not want to add an integration, click
+              - strong: Create service without an integration
+              - text: at the bottom of the page.
+        - listitem:
+          - paragraph:
+            - text: Click
+            - strong: Create Service
+            - text: .
+          - list:
+            - listitem:
+              - text: If you add an integration to your service, you are directed to the service's
+              - strong: Integrations
+              - text: tab, where you can find the integration guide, along with an integration key.
+              - strong: Follow the integration guide instructions to complete configuration
+              - text: . Once you complete the integration guide instructions, your service configuration is complete.
+            - listitem: If you do not add an integration to the service, no further configuration is necessary.
+            - listitem:
+              - text: You can also customize your service to include other attributes such as
+              - link "urgency":
+                - /url: /incident-management/services/configurable-service-settings#notification-urgency
+              - text: ","
+              - link "acknowledgment timeouts":
+                - /url: /incident-management/services/configurable-service-settings#acknowledgement-timeout
+              - text: ","
+              - link "auto-resolution":
+                - /url: /incident-management/services/configurable-service-settings#auto-resolution
+              - text: ", or"
+              - link "incident workflows":
+                - /url: /ai-automation/automation/incident-workflows
+              - text: .
+      - heading "Edit Service Settings#" [level=2]:
+        - link "Edit Service Settings#":
+          - /url: "#edit-service-settings"
+      - paragraph: "To edit an existing service's settings:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select or search for your service.
+        - listitem:
+          - text: Click
+          - strong: Edit
+          - text: to the right of the
+          - link "service detail or setting":
+            - /url: /incident-management/services/configurable-service-settings
+          - text: you want to change.
+        - listitem:
+          - text: Once you edit your preferred settings, click
+          - strong: Save changes
+          - text: .
+      - heading "Edit a Service's Escalation Policy#" [level=3]:
+        - link "Edit a Service's Escalation Policy#":
+          - /url: "#edit-a-services-escalation-policy"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select or search for your service.
+        - listitem:
+          - text: Select the
+          - strong: Settings
+          - text: tab and click
+          - strong: Edit
+          - text: to the right of
+          - strong: Assign and Notify
+          - text: .
+        - listitem:
+          - text: Under
+          - strong: Assign to escalation policy
+          - text: ", search for and select an escalation policy."
+        - listitem:
+          - text: Click
+          - strong: Save changes
+          - text: .
+      - heading "Disable and Re-Enable Services#" [level=2]:
+        - link "Disable and Re-Enable Services#":
+          - /url: "#disable-and-re-enable-services"
+      - paragraph: "Disabling a service is a choice in the following cases:"
+      - list:
+        - listitem: A service is no longer in use and you want to preserve its settings for future use.
+        - listitem: To prevent incidents from triggering.
+      - paragraph:
+        - text: Disabling a service is similar to
+        - link "putting a service in maintenance mode":
+          - /url: /incident-management/services/maintenance-windows
+        - text: . New incidents do not trigger while a service is in either of these states.
+      - paragraph: The main difference is that a maintenance window eventually ends and brings a service back online. A disabled service must be manually re-enabled.
+      - heading "Disable a Service#" [level=3]:
+        - link "Disable a Service#":
+          - /url: "#disable-a-service"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select or search for your service.
+        - listitem:
+          - text: On the right side, navigate to
+          - strong: More
+          - strong: Disable Service
+          - text: .
+        - listitem:
+          - text: In the confirmation dialog, click
+          - strong: Disable
+          - text: .
+      - heading "Re-Enable a Service#" [level=3]:
+        - link "Re-Enable a Service#":
+          - /url: "#re-enable-a-service"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select or search for your service.
+        - listitem:
+          - text: On the right side, navigate to
+          - strong: More
+          - strong: Enable Service
+          - text: .
+      - heading "Delete a Service#" [level=2]:
+        - link "Delete a Service#":
+          - /url: "#delete-a-service"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select or search for your service.
+        - listitem:
+          - text: In the top right, navigate to
+          - strong: More
+          - strong: Delete Service
+          - text: .
+        - listitem:
+          - text: Read the confirmation modal and click
+          - strong: Delete Service
+          - text: .
+      - heading "Add Integrations to an Existing Service#" [level=2]:
+        - link "Add Integrations to an Existing Service#":
+          - /url: "#add-integrations-to-an-existing-service"
+      - paragraph:
+        - text: You can add more than one integration to a service, which allows you to represent the components in your tech stack as services in PagerDuty. Components can be applications, micro-services in an application's architecture, or cross-cutting shared infrastructure (for example, networks and security). Consolidating integrations into appropriate services also helps improve accuracy with service-level reporting in
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - text: reports.
+      - list:
+        - listitem:
+          - text: In the
+          - link "Integrations Directory":
+            - /url: /integrations
+          - text: ", search for and select your integration's guide."
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select the service where you want to add the integration.
+        - listitem:
+          - text: Select the
+          - strong: Integrations
+          - text: tab and click
+          - strong: Add another integration
+          - text: .
+        - listitem: Select the integrations you use to send alerts to this service from the search bar, dropdown, or from the most popular integrations list.
+        - listitem:
+          - text: Click
+          - strong: Add
+          - text: .
+      - paragraph: Product Limit
+      - paragraph: A service cannot have more than 250 integrations.
+      - list:
+        - listitem:
+          - text: Find your integration in the list and click on the right to view and copy your
+          - strong: Integration Key
+          - text: .
+        - listitem: Continue with the instructions in the integration guide to complete configuration.
+      - paragraph:
+        - text: For information on how to add extensions to a service, refer to
+        - link "Extensions":
+          - /url: /integrations/extensions
+        - text: .
+      - heading "Edit an Integration#" [level=2]:
+        - link "Edit an Integration#":
+          - /url: "#edit-an-integration"
+      - paragraph: "To edit an integration that exists on a service:"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select or search for the service with the integration you want to edit.
+        - listitem:
+          - text: Select the
+          - strong: Integrations
+          - text: tab and click the gear icon to the right of your integration.
+        - listitem:
+          - text: In the top right, click
+          - strong: Edit Integration
+          - text: .
+        - listitem:
+          - text: Enter a new value for the
+          - strong: Integration name
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Save changes
+          - text: .
+      - heading "Generate a New Integration Key#" [level=3]:
+        - link "Generate a New Integration Key#":
+          - /url: "#generate-a-new-integration-key"
+      - paragraph: You can rotate an integration key for routine security or if it becomes compromised.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select or search for the service with the integration key you want to rotate.
+        - listitem:
+          - text: Select the
+          - strong: Integrations
+          - text: tab and click the gear icon to the right of your integration.
+        - listitem:
+          - text: In the top right, click
+          - strong: Edit Integration
+          - text: .
+        - listitem:
+          - text: Select
+          - strong: Generate a new integration key
+          - list:
+            - listitem:
+              - text: A browser alert asks you to confirm your decision before generating the new key. If you click
+              - strong: Cancel
+              - text: ", the integration key remains unchanged. If you confirm the change, the key is overwritten immediately, even if you leave the edit page."
+        - listitem:
+          - text: Click
+          - strong: Save changes
+          - text: .
+      - heading "Move an Integration to Another Service#" [level=3]:
+        - link "Move an Integration to Another Service#":
+          - /url: "#move-an-integration-to-another-service"
+      - paragraph: You can move an integration from one service to another. You can move integrations between as many services as needed, as many times as needed, and all incidents tied to that integration follow.
+      - paragraph: Note
+      - list:
+        - listitem:
+          - text: Your integration key does
+          - strong: not
+          - text: change after moving the integration from one service to another.
+        - listitem:
+          - text: If there are more than 8,000 open (that is, triggered or acknowledged) incidents associated with an integration, you cannot move the integration unless you resolve some first.
+          - link "Contact the Support team":
+            - /url: https://www.pagerduty.com/contact-us/#contact-support
+          - text: if you want to move an integration with more than 8,000 open incidents .
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select or search for the service with the integration you want to move.
+        - listitem:
+          - text: Select the
+          - strong: Integrations
+          - text: tab and click the gear icon to the right of the integration.
+        - listitem:
+          - text: On the right side of the screen, select
+          - strong: Move to Another Service
+          - text: .
+        - listitem:
+          - text: In the
+          - strong: Destination Service
+          - text: dropdown, select the new service where you want to move the integration.
+      - paragraph: Note
+      - paragraph: If the settings on the destination service differ from the current service, you receive a warning message alerting you to the configuration differences.
+      - list:
+        - listitem:
+          - text: Select
+          - strong: Confirm & Move Integration
+          - text: .
+      - heading "Delete an Integration#" [level=2]:
+        - link "Delete an Integration#":
+          - /url: "#delete-an-integration"
+      - paragraph: If an integration is no longer needed, it can be deleted from the service. A deleted integration cannot be recovered. If you need to use the integration again, you can create a new one of the same type on the service.
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select or search for the service with the integration you want to delete.
+        - listitem:
+          - text: Select the
+          - strong: Integrations
+          - text: tab and click the gear icon to the right of the integration you want to delete.
+        - listitem:
+          - text: On the right side, select
+          - strong: Delete Integration
+          - text: .
+        - listitem: Confirm your selection in the dialog window.
+      - paragraph: Note
+      - list:
+        - listitem:
+          - text: To temporarily deactivate an integration instead, you can either place the service in
+          - link "maintenance mode":
+            - /url: /incident-management/services/maintenance-windows
+          - text: ", or temporarily"
+          - link "move the integration":
+            - /url: /incident-management/services/services-and-integrations#move-an-integration-to-another-service
+          - text: to an inactive service.
+        - listitem: When an integration is deleted, PagerDuty does not remove the incidents. There are no changes to the open or resolved incidents.
+      - heading "Create a Generic Events API Integration#" [level=2]:
+        - link "Create a Generic Events API Integration#":
+          - /url: "#create-a-generic-events-api-integration"
+      - paragraph: If there is not an out-of-the-box integration for your tool, so long as your system can make outbound HTTP calls, you can integrate using the Events API.
+      - paragraph: Required User Permissions
+      - paragraph: "The following roles can add integrations:"
+      - list:
+        - listitem: Manager*
+        - listitem: Admin
+        - listitem: Global Admin
+        - listitem: Account Owner
+      - paragraph: "*Permissions for adding integrations can vary. Check for notes on requirements in the introduction of the integration guide."
+      - paragraph: "To add a generic integration:"
+      - list:
+        - listitem:
+          - text: Follow the instructions to
+          - link "add an integration to an existing service":
+            - /url: "#add-integrations-to-an-existing-service"
+          - text: ", or to"
+          - link "create a service with an integration":
+            - /url: "#create-a-service"
+          - text: ", and select"
+          - strong: Events API V2
+          - text: or
+          - strong: Events API V1
+          - text: on the Integrations page.
+        - listitem:
+          - text: Once complete, you can find the
+          - strong: Integration Key
+          - text: in the Integrations tab by clicking to the right of the integration. Use this key in your monitoring tool to send events to PagerDuty.
+      - heading "Events API v2#" [level=3]:
+        - link "Events API v2#":
+          - /url: "#events-api-v2"
+      - paragraph:
+        - text: The Events API allows monitoring tools to directly send events in the
+        - link "PD-CEF":
+          - /url: /developer/api/pd-cef
+        - text: format. If you are using custom monitoring, you can also use this format to take advantage of PD-CEF's display and workflow features.
+      - heading "Create a Vendor Specific Service via API#" [level=2]:
+        - link "Create a Vendor Specific Service via API#":
+          - /url: "#create-a-vendor-specific-service-via-api"
+      - paragraph:
+        - text: You can create a service with a vendor-specific integration (for example, AWS CloudWatch) via the
+        - link "REST API":
+          - /url: /developer/rest-api-overview
+        - text: .
+      - paragraph:
+        - text: You must know the vendor details, which are not shown in the web app, but can be obtained from the
+        - link "Vendors API":
+          - /url: /developer/api/reference/rest/vendors/get-vendor
+        - text: . Afterward, you can create a
+        - link "new service":
+          - /url: /developer/api/reference/rest/services/create-service
+        - text: or
+        - link "new integration":
+          - /url: /developer/api/reference/rest/services/create-service-integration
+        - text: with the details you received from the Vendors API.
+      - heading "FAQ#" [level=2]:
+        - link "FAQ#":
+          - /url: "#faq"
+      - button "Should I use Events API v1 or v2?"
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Create a Service":
+              - /url: "#create-a-service"
+          - listitem:
+            - link "Edit Service Settings":
+              - /url: "#edit-service-settings"
+          - listitem:
+            - link "Edit a Service's Escalation Policy":
+              - /url: "#edit-a-services-escalation-policy"
+          - listitem:
+            - link "Disable and Re-Enable Services":
+              - /url: "#disable-and-re-enable-services"
+          - listitem:
+            - link "Disable a Service":
+              - /url: "#disable-a-service"
+          - listitem:
+            - link "Re-Enable a Service":
+              - /url: "#re-enable-a-service"
+          - listitem:
+            - link "Delete a Service":
+              - /url: "#delete-a-service"
+          - listitem:
+            - link "Add Integrations to an Existing Service":
+              - /url: "#add-integrations-to-an-existing-service"
+          - listitem:
+            - link "Edit an Integration":
+              - /url: "#edit-an-integration"
+          - listitem:
+            - link "Generate a New Integration Key":
+              - /url: "#generate-a-new-integration-key"
+          - listitem:
+            - link "Move an Integration to Another Service":
+              - /url: "#move-an-integration-to-another-service"
+          - listitem:
+            - link "Delete an Integration":
+              - /url: "#delete-an-integration"
+          - listitem:
+            - link "Create a Generic Events API Integration":
+              - /url: "#create-a-generic-events-api-integration"
+          - listitem:
+            - link "Events API v2":
+              - /url: "#events-api-v2"
+          - listitem:
+            - link "Create a Vendor Specific Service via API":
+              - /url: "#create-a-vendor-specific-service-via-api"
+          - listitem:
+            - link "FAQ":
+              - /url: "#faq"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

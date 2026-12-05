@@ -55,6 +55,12 @@ export const createTeamSchema = z.object({
   description: teamDescriptionSchema,
 });
 
+export const createServiceSchema = z.object({
+  teamId: z.string().min(1, "Choose a workspace."),
+  name: z.string().trim().min(2, "Service name must be at least 2 characters.").max(80, "Service name is too long."),
+  description: z.string().trim().max(240, "Description must be 240 characters or fewer.").optional(),
+});
+
 export const inviteSchema = z.object({
   email: emailSchema,
   role: roleSchema,

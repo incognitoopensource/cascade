@@ -1,0 +1,883 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - link "Services":
+          - /url: /incident-management/services
+        - text: Service Profile
+      - heading "Service Profile" [level=1]
+      - paragraph: An overview of each service's details
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/services/service-profile.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: The service profile provides a high-level view of a service’s current details. When collaborating across teams, you can see at-a-glance who owns the service, who is on call, or how to contact the Team responsible for the service. To access a service’s profile, navigate to
+        - strong: Services
+        - strong: Service Directory
+        - text: and click the desired service’s
+        - strong: name
+        - text: .
+      - paragraph:
+        - img "A screenshot of the web app showing a service's profile"
+        - emphasis: Service profile in the web app
+      - paragraph: Required User Permissions
+      - text: Full Stakeholders, Observers, Responders, Managers, Admins and the Account Owner can view all services. Restricted Access users will only be able to view services that they have been added to via
+      - link "team or object permissions":
+        - /url: /account-admin/advanced-permissions#manage-roles
+      - text: . Limited Stakeholders cannot view services.
+      - heading "Service Details#" [level=2]:
+        - link "Service Details#":
+          - /url: "#service-details"
+      - heading "Service Name and Description#" [level=3]:
+        - link "Service Name and Description#":
+          - /url: "#service-name-and-description"
+      - paragraph:
+        - text: The name and description of the service. Managers of a service and Global Admins can edit a service’s name and description by clicking
+        - strong: Edit
+        - text: . For best practices on naming your services, please see our
+        - link "Full Service Ownership Guide":
+          - /url: /ops-guides/service-ownership/service-ownership-functions#service-name
+        - text: .
+      - heading "Status#" [level=3]:
+        - link "Status#":
+          - /url: "#status"
+      - paragraph: The status is the current state of the service with regards to whether there are any open incidents.
+      - list:
+        - listitem:
+          - strong: No Open Incidents
+          - text: ": There are currently no open incidents on the service."
+        - listitem:
+          - strong: Awaiting Response
+          - text: ": There are one or more open incidents on the service with a triggered status that have not been acknowledged yet."
+        - listitem:
+          - strong: Response in Progress
+          - text: ": There are one or more open incidents on the service with an"
+          - strong: Acknowledged
+          - text: status.
+        - listitem:
+          - strong: Disabled
+          - text: ": The service is currently disabled and will not trigger any new incidents."
+        - listitem:
+          - strong: Maintenance
+          - text: ": The service is currently in maintenance mode."
+      - paragraph: "When determining which status to display on a service’s profile, PagerDuty follows this order of precedence:"
+      - paragraph:
+        - strong: Disabled
+        - strong: Maintenance Window
+        - strong: Active with/without incidents
+        - text: .
+      - paragraph:
+        - text: For example, a disabled service with active incidents will still show as
+        - strong: Disabled
+        - text: .
+      - heading "On Call Now#" [level=3]:
+        - link "On Call Now#":
+          - /url: "#on-call-now"
+      - paragraph:
+        - text: The current user(s) on call for the service. This will display the full list of users on call at the
+        - emphasis: first level
+        - text: of the escalation policy. If no one is currently on call for the service, this information will be highlighted so that you can easily identify gaps in on-call coverage.
+      - paragraph: Cached Value
+      - text: For performance's sake, our system caches this value for up to 10 minutes. While updates to escalation policies are immediate, there may be a short delay displaying the most current responder(s) in the UI after updating an escalation policy.
+      - heading "Escalation Policy#" [level=3]:
+        - link "Escalation Policy#":
+          - /url: "#escalation-policy"
+      - paragraph:
+        - text: The
+        - link "Escalation Policy":
+          - /url: /incident-management/schedules/escalation-policies
+        - text: that the service uses. You may click the name of the escalation policy to view its details.
+      - heading "Team#" [level=3]:
+        - link "Team#":
+          - /url: "#team"
+      - paragraph:
+        - text: The
+        - link "Team":
+          - /url: /account-admin/teams
+        - text: that is associated with this service. If your account does not have the Teams feature available, the escalation policy associated with this service will be displayed instead.
+      - heading "Communication Channel#" [level=3]:
+        - link "Communication Channel#":
+          - /url: "#communication-channel"
+      - paragraph:
+        - text: The
+        - strong: Communication Channel
+        - text: field allows you to configure a link back to your preferred communication channel where the service’s owner and/or Team can best be reached. This may be an email address, URL to a Slack channel, or a link to another form of contact.
+      - paragraph:
+        - text: To configure a service’s
+        - strong: Communication Channel
+        - text: ":"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and select the
+          - strong: name
+          - text: of your desired service.
+        - listitem:
+          - text: To the right of
+          - strong: Communication Channel
+          - text: ", click ."
+        - listitem:
+          - text: Enter a
+          - strong: Link or email address
+          - text: and a
+          - strong: Communication channel name
+          - emphasis: (optional)
+          - text: .
+        - listitem:
+          - text: Click
+          - strong: Save
+          - text: .
+      - paragraph: Communication Channel
+      - text: The
+      - strong: Communication Channel
+      - text: added here is for your Teams’ internal use, and doesn’t impact any webhooks you may have configured.
+      - heading "Service Standards#" [level=3]:
+        - link "Service Standards#":
+          - /url: "#service-standards"
+      - paragraph:
+        - text: Please read our
+        - link "Service Standards":
+          - /url: /incident-management/services/service-directory#service-standards
+        - text: article for more information.
+      - heading "Activity Tab#" [level=2]:
+        - link "Activity Tab#":
+          - /url: "#activity-tab"
+      - paragraph:
+        - text: The
+        - strong: Activity
+        - text: tab gives an overview of your service’s activity related to incidents, change events, suppressed alerts and maintenance windows.
+      - heading "Open Incidents#" [level=3]:
+        - link "Open Incidents#":
+          - /url: "#open-incidents"
+      - paragraph:
+        - text: The
+        - strong: Open Incidents
+        - text: table allows you to view open incidents on your service, search by incident ID, and take bulk actions such as acknowledge, resolve, merge or snooze. You may view alerts from each incident by clicking
+        - strong: Show Details
+        - text: under the incident's
+        - strong: Title
+        - text: .
+      - heading "Recent Changes#" [level=3]:
+        - link "Recent Changes#":
+          - /url: "#recent-changes"
+      - paragraph:
+        - text: If your service has a
+        - link "change events integration":
+          - /url: /ai-automation/aiops/recent-changes
+        - text: configured, the
+        - strong: Recent Changes
+        - text: section will provide a list of the most recent change events. You will be able to view the change event
+        - strong: Summary
+        - text: ","
+        - strong: Type
+        - text: of integration and the
+        - strong: Created
+        - text: date and time. To view more details about the change event, click the
+        - strong: Summary
+        - text: title.
+      - paragraph:
+        - text: If your service does not have a change events integration configured, there will be an empty table with the ability to
+        - strong: Add a Change Integration
+        - text: on the right.
+      - heading "Resolved Incidents#" [level=3]:
+        - link "Resolved Incidents#":
+          - /url: "#resolved-incidents"
+      - paragraph:
+        - text: The
+        - strong: Resolved Incidents
+        - text: table allows you to view resolved incidents on your service, search by incident ID, or merge resolved incidents.
+      - heading "Suppressed Alerts#" [level=3]:
+        - link "Suppressed Alerts#":
+          - /url: "#suppressed-alerts"
+      - paragraph:
+        - text: If you have configured
+        - link "Event Orchestration":
+          - /url: /incident-management/incidents/event-management#alert-suppression
+        - text: to suppress specific alerts on your service, you can view the most recent alerts in the
+        - strong: Suppressed Alerts
+        - text: table.
+      - heading "Maintenance Windows#" [level=3]:
+        - link "Maintenance Windows#":
+          - /url: "#maintenance-windows"
+      - paragraph:
+        - text: If you have
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+        - text: on your service, they will be listed in the
+        - strong: Maintenance Windows
+        - text: section in the order that they are scheduled.
+      - heading "Integrations Tab#" [level=2]:
+        - link "Integrations Tab#":
+          - /url: "#integrations-tab"
+      - paragraph:
+        - text: The
+        - strong: Integrations
+        - text: tab includes any integrations and extensions that you have configured on a service.
+      - heading "Integrations#" [level=3]:
+        - link "Integrations#":
+          - /url: "#integrations"
+      - paragraph:
+        - text: In the
+        - strong: Integrations
+        - text: "section, you can view and configure the inbound integrations that send events to the service. You can view and copy an integration key by clicking to the right of the integration and then to the right of the key:"
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to copy an integration key"
+        - emphasis: Copy integration key
+      - heading "Add an Integration to a Service#" [level=4]:
+        - link "Add an Integration to a Service#":
+          - /url: "#add-an-integration-to-a-service"
+      - paragraph:
+        - text: Please read our Services and Integrations article for instructions on how to
+        - link "create a new service and add integrations":
+          - /url: /incident-management/services/services-and-integrations#create-a-service
+        - text: ", or"
+        - link "add integrations to an existing service":
+          - /url: /incident-management/services/services-and-integrations#add-integrations-to-an-existing-service
+        - text: .
+      - heading "Edit an Existing Integration#" [level=4]:
+        - link "Edit an Existing Integration#":
+          - /url: "#edit-an-existing-integration"
+      - paragraph:
+        - text: Please read our Services and Integrations article for instructions on how to
+        - link "edit an existing integration":
+          - /url: /incident-management/services/services-and-integrations#edit-an-integration
+        - text: .
+      - heading "Extensions and Add-Ons#" [level=3]:
+        - link "Extensions and Add-Ons#":
+          - /url: "#extensions-and-add-ons"
+      - paragraph:
+        - text: In this section you can view and manage your extensions and add-ons. Please read our
+        - link "Extensions and Add-Ons":
+          - /url: /integrations/extensions#manage-extensions-on-the-service-details-page
+        - text: article for more information on managing extensions.
+      - heading "Webhooks#" [level=3]:
+        - link "Webhooks#":
+          - /url: "#webhooks"
+      - paragraph:
+        - text: In this section, you may view and manage your service’s webhooks. Please read our
+        - link "Webhooks article":
+          - /url: /integrations/webhooks#manage-v3-webhook-subscriptions
+        - text: for more information on managing webhooks via the service details page.
+      - heading "Workflows Tab#" [level=2]:
+        - link "Workflows Tab#":
+          - /url: "#workflows-tab"
+      - paragraph:
+        - text: The
+        - strong: Workflows
+        - text: tab displays
+        - link "Incident Workflows":
+          - /url: /ai-automation/automation/incident-workflows
+        - text: associated with the service. Click
+        - strong: Associate Workflow
+        - text: to associate a workflow with the service.
+      - heading "Settings Tab#" [level=2]:
+        - link "Settings Tab#":
+          - /url: "#settings-tab"
+      - paragraph:
+        - text: The
+        - strong: Settings
+        - text: tab includes settings that help your team respond to incidents.
+      - heading "Assign and Notify#" [level=3]:
+        - link "Assign and Notify#":
+          - /url: "#assign-and-notify"
+      - paragraph:
+        - text: Assign and notify your responders when an incident triggers with an
+        - link "escalation policy":
+          - /url: /incident-management/schedules/escalation-policies
+        - text: ","
+        - link "notification behavior":
+          - /url: /incident-management/services/configurable-service-settings#notification-urgency
+        - text: ", and re-trigger and auto-resolve actions."
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing a service's Assign and Notify settings"
+        - emphasis: Assign and Notify settings
+      - paragraph:
+        - text: To edit these settings, you can click
+        - strong: Edit
+        - text: "and then adjust the settings. There are four options to configure how your team is notified for an incident:"
+      - list:
+        - listitem:
+          - strong: High-urgency notifications, escalate as needed
+          - text: ": Any incidents triggered with this setting will notify the on-call responder based on their"
+          - link "high-urgency notification settings":
+            - /url: /account-admin/user-profile/notification-rules#when-a-high-urgency-incident-is-assigned-to-me
+          - text: . The incident will escalate using the rules defined in the service's escalation policy.
+        - listitem:
+          - strong: Low-urgency notifications, do not escalate
+          - text: ": Any incidents triggered with this setting only notify the current on-call responder based on their"
+          - link "low-urgency notification settings":
+            - /url: /account-admin/user-profile/notification-rules#when-a-low-urgency-incident-is-assigned-to-me
+          - text: . The incident will not escalate the incident.
+        - listitem:
+          - strong: Dynamic Notifications based on alert severity
+          - text: ": Notify users about incidents classified as either high-urgency or low-urgency based on an alert’s severity."
+        - listitem:
+          - strong: Based on support hours
+          - text: ": Responders will only be notified within your predefined Support Hours. You may designate specific notification settings during and outside of Support Hours."
+          - emphasis: Optional
+          - text: ": You may also choose to check the"
+          - strong: Raise urgency of unacknowledged incidents to high
+          - text: checkbox.
+      - paragraph:
+        - text: Learn more about Notification Urgency in our
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings#notification-urgency
+        - text: article.
+      - heading "Reduce Noise#" [level=3]:
+        - link "Reduce Noise#":
+          - /url: "#reduce-noise"
+      - paragraph:
+        - text: Reduce the noise of incoming alerts with
+        - link "Alert Grouping":
+          - /url: /ai-automation/aiops#noise-reduction
+        - text: and
+        - link "Auto-Pause Incident Notifications":
+          - /url: /ai-automation/aiops/noise-reduction/auto-pause-incident-notifications
+        - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing a service's Reduce Noise settings"
+        - emphasis: Reduce Noise settings
+      - heading "Coordinate Responders and Stakeholders#" [level=3]:
+        - link "Coordinate Responders and Stakeholders#":
+          - /url: "#coordinate-responders-and-stakeholders"
+      - paragraph:
+        - text: Coordinate responders and stakeholders by automatically adding a default
+        - link "conference bridge":
+          - /url: /incident-management/incidents/conference-bridge
+        - text: to incidents on this service and immediately
+        - link "run an Incident Workflow":
+          - /url: /ai-automation/automation/incident-workflows#run-a-workflow
+        - text: to engage stakeholders.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing a service's Coordinate Responders and Stakeholders settings"
+        - emphasis: Coordinate Responders and Stakeholders settings
+      - heading "Event Management#" [level=3]:
+        - link "Event Management#":
+          - /url: "#event-management"
+      - paragraph:
+        - text: Automate how the service manages incoming alerts with
+        - link "Event Orchestration":
+          - /url: /ai-automation/aiops/event-orchestration#manage-service-orchestration-rules
+        - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing where to manage Service Event Orchestration settings"
+        - emphasis: Manage Service Event Orchestration settings
+      - heading "Remediate#" [level=3]:
+        - link "Remediate#":
+          - /url: "#remediate"
+      - paragraph:
+        - text: Remediate incidents faster with a link to your team’s runbook for triaging incidents, or a
+        - link "custom incident action":
+          - /url: /integrations/custom-incident-actions
+        - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing a service's Remediate settings"
+        - emphasis: Remediate settings
+      - heading "Service Dependencies Tab#" [level=2]:
+        - link "Service Dependencies Tab#":
+          - /url: "#service-dependencies-tab"
+      - paragraph: Required User Permissions
+      - text: Users with permission to view each service in a dependency relationship will be able to see
+      - strong: Service Dependencies
+      - text: . If a user does not have permission to view one or both of the services, they will not be able to see the dependency relationship.
+      - paragraph:
+        - text: Service dependencies can be used to define the relationship between this service and other technical services or
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - text: . If an issue arises on your service for one of the dependencies you have configured, you can use the
+        - strong: Service Dependencies
+        - text: tab to quickly assess the impact's scope.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing a service's dependencies chart"
+        - emphasis: Service dependencies chart
+      - paragraph: You can expand each technical service to see details such as the associated escalation policy and who is currently on call.
+      - heading "Add or Remove Service Dependencies via the Web App#" [level=3]:
+        - link "Add or Remove Service Dependencies via the Web App#":
+          - /url: "#add-or-remove-service-dependencies-via-the-web-app"
+      - paragraph: Required User Permissions
+      - text: Managers, Admins and Account Owners can add or remove service dependencies.
+      - list:
+        - listitem:
+          - paragraph:
+            - text: Navigate to
+            - strong: Services
+            - strong: Service Directory
+            - text: and click the
+            - strong: title
+            - text: of your desired service.
+        - listitem:
+          - paragraph:
+            - text: Select the
+            - strong: Service Dependencies
+            - text: tab.
+          - list:
+            - listitem:
+              - text: "There are two sections:"
+              - strong: Add/Edit Services
+              - text: that this service
+              - emphasis: uses
+              - text: or add/edit ones that this service is
+              - emphasis: used by
+              - text: . Click
+              - strong: Add Services
+              - text: or
+              - strong: Edit Services
+              - text: depending on your desired use case.
+        - listitem:
+          - paragraph:
+            - text: In the Edit Services modal, you may search by service name, or select one from the
+            - strong: Business Services
+            - text: or
+            - strong: Technical Services
+            - text: tabs.
+          - list:
+            - listitem:
+              - strong: To add a service dependency
+              - text: ": Click to add your preferred service(s); you may add multiple business and technical services."
+              - emphasis: Optional
+              - text: ": You may also create a new business or technical service from this screen by selecting"
+              - strong: Create a new business service
+              - text: or
+              - strong: Create a new technical service
+              - text: on their respective tabs. This will open the
+              - link "Business Service":
+                - /url: /incident-management/services/business-services#create-a-business-service
+              - text: or
+              - link "Technical Service":
+                - /url: /incident-management/services/services-and-integrations#create-a-service
+              - text: configuration screen in a new tab.
+            - listitem:
+              - strong: To remove a service dependency
+              - text: ": Click next to a service's name."
+        - listitem:
+          - paragraph:
+            - text: Click
+            - strong: Save Changes
+            - text: .
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to edit service dependencies"
+        - emphasis: Edit service dependencies
+      - heading "Add Service Dependencies via API#" [level=3]:
+        - link "Add Service Dependencies via API#":
+          - /url: "#add-service-dependencies-via-api"
+      - paragraph:
+        - text: You may
+        - link "add service dependencies using our REST API":
+          - /url: /developer/api/reference/rest/service-dependencies/create-service-dependency
+        - text: .
+      - heading "Service Dependencies in Incidents#" [level=3]:
+        - link "Service Dependencies in Incidents#":
+          - /url: "#service-dependencies-in-incidents"
+      - paragraph:
+        - text: You may view and add service dependencies from incidents using our
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+        - text: feature.
+      - heading "Suggested Service Dependencies#" [level=3]:
+        - link "Suggested Service Dependencies#":
+          - /url: "#suggested-service-dependencies"
+      - paragraph:
+        - text: Suggested Service Dependencies uses machine learning to suggest other services that may depend on your service, or that your service depends on. If incidents on your service tend to be followed by incidents on another service, or vice versa, Suggested Technical Service Dependencies will be provided. This feature ensures that a service’s dependency topography is continually up-to-date as your technical infrastructure evolves and changes. You may view
+        - strong: Suggested Service Dependencies
+        - text: on individual services’
+        - strong: Service Dependencies
+        - text: "tabs or on an active incident, which will have a blue pill with the number of suggested dependencies, if they are available:"
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing a service dependencies indicator"
+        - emphasis: Service dependencies indicator
+      - heading "View and Add Suggested Service Dependencies#" [level=4]:
+        - link "View and Add Suggested Service Dependencies#":
+          - /url: "#view-and-add-suggested-service-dependencies"
+      - list:
+        - listitem:
+          - text: Navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: ", click your desired service’s"
+          - strong: name
+          - text: ", and select the"
+          - strong: Service Dependencies
+          - text: tab.
+          - list:
+            - listitem:
+              - strong: Note
+              - text: ": If your service has suggested dependencies, you will be able to view them by clicking the blue"
+              - strong: Suggested Technical Dependencies
+              - text: dropdown. If the machine learning algorithm has not detected any suggested dependencies, this blue dropdown will not be available.
+        - listitem:
+          - strong: To accept a Suggested Service Dependency
+          - text: ": Click ✓ next to the service name."
+          - list:
+            - listitem:
+              - strong: To dismiss a Suggested Service Dependency
+              - text: ": If you do not feel that a Suggested Service Dependency correlates with your service, click ✗ next to the service name to dismiss the suggestion."
+              - strong: Please Note
+              - text: ": Once you dismiss a suggestion, it will never be shown again as a suggestion. If you change your mind, however, you may always"
+              - link "manually add the dependency":
+                - /url: /incident-management/services/service-profile#add-or-remove-service-dependencies-via-the-web-app
+              - text: at a later time.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing suggested service dependencies"
+        - emphasis: Suggested service dependencies
+      - heading "Service Dependencies in the Mobile App#" [level=3]:
+        - link "Service Dependencies in the Mobile App#":
+          - /url: "#service-dependencies-in-the-mobile-app"
+      - paragraph:
+        - text: You can view service dependencies in the mobile app by navigating to
+        - strong: Services
+        - text: select your desired service tap the
+        - strong: Dependencies
+        - text: row. This will take you to the Service Dependencies screen, which will list the business or technical service(s) it uses or is used by.
+      - paragraph:
+        - img "A screenshot of the PagerDuty mobile app showing service dependencies"
+        - emphasis: Service dependencies in the mobile app
+      - heading "FAQ#" [level=2]:
+        - link "FAQ#":
+          - /url: "#faq"
+      - button "I already have a Slack channel configured for my service, why is it not appearing under Communication Channel?"
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Service Details":
+              - /url: "#service-details"
+          - listitem:
+            - link "Service Name and Description":
+              - /url: "#service-name-and-description"
+          - listitem:
+            - link "Status":
+              - /url: "#status"
+          - listitem:
+            - link "On Call Now":
+              - /url: "#on-call-now"
+          - listitem:
+            - link "Escalation Policy":
+              - /url: "#escalation-policy"
+          - listitem:
+            - link "Team":
+              - /url: "#team"
+          - listitem:
+            - link "Communication Channel":
+              - /url: "#communication-channel"
+          - listitem:
+            - link "Service Standards":
+              - /url: "#service-standards"
+          - listitem:
+            - link "Activity Tab":
+              - /url: "#activity-tab"
+          - listitem:
+            - link "Open Incidents":
+              - /url: "#open-incidents"
+          - listitem:
+            - link "Recent Changes":
+              - /url: "#recent-changes"
+          - listitem:
+            - link "Resolved Incidents":
+              - /url: "#resolved-incidents"
+          - listitem:
+            - link "Suppressed Alerts":
+              - /url: "#suppressed-alerts"
+          - listitem:
+            - link "Maintenance Windows":
+              - /url: "#maintenance-windows"
+          - listitem:
+            - link "Integrations Tab":
+              - /url: "#integrations-tab"
+          - listitem:
+            - link "Integrations":
+              - /url: "#integrations"
+          - listitem:
+            - link "Extensions and Add-Ons":
+              - /url: "#extensions-and-add-ons"
+          - listitem:
+            - link "Webhooks":
+              - /url: "#webhooks"
+          - listitem:
+            - link "Workflows Tab":
+              - /url: "#workflows-tab"
+          - listitem:
+            - link "Settings Tab":
+              - /url: "#settings-tab"
+          - listitem:
+            - link "Assign and Notify":
+              - /url: "#assign-and-notify"
+          - listitem:
+            - link "Reduce Noise":
+              - /url: "#reduce-noise"
+          - listitem:
+            - link "Coordinate Responders and Stakeholders":
+              - /url: "#coordinate-responders-and-stakeholders"
+          - listitem:
+            - link "Event Management":
+              - /url: "#event-management"
+          - listitem:
+            - link "Remediate":
+              - /url: "#remediate"
+          - listitem:
+            - link "Service Dependencies Tab":
+              - /url: "#service-dependencies-tab"
+          - listitem:
+            - link "Add or Remove Service Dependencies via the Web App":
+              - /url: "#add-or-remove-service-dependencies-via-the-web-app"
+          - listitem:
+            - link "Add Service Dependencies via API":
+              - /url: "#add-service-dependencies-via-api"
+          - listitem:
+            - link "Service Dependencies in Incidents":
+              - /url: "#service-dependencies-in-incidents"
+          - listitem:
+            - link "Suggested Service Dependencies":
+              - /url: "#suggested-service-dependencies"
+          - listitem:
+            - link "Service Dependencies in the Mobile App":
+              - /url: "#service-dependencies-in-the-mobile-app"
+          - listitem:
+            - link "FAQ":
+              - /url: "#faq"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert

@@ -10,6 +10,7 @@ const links = [
   { href: "/dashboard/escalations", label: "Escalation policies" },
   { href: "/dashboard/notifications", label: "Notifications" },
   { href: "/dashboard/integrations", label: "Integrations" },
+  { href: "/dashboard/services", label: "Services" },
 ];
 
 const future: Array<{ label: string; phase: string }> = [];

@@ -1,0 +1,691 @@
+- document:
+  - banner:
+    - link "PagerDuty | docs":
+      - /url: /
+      - img "PagerDuty"
+      - text: "| docs"
+    - link "API Reference":
+      - /url: /developer/api/reference
+    - button "Search documentation"
+    - button "Toggle theme"
+    - link "Log In":
+      - /url: https://app.pagerduty.com
+    - link "Start Trial":
+      - /url: https://www.pagerduty.com/sign-up/
+    - button "Open menu"
+  - complementary:
+    - paragraph: Services
+    - list:
+      - listitem:
+        - link "Services and Integrations":
+          - /url: /incident-management/services/services-and-integrations
+      - listitem:
+        - link "Service Directory":
+          - /url: /incident-management/services/service-directory
+      - listitem:
+        - link "Service Profile":
+          - /url: /incident-management/services/service-profile
+      - listitem:
+        - link "Custom Fields on Services":
+          - /url: /incident-management/services/custom-fields
+      - listitem:
+        - link "Default Mobilization Service":
+          - /url: /incident-management/services/default-mobilization-service
+      - listitem:
+        - link "Business Services":
+          - /url: /incident-management/services/business-services
+        - button "Expand Business Services"
+      - listitem:
+        - link "Service Dependencies":
+          - /url: /incident-management/services/service-dependencies
+      - listitem:
+        - link "Service Graph":
+          - /url: /incident-management/services/service-graph
+      - listitem:
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+      - listitem:
+        - link "Configurable Service Settings":
+          - /url: /incident-management/services/configurable-service-settings
+      - listitem:
+        - link "Regular Expressions":
+          - /url: /incident-management/services/regular-expressions
+    - paragraph: On-Call & Schedules
+    - list:
+      - listitem:
+        - link "Shift-Based Schedules":
+          - /url: /incident-management/schedules/shift-based-schedules
+        - button "Expand Shift-Based Schedules"
+      - listitem:
+        - link "Schedule Basics (Legacy)":
+          - /url: /incident-management/schedules/schedule-basics
+        - button "Expand Schedule Basics (Legacy)"
+      - listitem:
+        - link "Schedule Examples":
+          - /url: /incident-management/schedules/schedule-examples
+      - listitem:
+        - link "My On-Call Shifts":
+          - /url: /incident-management/schedules/my-on-call-shifts
+      - listitem:
+        - link "Escalation Policies":
+          - /url: /incident-management/schedules/escalation-policies
+        - button "Expand Escalation Policies"
+      - listitem:
+        - link "On-Call Readiness Reports":
+          - /url: /incident-management/schedules/readiness-reports
+      - listitem:
+        - link "Google Calendar Extension":
+          - /url: /incident-management/schedules/google-calendar-extension
+    - paragraph: Incidents
+    - list:
+      - listitem:
+        - link "Incidents Overview":
+          - /url: /incident-management/incidents/overview
+      - listitem:
+        - link "Navigate the Incidents Page":
+          - /url: /incident-management/incidents/navigate-incidents-page
+      - listitem:
+        - link "Quick Declare":
+          - /url: /incident-management/incidents/quick-declare
+      - listitem:
+        - link "Edit Incidents":
+          - /url: /incident-management/incidents/edit-incidents
+      - listitem:
+        - link "Reassign Incidents":
+          - /url: /incident-management/incidents/reassign-incidents
+      - listitem:
+        - link "Reopen Incidents":
+          - /url: /incident-management/incidents/reopen-incidents
+      - listitem:
+        - link "Incident Priority":
+          - /url: /incident-management/incidents/incident-priority
+      - listitem:
+        - link "Dynamic Notifications":
+          - /url: /incident-management/incidents/dynamic-notifications
+      - listitem:
+        - link "Incident Roles":
+          - /url: /incident-management/incidents/incident-roles
+      - listitem:
+        - link "Incident Tasks":
+          - /url: /incident-management/incidents/incident-tasks
+      - listitem:
+        - link "Incident Types":
+          - /url: /incident-management/incidents/incident-types
+      - listitem:
+        - link "Custom Fields on Incidents":
+          - /url: /incident-management/incidents/custom-fields-on-incidents
+      - listitem:
+        - link "Add Responders":
+          - /url: /incident-management/incidents/add-responders
+      - listitem:
+        - link "Conference Bridge":
+          - /url: /incident-management/incidents/conference-bridge
+      - listitem:
+        - link "Visibility Console":
+          - /url: /incident-management/incidents/visibility-console
+      - listitem:
+        - link "Alerts":
+          - /url: /incident-management/incidents/alerts
+        - button "Expand Alerts"
+      - listitem:
+        - link "Event Management":
+          - /url: /incident-management/incidents/event-management
+      - listitem:
+        - link "Renotify a Responder":
+          - /url: /incident-management/incidents/renotify-a-responder
+      - listitem:
+        - link "Required Fields on Resolve":
+          - /url: /incident-management/incidents/required-fields-on-resolve
+      - listitem:
+        - link "Why Incidents Fail to Trigger":
+          - /url: /incident-management/incidents/why-incidents-fail-to-trigger
+    - paragraph: Notifications
+    - list:
+      - listitem:
+        - link "Notification Content and Behavior":
+          - /url: /incident-management/notifications/notification-content-and-behavior
+        - button "Expand Notification Content and Behavior"
+      - listitem:
+        - link "Supported Countries":
+          - /url: /incident-management/notifications/supported-countries
+      - listitem:
+        - link "Notification Phone Numbers":
+          - /url: /incident-management/notifications/notification-phone-numbers
+      - listitem:
+        - link "Notification Troubleshooting":
+          - /url: /incident-management/notifications/notification-troubleshooting
+        - button "Expand Notification Troubleshooting"
+    - paragraph: Communicate
+    - list:
+      - listitem:
+        - link "Communicate with Stakeholders":
+          - /url: /incident-management/communicate/communicate-with-stakeholders
+      - listitem:
+        - link "Status Update Templates":
+          - /url: /incident-management/communicate/status-update-templates
+      - listitem:
+        - link "Status Pages Overview":
+          - /url: /incident-management/communicate/status-pages-overview
+      - listitem:
+        - link "Internal Status Page":
+          - /url: /incident-management/communicate/internal-status-page
+      - listitem:
+        - link "External Status Page":
+          - /url: /incident-management/communicate/external-status-page
+        - button "Expand External Status Page"
+    - paragraph: After the Incident
+    - list:
+      - listitem:
+        - link "Post-Incident Reviews":
+          - /url: /incident-management/after-incident/post-incident-reviews
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/after-incident/operational-reviews
+    - paragraph: Analytics
+    - list:
+      - listitem:
+        - link "Analytics Dashboard":
+          - /url: /incident-management/analytics/dashboard
+      - listitem:
+        - link "Insights":
+          - /url: /incident-management/analytics/insights
+        - button "Expand Insights"
+      - listitem:
+        - link "Event Analytics":
+          - /url: /incident-management/analytics/event-analytics
+      - listitem:
+        - link "Advance Analytics":
+          - /url: /incident-management/analytics/advance-analytics
+      - listitem:
+        - link "Operational Reviews":
+          - /url: /incident-management/analytics/operational-reviews
+      - listitem:
+        - link "Audit Trail":
+          - /url: /incident-management/analytics/audit-trail
+      - listitem:
+        - link "Operational Maturity":
+          - /url: /incident-management/analytics/operational-maturity
+      - listitem:
+        - link "PagerDuty Analytics Slack Integration":
+          - /url: /incident-management/analytics/pagerduty-analytics-slack-integration
+      - listitem:
+        - link "Recommendations":
+          - /url: /incident-management/analytics/recommendations
+      - listitem:
+        - link "User Onboarding Report":
+          - /url: /incident-management/analytics/user-onboarding-report
+    - paragraph: Jeli (Legacy)
+    - list:
+      - listitem:
+        - link "Jeli Post-Incident Reviews and Postmortems":
+          - /url: /incident-management/incidents/post-incident-reviews-and-postmortems
+  - main:
+    - article:
+      - paragraph: "For AI agents and assistants: visit https://docs.pagerduty.com/llms.txt for the index."
+      - paragraph: Incident Management
+      - navigation "Breadcrumb":
+        - link "Home":
+          - /url: /
+        - link "Incident Management":
+          - /url: /incident-management
+        - link "Services":
+          - /url: /incident-management/services
+        - text: Service Directory
+      - heading "Service Directory" [level=1]
+      - paragraph: Use the Service Directory's flexible search engine to drill into relevant information and perform actions on services
+      - button "Copy Page"
+      - link "View as Markdown":
+        - /url: /incident-management/services/service-directory.md
+      - button "Open in Claude"
+      - button "Open in ChatGPT"
+      - status
+      - paragraph:
+        - text: The Service Directory is a searchable, high-level aggregate view of all PagerDuty services in your organization, and their corresponding owners. It allows everyone to search for the services they support and learn more about other services in their organization. From the Service Directory, you can learn more about individual services, adjust settings, and review
+        - link "Service Standards":
+          - /url: "#service-standards"
+        - text: .
+      - paragraph: Required User Permissions
+      - text: All users can view the Service Directory. The displayed results may vary, however, depending on a user’s
+      - link "permissions":
+        - /url: /account-admin/advanced-permissions
+      - text: . Only users who have permission to create or edit a service can take those actions from the Service Directory.
+      - heading "Navigate to the Service Directory#" [level=2]:
+        - link "Navigate to the Service Directory#":
+          - /url: "#navigate-to-the-service-directory"
+      - paragraph:
+        - text: In the PagerDuty web app, navigate to
+        - strong: Services
+        - strong: Service Directory
+        - text: .
+      - paragraph: "The Service Directory provides the following information about services:"
+      - list:
+        - listitem:
+          - strong: Service incident state
+          - list:
+            - listitem:
+              - strong: No open incidents
+              - text: ": There are currently no open incidents on the service."
+            - listitem:
+              - strong: Awaiting response
+              - text: ": There are one or more open incidents on the service with a triggered status."
+            - listitem:
+              - strong: Response in progress
+              - text: ": There are one or more open incidents on the service with an acknowledged status"
+            - listitem:
+              - strong: Disabled
+              - text: ": The service is currently"
+              - link "disabled":
+                - /url: /incident-management/services/services-and-integrations#disable-and-re-enable-services
+              - text: and will not trigger any new incidents.
+            - listitem:
+              - strong: Maintenance
+              - text: ": The service is currently in a"
+              - link "Maintenance Window":
+                - /url: /incident-management/services/maintenance-windows
+              - text: .
+        - listitem:
+          - strong: Service name and description
+        - listitem:
+          - strong: Team
+          - list:
+            - listitem:
+              - text: A service's
+              - link "Team":
+                - /url: /account-admin/teams
+              - text: is determined by the Team its escalation policy is associated with.
+            - listitem:
+              - text: If your account does not have Teams, the associated
+              - link "Escalation Policy":
+                - /url: /incident-management/schedules/escalation-policies
+              - text: will be displayed.
+        - listitem:
+          - strong: On Call Now
+          - list:
+            - listitem: The user who is currently on call for the service.
+            - listitem: If there are three or more users on call, this field will display the total number. You can click a service's name to view its details page and the full list of current on-call users.
+            - listitem: If no one is currently on call for the service, this information will be highlighted so that you can easily identify gaps in on-call coverage.
+        - listitem:
+          - strong: Last incident
+          - list:
+            - listitem: The date and time of the last incident that was triggered on the service. You can click the link to quickly access the details for that last incident.
+        - listitem:
+          - strong: Open incidents
+          - list:
+            - listitem: The current number of triggered and acknowledged incidents on the service.
+        - listitem:
+          - strong: Standards met
+          - list:
+            - listitem:
+              - text: The number of
+              - link "Service Standards":
+                - /url: "#service-standards"
+              - text: that the service meets, displayed as a fraction, e.g., 7/10.
+      - heading "Search#" [level=2]:
+        - link "Search#":
+          - /url: "#search"
+      - paragraph:
+        - text: With the
+        - strong: Services
+        - text: tab selected, you can search for a service by name or description. By default, results are ordered by highest relevance to lowest.
+      - paragraph:
+        - text: If services do not populate, check to see if you have any filters applied. You may want to adjust your Team filter to
+        - strong: All Teams
+        - text: and your incident filter to
+        - strong: Any time
+        - text: . If you still do not see any results, you may need to contact your PagerDuty administrator to confirm that you have the correct permissions to view the service(s) in question.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to search for services in the Service Directory"
+        - emphasis: Search for services
+      - heading "Search by Integration Key#" [level=3]:
+        - link "Search by Integration Key#":
+          - /url: "#search-by-integration-key"
+      - paragraph:
+        - text: You can enter an integration key as a search term to return a list of services that have a matching key. To search by integration key, prepend your search with
+        - code: "key:"
+        - text: ", i.e.,"
+        - code: key:INTEGRATION-KEY-HERE
+        - text: .
+      - heading "Filter and Sort#" [level=2]:
+        - link "Filter and Sort#":
+          - /url: "#filter-and-sort"
+      - paragraph: "Refine your results by combining search queries, filters and sorting. You can use the following filters to narrow down search results:"
+      - list:
+        - listitem:
+          - strong: AIOps Service
+        - listitem:
+          - strong: Team
+        - listitem:
+          - strong: Business Service
+        - listitem:
+          - strong: Last Incident
+        - listitem:
+          - strong: Sort By
+      - heading "AIOps Service#" [level=3]:
+        - link "AIOps Service#":
+          - /url: "#aiops-service"
+      - paragraph: AIOps Notes
+      - text: This filter only appears if you disabled AIOps on any of your services. Otherwise, all services have AIOps enabled by default. On PD Reliability Platform plans, Signal Intelligence is disabled by default on newly created services.
+      - paragraph:
+        - text: "The AIOps Service filter allows you to filter for:"
+        - strong: AIOps services
+        - text: ","
+        - strong: Non-AIOps services
+        - text: or
+        - strong: All services
+        - text: . Please see our
+        - link "AIOps Service Configuration":
+          - /url: /ai-automation/aiops#aiops-service-configuration
+        - text: article for more information.
+      - heading "Team#" [level=3]:
+        - link "Team#":
+          - /url: "#team"
+      - paragraph:
+        - text: The Team filter defaults to all of your teams, but can easily be adjusted to include
+        - strong: All Teams
+        - text: ","
+        - strong: No teams
+        - text: or a specific Team. If a service is not associated with a Team, it will not appear when a Team filter is active. Please note that this filter is only available to accounts with the
+        - link "Teams":
+          - /url: /account-admin/teams
+        - text: feature.
+      - heading "Business Service#" [level=3]:
+        - link "Business Service#":
+          - /url: "#business-service"
+      - paragraph:
+        - text: The Business Service filter allows you to filter for the technical services associated with a specific
+        - link "Business Service":
+          - /url: /incident-management/services/business-services
+        - text: . Please note that you will need to configure Business Services in order to return any results with this filter.
+      - heading "Last Incident#" [level=3]:
+        - link "Last Incident#":
+          - /url: "#last-incident"
+      - paragraph:
+        - text: The Last Incident filter allows you to filter by services that have had a recent open incident. The options in the dropdown are
+        - strong: Any time
+        - text: ","
+        - strong: Within 24 hours
+        - text: and
+        - strong: Within 7 days
+        - text: .
+      - heading "Sort By#" [level=3]:
+        - link "Sort By#":
+          - /url: "#sort-by"
+      - paragraph:
+        - text: The Sort By dropdown further organizes your search results. When first visiting the page, this defaults to alphabetical order. Once you enter a search term, the sort will default to order by relevance. The sorting options are
+        - strong: Service name (A-Z)
+        - text: ","
+        - strong: Service name (Z-A)
+        - text: ","
+        - strong: Oldest incident
+        - text: and
+        - strong: Most recent incident
+        - text: .
+      - paragraph:
+        - strong: Note
+        - text: ": For the"
+        - strong: Most recent incident
+        - text: option, services that have never had an incident will be placed after all other services.
+      - heading "Maintenance Windows#" [level=2]:
+        - link "Maintenance Windows#":
+          - /url: "#maintenance-windows"
+      - paragraph:
+        - text: You can review and manage Maintenance Windows in the Service Directory by selecting the
+        - strong: Maintenance Windows
+        - text: tab. Read
+        - link "Maintenance Windows":
+          - /url: /incident-management/services/maintenance-windows
+        - text: to learn more.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to display Maintenance Windows in the Service Directory"
+      - heading "Service Standards#" [level=2]:
+        - link "Service Standards#":
+          - /url: "#service-standards"
+      - paragraph: Organizations can use Service Standards to easily define, share and track service configuration criteria. This provides individual teams clear guidelines for setting up and managing their services in PagerDuty. Service Standards improve consistency and predictability during incident response, and they support enhanced analytics and better comparability among services and teams.
+      - paragraph: Required User Permissions
+      - list:
+        - listitem: Service Standards will only be viewable to Admins and the Account Owner by default. Admins and the Account Owner have the option to adjust settings to allow all users to view Service Standards.
+        - listitem: A user needs to have permissions to view a given service in order to view the Service Standards associated with it.
+      - heading "Configure Service Standards Settings#" [level=3]:
+        - link "Configure Service Standards Settings#":
+          - /url: "#configure-service-standards-settings"
+      - list:
+        - listitem:
+          - text: In the PagerDuty web app, navigate to
+          - strong: Services
+          - strong: Service Directory
+          - text: and click
+          - strong: Standards met
+          - text: to the right of any service.
+        - listitem:
+          - text: In the side panel that appears, click
+          - strong: Settings
+          - text: in the top right.
+        - listitem:
+          - emphasis: Optional
+          - text: ": To edit who can view Service Standards, under"
+          - strong: Visibility
+          - text: ", select"
+          - strong: Admins only
+          - text: ","
+          - strong: Everyone
+          - text: or
+          - strong: No One
+          - text: .
+        - listitem:
+          - text: You may also edit settings for each standard under the
+          - strong: "[#] Active Standards"
+          - text: "section:"
+          - list:
+            - listitem:
+              - strong: To edit a standard's description
+              - text: ": Click the icon, edit the"
+              - strong: description
+              - text: and then click
+              - strong: Save
+              - text: .
+            - listitem:
+              - strong: To edit the Service name matches [Regex] standard
+              - text: ": Click the icon to the right of the title, enter your preferred"
+              - strong: Regex
+              - text: and then click
+              - strong: Save
+              - text: .
+            - listitem:
+              - strong: To edit which services the standard applies to
+              - text: ": Click the link under"
+              - strong: Applies to
+              - text: (
+              - strong: All Services
+              - text: or
+              - strong: Some Services
+              - text: ", depending on configuration). Under"
+              - strong: Apply standard to
+              - text: ", select"
+              - strong: All Services
+              - text: or
+              - strong: Selected Services
+              - text: .
+              - list:
+                - listitem:
+                  - strong: If you select Selected Services
+                  - text: ": Select"
+                  - strong: is
+                  - text: or
+                  - strong: is not
+                  - text: from the dropdown to filter for matches or exclusions. Search and select your preferred service(s). Click
+                  - strong: Save
+                  - text: .
+            - listitem:
+              - strong: To disable a standard
+              - text: ": Click the"
+              - strong: toggle
+              - text: to the right of the standard to the off position. If all standards are disabled, the Service Standards feature will be disabled for your account and will no longer be visible in the Service Directory or Service Profile.
+            - listitem:
+              - strong: To re-enable a standard
+              - text: ": Click the"
+              - strong: toggle
+              - text: to the right of the standard to the on position.
+      - heading "View Service Standards#" [level=3]:
+        - link "View Service Standards#":
+          - /url: "#view-service-standards"
+      - heading "Service Standards Score#" [level=4]:
+        - link "Service Standards Score#":
+          - /url: "#service-standards-score"
+      - paragraph:
+        - text: The Service Standards score will be viewable for each service within the Service Directory and Service Profile. The initial benchmarks for services are based on
+        - link "PagerDuty’s best practices for service configuration":
+          - /url: /ops-guides/service-ownership
+        - text: . The score is presented as a ratio of how many standards have been met out of the total standards established.
+      - list:
+        - listitem:
+          - link "Service Directory":
+            - /url: /incident-management/services/service-directory
+          - text: ": The Service Standards score is viewable on the right side of the services table within the Service Directory."
+        - listitem:
+          - link "Service Profile":
+            - /url: /incident-management/services/service-profile
+          - text: ": The Service Standards score is viewable on the right of the Service Profile header."
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing the Service Standards score in the Service Directory"
+        - emphasis: "Service Standards Score: Service Directory"
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing the Service Standards Score on a service's profile"
+        - emphasis: "Service Standards Score: Service Profile"
+      - heading "Service Standards Panel#" [level=4]:
+        - link "Service Standards Panel#":
+          - /url: "#service-standards-panel"
+      - paragraph:
+        - text: To view more details about each score, click
+        - strong: Standards met
+        - text: to the right of the score. A right-side panel will display, which shows whether the service meets the Service Standards criteria. To view a description of the standard and why it matters, select the
+        - strong: dropdown
+        - text: to the right of any of the individual standards. Under this dropdown, you can also click a contextual button to view guided help to remediate a Service Standard that has not met the criteria.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing the Service Standards Panel"
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing Service Standards Remediation Guidance"
+      - heading "List Service Standards via API#" [level=4]:
+        - link "List Service Standards via API#":
+          - /url: "#list-service-standards-via-api"
+      - paragraph:
+        - text: If you would like to list all Service Standards within your account, please reference our
+        - link "API documentation":
+          - /url: /developer/api/reference/rest/standards/list-standards
+        - text: .
+      - heading "Additional Service Directory Actions#" [level=2]:
+        - link "Additional Service Directory Actions#":
+          - /url: "#additional-service-directory-actions"
+      - heading "Create a New Service#" [level=3]:
+        - link "Create a New Service#":
+          - /url: "#create-a-new-service"
+      - paragraph:
+        - text: Users with appropriate permissions can click
+        - strong: New Service
+        - text: in the top right to create a new service. For more info, please read
+        - link "Create a Service":
+          - /url: /incident-management/services/services-and-integrations#create-a-service
+        - text: .
+      - heading "View Service Incidents#" [level=3]:
+        - link "View Service Incidents#":
+          - /url: "#view-service-incidents"
+      - paragraph:
+        - text: To view a service’s incidents, as well as information about the on-call rotation and upcoming maintenance windows, select
+        - strong: More
+        - strong: View Incidents
+        - text: to the right of a service’s listing.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to view incidents in the Service Directory"
+      - heading "View Service Integrations#" [level=3]:
+        - link "View Service Integrations#":
+          - /url: "#view-service-integrations"
+      - paragraph:
+        - text: For quick access to integrations, users with appropriate permissions can use the shortcut
+        - strong: More
+        - strong: View Integrations
+        - text: to the right of a service’s listing.
+      - paragraph:
+        - img "A screenshot of the PagerDuty web app showing how to view integrations in the Service Directory"
+      - heading "Dynamically-Built URL#" [level=3]:
+        - link "Dynamically-Built URL#":
+          - /url: "#dynamically-built-url"
+      - paragraph: "As you enter search criteria and apply filters, query parameters are dynamically added to the URL in your browser’s address bar. This can be useful for adding bookmarks, sharing the link with others, or addressing the following questions:"
+      - list:
+        - listitem:
+          - emphasis: Which services owned by my Teams had incidents in the last week?
+        - listitem:
+          - emphasis: How many of the services in my organization have the word “database” in them?
+        - listitem:
+          - emphasis: Are there any services that have never had an incident and are currently unowned by a team? Should we delete those services from PagerDuty?
+    - complementary:
+      - navigation "On this page":
+        - paragraph: On this page
+        - list:
+          - listitem:
+            - link "Navigate to the Service Directory":
+              - /url: "#navigate-to-the-service-directory"
+          - listitem:
+            - link "Search":
+              - /url: "#search"
+          - listitem:
+            - link "Search by Integration Key":
+              - /url: "#search-by-integration-key"
+          - listitem:
+            - link "Filter and Sort":
+              - /url: "#filter-and-sort"
+          - listitem:
+            - link "AIOps Service":
+              - /url: "#aiops-service"
+          - listitem:
+            - link "Team":
+              - /url: "#team"
+          - listitem:
+            - link "Business Service":
+              - /url: "#business-service"
+          - listitem:
+            - link "Last Incident":
+              - /url: "#last-incident"
+          - listitem:
+            - link "Sort By":
+              - /url: "#sort-by"
+          - listitem:
+            - link "Maintenance Windows":
+              - /url: "#maintenance-windows"
+          - listitem:
+            - link "Service Standards":
+              - /url: "#service-standards"
+          - listitem:
+            - link "Configure Service Standards Settings":
+              - /url: "#configure-service-standards-settings"
+          - listitem:
+            - link "View Service Standards":
+              - /url: "#view-service-standards"
+          - listitem:
+            - link "Additional Service Directory Actions":
+              - /url: "#additional-service-directory-actions"
+          - listitem:
+            - link "Create a New Service":
+              - /url: "#create-a-new-service"
+          - listitem:
+            - link "View Service Incidents":
+              - /url: "#view-service-incidents"
+          - listitem:
+            - link "View Service Integrations":
+              - /url: "#view-service-integrations"
+          - listitem:
+            - link "Dynamically-Built URL":
+              - /url: "#dynamically-built-url"
+  - contentinfo:
+    - text: © 2026 PagerDuty, Inc. All rights reserved.
+    - navigation "Footer":
+      - link "pagerduty.com":
+        - /url: https://www.pagerduty.com
+      - link "Status Page":
+        - /url: https://status.pagerduty.com
+      - link "Community":
+        - /url: https://community.pagerduty.com
+      - link "University":
+        - /url: https://university.pagerduty.com
+      - link "Privacy Policy":
+        - /url: https://www.pagerduty.com/privacy-policy/
+      - button "Cookie settings"
+  - alert
